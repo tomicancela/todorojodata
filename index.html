@@ -586,7 +586,7 @@ footer{font-size:13px;color:var(--mut)}
    POLLS: tabla de encuestas · AVG (más abajo): sondeos que entran al promedio, con su peso
    UCP y ZONAS: padrón agregado · UPDATES: novedades (la primera es la más reciente) · SRC: fuentes */
 const UPDATES=[
- {d:'3 de diciembre de 2026, 15:30 h',items:[
+ {d:'3 de diciembre de 2026, 16 h',items:[
   ['Nueva referencia de participación','Hasta ahora la participación esperada se basaba en Independiente 2022 y usaba a Boca 2023 como techo. Ahora es un promedio ponderado: las tres últimas elecciones de Independiente pesan 40% (2022, 30%; 2017 y 2014, 5% cada una) y Boca 2023, River 2025, Racing 2024 y San Lorenzo 2026, 15% cada uno. El resultado es 34,5%, contra 33,1% antes.'],
   ['Más votantes estimados, misma proyección','Con el padrón definitivo de 62.698 socios, irían a votar unos 21.631. Los porcentajes de cada lista y las probabilidades de ganar no cambian, porque salen de los sondeos y no de la participación. Las referencias están en Cómo se calcula.']]},
  {d:'2 de diciembre de 2026, 18 h',items:[
@@ -670,7 +670,7 @@ const PROJ_HIST=[
  {d:'2/12 9 h',v:{gaudio:45.1,nakis:40.8,sacco:7.1,gonzalez:5,simon:2},part:33.1,p:{gaudio:63,nakis:37},why:'No se publicaron sondeos nuevos verificables. El padrón definitivo (62.698 socios) sube los votantes estimados, pero no los porcentajes.'},
  {d:'2/12 18 h',v:{gaudio:45.1,nakis:40.8,sacco:7.1,gonzalez:5,simon:2},part:33.1,p:{gaudio:63,nakis:37},why:'No se publicaron sondeos nuevos verificables. Las propuestas nuevas de Gaudio y Nakis no se pueden traducir en votos sin una medición.'},
  {d:'3/12 9 h',v:{gaudio:45.1,nakis:40.8,sacco:7.1,gonzalez:5,simon:2},part:33.1,p:{gaudio:63,nakis:37},why:'No se publicaron sondeos nuevos verificables desde la actualización anterior.'},
- {d:'3/12 15:30 h',v:{gaudio:45.1,nakis:40.8,sacco:7.1,gonzalez:5,simon:2},part:34.5,p:{gaudio:63,nakis:37},why:'Cambio de criterio en la participación: ahora se toma un promedio ponderado de las tres últimas elecciones de Independiente y de las últimas de Boca, River, Racing y San Lorenzo. Sube la participación esperada; los porcentajes y las probabilidades no cambian.'}];
+ {d:'3/12 16 h',v:{gaudio:45.1,nakis:40.8,sacco:7.1,gonzalez:5,simon:2},part:34.5,p:{gaudio:63,nakis:37},why:'Cambio de criterio en la participación: ahora se toma un promedio ponderado de las tres últimas elecciones de Independiente y de las últimas de Boca, River, Racing y San Lorenzo. Sube la participación esperada; los porcentajes y las probabilidades no cambian.'}];
 const PROJ=PROJ_HIST[PROJ_HIST.length-1];
 /* NEWS: noticias, la más nueva primero. cat: Elección | Propuestas | Alianzas | Fútbol | Sponsors | Dichos | Política y AFA */
 // Encuesta propia (Google Forms). Se actualiza en cada actualización desde la planilla de respuestas.
@@ -802,8 +802,8 @@ const dec=(n,d=1)=>n.toFixed(d).replace('.',',');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let st;try{st=JSON.parse(localStorage.getItem('tablero_cai')||'null')}catch(e){st=null}
 const projState=()=>({part:PROJ.part,red:0,v:Object.fromEntries(LISTS.map(l=>[l.k,PROJ.v[l.k]])),preset:'proy',proj:PROJ.d});
-if(!st||!st.v||st.proj!==PROJ.d)st=projState();
-const save=()=>{st.proj=PROJ.d;try{localStorage.setItem('tablero_cai',JSON.stringify(st))}catch(e){}};
+if(!st||!st.v||st.proj!==PROJ.d||st.projPart!==PROJ.part){st=projState();st.projPart=PROJ.part}
+const save=()=>{st.proj=PROJ.d;st.projPart=PROJ.part;try{localStorage.setItem('tablero_cai',JSON.stringify(st))}catch(e){}};
 // días
 const d=Math.ceil((new Date('2026-12-13T08:00:00-03:00')-new Date())/864e5);$('dias').textContent=d>0?d:'0';
 // presets
