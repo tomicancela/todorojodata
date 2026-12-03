@@ -359,7 +359,7 @@ footer{font-size:13px;color:var(--mut)}
 <section class="band" id="participacion">
  <div class="wrap">
   <h2>Participación: el número que decide</h2>
-  <p>En 2022 votó el 33% del padrón de Independiente (15.980 de 48.666). En las últimas elecciones de otros grandes votó entre el 30% y el 46%: River 2025, 29,7%; San Lorenzo 2026, 32,7%; Racing 2024, 45,7%; Boca 2023, 46%. Los valores iniciales de cada zona apuntan a una referencia ponderada de 36,2%: Independiente 2022 pesa 40% y cada uno de los otros cuatro clubes, 15%. Mové la participación esperada en cada zona y mirá cuántos socios irían a votar.</p>
+  <p>En 2022 votó el 33% del padrón de Independiente (15.980 de 48.666). En las últimas elecciones de otros grandes votó entre el 30% y el 46%: River 2025, 29,7%; San Lorenzo 2026, 32,7%; Racing 2024, 45,7%; Boca 2023, 46%. Los valores iniciales de cada zona apuntan a una referencia ponderada de 34,5%: las últimas tres elecciones de Independiente pesan 40% (2022, 30%; 2017 y 2014, 5% cada una) y cada uno de los otros cuatro clubes, 15%. Mové la participación esperada en cada zona y mirá cuántos socios irían a votar.</p>
   <div class="grid2">
    <div class="ctrl" id="zoneSl"></div>
    <div class="res">
@@ -539,7 +539,7 @@ footer{font-size:13px;color:var(--mut)}
    <thead><tr><th>Variable</th><th>Qué es</th><th>De dónde sale</th><th>Cómo pesa en el resultado</th></tr></thead>
    <tbody>
     <tr><td><strong>Padrón</strong></td><td>Socios habilitados para votar</td><td>Padrón definitivo 2026: 62.698 socios habilitados (Olé, 1/12). El análisis por zonas usa el archivo de 61.811 socios, solo en cifras agregadas</td><td>Es la base de todo: participación × padrón = votos emitidos</td></tr>
-    <tr><td><strong>Participación</strong></td><td>Porcentaje del padrón que va a votar, por zona</td><td>Promedio ponderado de elecciones recientes: Independiente 2022 (32,8%, peso 40%), Boca 2023 (46%), Racing 2024 (45,7%), San Lorenzo 2026 (32,7%) y River 2025 (29,7%), 15% cada uno. Da 36,2%, repartido por zona según el peso de cada zona en 2022</td><td>Define cuántos votos hacen falta para ganar. Cada punto son unos 618 votantes</td></tr>
+    <tr><td><strong>Participación</strong></td><td>Porcentaje del padrón que va a votar, por zona</td><td>Promedio ponderado de elecciones recientes: Independiente 2022 (32,8%, peso 30%), 2017 (12,2%) y 2014 (18,6%), 5% cada una; Boca 2023 (46%), Racing 2024 (45,7%), San Lorenzo 2026 (32,7%) y River 2025 (29,7%), 15% cada uno. Da 34,5%, repartido por zona según el peso de cada zona en 2022</td><td>Define cuántos votos hacen falta para ganar. Cada punto son unos 618 votantes</td></tr>
     <tr><td><strong>Intención de voto</strong></td><td>Porcentaje que se lleva cada lista</td><td>Promedio ponderado de sondeos publicados: más peso a los que agregan varias mediciones, menos a los abiertos en redes y a los partidarios</td><td>Reparte los votos emitidos entre las listas</td></tr>
     <tr><td><strong>Error</strong></td><td>Cuánto se pueden equivocar los sondeos</td><td>Supuesto ajustable, de 4 a 16 puntos. Los sondeos autoseleccionados tienen errores grandes</td><td>Con más error, las probabilidades se acercan al 50% entre los dos primeros</td></tr>
     <tr><td><strong>Simulaciones</strong></td><td>10.000 elecciones posibles</td><td>Método de los modelos de FiveThirtyEight y The Economist: se suma un error al azar a cada lista y se cuenta quién gana</td><td>Da la probabilidad de cada resultado y el reparto de bancas esperado</td></tr>
@@ -550,15 +550,17 @@ footer{font-size:13px;color:var(--mut)}
   <div class="scroll"><table class="stack">
    <thead><tr><th>Elección</th><th class="n">Votantes</th><th class="n">Habilitados</th><th class="n">Participación</th><th class="n">Peso</th></tr></thead>
    <tbody>
-    <tr class="hl"><td><strong>Independiente 2022</strong></td><td class="n">15.980</td><td class="n">48.666</td><td class="n">32,8%</td><td class="n">40%</td></tr>
+    <tr class="hl"><td><strong>Independiente 2022</strong></td><td class="n">15.980</td><td class="n">48.666</td><td class="n">32,8%</td><td class="n">30%</td></tr>
+    <tr><td><strong>Independiente 2017</strong></td><td class="n">6.470</td><td class="n">≈53.000</td><td class="n">12,2%</td><td class="n">5%</td></tr>
+    <tr><td><strong>Independiente 2014</strong></td><td class="n">≈8.200</td><td class="n">≈44.000</td><td class="n">18,6%</td><td class="n">5%</td></tr>
     <tr><td><strong>Boca 2023</strong></td><td class="n">43.367</td><td class="n">94.188</td><td class="n">46%</td><td class="n">15%</td></tr>
     <tr><td><strong>Racing 2024</strong></td><td class="n">17.090</td><td class="n">37.360</td><td class="n">45,7%</td><td class="n">15%</td></tr>
     <tr><td><strong>San Lorenzo 2026</strong> (extraordinaria)</td><td class="n">13.782</td><td class="n">42.166</td><td class="n">32,7%</td><td class="n">15%</td></tr>
     <tr><td><strong>River 2025</strong></td><td class="n">25.890</td><td class="n">87.286</td><td class="n">29,7%</td><td class="n">15%</td></tr>
-    <tr><td><strong>Referencia ponderada</strong></td><td></td><td></td><td class="n"><strong>36,2%</strong></td><td></td></tr>
+    <tr><td><strong>Referencia ponderada</strong></td><td></td><td></td><td class="n"><strong>34,5%</strong></td><td></td></tr>
    </tbody>
   </table></div>
-  <p class="note">Independiente pesa más porque es el mismo padrón y la misma cultura de voto; los otros clubes muestran hasta dónde puede subir la participación cuando la elección moviliza. La elección de Racing tuvo dos listas y la de Boca fue muy polarizada; las de River y San Lorenzo tuvieron cinco listas, como esta.</p>
+  <p class="note">Independiente pesa más porque es el mismo padrón y la misma cultura de voto; dentro de ese 40%, 2022 pesa más porque 2014 y 2017 fueron elecciones de poca competencia (crisis y descenso en 2014, oficialismo dominante tras la Sudamericana en 2017); los otros clubes muestran hasta dónde puede subir la participación cuando la elección moviliza. La elección de Racing tuvo dos listas y la de Boca fue muy polarizada; las de River y San Lorenzo tuvieron cinco listas, como esta.</p>
 <div class="cards" style="margin-top:18px">
    <div class="card red"><h3>Lo que no sabe el modelo</h3><p>No hay encuestas representativas del padrón, ni datos de cómo votaron las zonas en 2022. Por eso los números sirven para comparar escenarios, no para anunciar un ganador.</p></div>
    <div class="card"><h3>Qué información entra</h3><p>Entra lo que dicen los propios protagonistas o los documentos oficiales, y lo que publica de forma explícita un medio o periodista de primer orden, o tres medios distintos. Lo informado por medios se muestra siempre atribuido y con el link a la fuente. Los trascendidos sueltos no se publican. Si algo resulta falso, se corrige a la vista, con fecha.</p></div>
@@ -585,8 +587,8 @@ footer{font-size:13px;color:var(--mut)}
    UCP y ZONAS: padrón agregado · UPDATES: novedades (la primera es la más reciente) · SRC: fuentes */
 const UPDATES=[
  {d:'3 de diciembre de 2026, 15:30 h',items:[
-  ['Nueva referencia de participación','Hasta ahora la participación esperada se basaba en Independiente 2022 y usaba a Boca 2023 como techo. Ahora es un promedio ponderado: Independiente 2022 pesa 40% y Boca 2023, River 2025, Racing 2024 y San Lorenzo 2026, 15% cada uno. El resultado es 36,2%, contra 33,1% antes.'],
-  ['Más votantes estimados, misma proyección','Con el padrón definitivo de 62.698 socios, irían a votar unos 22.697. Los porcentajes de cada lista y las probabilidades de ganar no cambian, porque salen de los sondeos y no de la participación. Las referencias están en Cómo se calcula.']]},
+  ['Nueva referencia de participación','Hasta ahora la participación esperada se basaba en Independiente 2022 y usaba a Boca 2023 como techo. Ahora es un promedio ponderado: las tres últimas elecciones de Independiente pesan 40% (2022, 30%; 2017 y 2014, 5% cada una) y Boca 2023, River 2025, Racing 2024 y San Lorenzo 2026, 15% cada uno. El resultado es 34,5%, contra 33,1% antes.'],
+  ['Más votantes estimados, misma proyección','Con el padrón definitivo de 62.698 socios, irían a votar unos 21.631. Los porcentajes de cada lista y las probabilidades de ganar no cambian, porque salen de los sondeos y no de la participación. Las referencias están en Cómo se calcula.']]},
  {d:'2 de diciembre de 2026, 18 h',items:[
   ['Gaudio presentó su reforma de estatuto','Bajo el nombre "Manos Limpias", propone ocho cambios: responsabilidad patrimonial y declaraciones juradas de los dirigentes, la primera minoría en la Comisión Revisora de Cuentas, informes trimestrales, impedir la SAD, referéndums vinculantes, elecciones en el estadio, un capítulo para las peñas y una Junta de Ética más autónoma.'],
   ['Nakis mostró el predio de Domínico','Publicó un render de cómo quedaría el predio de Villa Domínico, parte de su proyecto de Ciudad Deportiva, sin plazos ni costos.'],
@@ -668,7 +670,7 @@ const PROJ_HIST=[
  {d:'2/12 9 h',v:{gaudio:45.1,nakis:40.8,sacco:7.1,gonzalez:5,simon:2},part:33.1,p:{gaudio:63,nakis:37},why:'No se publicaron sondeos nuevos verificables. El padrón definitivo (62.698 socios) sube los votantes estimados, pero no los porcentajes.'},
  {d:'2/12 18 h',v:{gaudio:45.1,nakis:40.8,sacco:7.1,gonzalez:5,simon:2},part:33.1,p:{gaudio:63,nakis:37},why:'No se publicaron sondeos nuevos verificables. Las propuestas nuevas de Gaudio y Nakis no se pueden traducir en votos sin una medición.'},
  {d:'3/12 9 h',v:{gaudio:45.1,nakis:40.8,sacco:7.1,gonzalez:5,simon:2},part:33.1,p:{gaudio:63,nakis:37},why:'No se publicaron sondeos nuevos verificables desde la actualización anterior.'},
- {d:'3/12 15:30 h',v:{gaudio:45.1,nakis:40.8,sacco:7.1,gonzalez:5,simon:2},part:36.2,p:{gaudio:63,nakis:37},why:'Cambio de criterio en la participación: ahora se toma un promedio ponderado de Independiente 2022 y de las últimas elecciones de Boca, River, Racing y San Lorenzo. Sube la participación esperada; los porcentajes y las probabilidades no cambian.'}];
+ {d:'3/12 15:30 h',v:{gaudio:45.1,nakis:40.8,sacco:7.1,gonzalez:5,simon:2},part:34.5,p:{gaudio:63,nakis:37},why:'Cambio de criterio en la participación: ahora se toma un promedio ponderado de las tres últimas elecciones de Independiente y de las últimas de Boca, River, Racing y San Lorenzo. Sube la participación esperada; los porcentajes y las probabilidades no cambian.'}];
 const PROJ=PROJ_HIST[PROJ_HIST.length-1];
 /* NEWS: noticias, la más nueva primero. cat: Elección | Propuestas | Alianzas | Fútbol | Sponsors | Dichos | Política y AFA */
 // Encuesta propia (Google Forms). Se actualiza en cada actualización desde la planilla de respuestas.
@@ -788,6 +790,8 @@ const SRC=[
  ['Referencia: modelo de The Economist (20.000 simulaciones)','https://econ.st/2RNTcXB'],
  ['Referencia: Boca 2023, conteo mesa por mesa','https://www.minutouno.com/deportes/boca/elecciones-vivo-minuto-minuto-la-votacion-n5901111'],
  ['Referencia: Boca 2023, participación récord','https://www.cronista.com/deportes/elecciones-en-boca-juan-roman-riquelme-es-el-nuevo-presidente/'],
+ ['Referencia: Independiente 2017, 6.470 votantes, 12% del padrón (iProfesional)','https://www.iprofesional.com/actualidad/260457-hugo-moyano-alcanzo-la-reeleccion-en-independiente-y-sera-presidente-por-otros-cuatro-anos'],
+ ['Referencia: Independiente 2014, casi 8.200 votantes sobre 44.000 (Página/12)','https://www.pagina12.com.ar/diario/elpais/1-250224-2014-07-07.html'],
  ['Referencia: River 2025, 25.890 votantes de 87.286 habilitados (El Gráfico)','https://elgrafico.com.ar/articulo/primera-division/94601/record-absoluto-las-elecciones-en-river-plate-con-mas-votos-de-la-historia'],
  ['Referencia: Racing 2024, 17.090 votantes, 45,74% del padrón (Minuto Uno)','https://www.minutouno.com/deportes/elecciones-presidente-racing-los-resultados-n6093329'],
  ['Referencia: San Lorenzo 2026, 13.782 votantes de 42.166 (El Ancasti)','https://www.elancasti.com.ar/deportes/marcelo-culotta-es-el-nuevo-presidente-san-lorenzo-n613754'],
@@ -878,18 +882,18 @@ $('useAvg').addEventListener('click',()=>{const b=avgCalc();LISTS.forEach(l=>st.
 // ---------- Participación ----------
 const ZT=[['CABA',13337,37],['Avellaneda',12545,52],['Lanús',4741,44],['Quilmes',3540,39],['Lomas de Zamora',2312,37],['Resto sur GBA',3513,34],['Resto GBA y La Plata',9722,27],['Interior y exterior',12101,7]];
 const ZBASE=ZT.reduce((s,z)=>s+z[1]*z[2],0)/PADRON;
-// Referencia ponderada (3/12): Independiente 2022 x0,4 + Boca 2023, River 2025, Racing 2024 y San Lorenzo 2026 x0,15 c/u
-const TURN_REF=36.2;
+// Referencia ponderada (3/12): Independiente 2022 x0,3 + 2017 y 2014 x0,05 c/u + Boca 2023, River 2025, Racing 2024 y San Lorenzo 2026 x0,15 c/u
+const TURN_REF=34.5;
 const zDef=(z)=>Math.round(z[2]*TURN_REF/ZBASE);
 st.zt=st.zt&&st.zt.length===ZT.length&&st.ztRef===TURN_REF?st.zt:ZT.map(zDef);st.ztRef=TURN_REF;
-$('zoneSl').innerHTML=ZT.map((z,i)=>`<div class="row"><label for="z${i}">${esc(z[0])}</label><input type="range" id="z${i}" min="0" max="70" step="1"><output id="zo${i}"></output></div>`).join('')+'<div class="presets"><button type="button" id="zR">Como Independiente 2022 (33%)</button><button type="button" id="zB" title="Promedio de Boca 2023, Racing 2024, San Lorenzo 2026 y River 2025">Promedio de los otros grandes (38,5%)</button><button type="button" id="zD">Referencia ponderada (36%)</button></div>';
+$('zoneSl').innerHTML=ZT.map((z,i)=>`<div class="row"><label for="z${i}">${esc(z[0])}</label><input type="range" id="z${i}" min="0" max="70" step="1"><output id="zo${i}"></output></div>`).join('')+'<div class="presets"><button type="button" id="zR">Como Independiente 2022 (33%)</button><button type="button" id="zB" title="Promedio de Boca 2023, Racing 2024, San Lorenzo 2026 y River 2025">Promedio de los otros grandes (38,5%)</button><button type="button" id="zD">Referencia ponderada (34,5%)</button></div>';
 function setZ(f){st.zt=ZT.map((z,i)=>Math.round(f(z,i)));renderTurn()}
 $('zR').onclick=()=>setZ(z=>z[2]*32.8/ZBASE);$('zB').onclick=()=>setZ(z=>z[2]*38.5/ZBASE);$('zD').onclick=()=>setZ(zDef);
 ZT.forEach((z,i)=>$('z'+i).addEventListener('input',e=>{st.zt[i]=+e.target.value;renderTurn()}));
 function renderTurn(){let t=0;const r=ZT.map((z,i)=>{$('z'+i).value=st.zt[i];$('zo'+i).textContent=st.zt[i]+'%';const v=z[1]*PADRON_DEF/PADRON*st.zt[i]/100;t+=v;return [z[0],v]});
  $('turnTot').textContent=fmt(t);$('turnPct').textContent=`${dec(t/PADRON_DEF*100)}% del padrón · ganar con 40% costaría unos ${fmt(t*.4)} votos`;
  const mx=Math.max(...r.map(x=>x[1]));$('turnBars').innerHTML=r.map(([n,v])=>`<div class="bar"><span>${esc(n)}</span><div class="t"><div class="f" style="width:${(v/mx*100).toFixed(1)}%;background:var(--red)"></div></div><span class="v">${fmt(v)}</span></div>`).join('');
- const B=[['Esta estimación',t/PADRON_DEF*100],['Referencia ponderada',36.2],['Independiente 2022',32.8],['Boca 2023',46],['Racing 2024',45.7],['San Lorenzo 2026',32.7],['River 2025',29.7],['Independiente 2017',12]];
+ const B=[['Esta estimación',t/PADRON_DEF*100],['Referencia ponderada',34.5],['Independiente 2022',32.8],['Boca 2023',46],['Racing 2024',45.7],['San Lorenzo 2026',32.7],['River 2025',29.7],['Independiente 2014',18.6],['Independiente 2017',12.2]];
  $('bench').innerHTML='<span class="note">Participación comparada</span>'+B.map(([n,p],i)=>`<div class="bar${i===0?' win':''}"><span>${esc(n)}</span><div class="t"><div class="f" style="width:${Math.min(100,p*2)}%;background:${i===0?'var(--red)':'#8c8c8c'}"></div></div><span class="v">${dec(p)}%</span></div>`).join('');
  st._turn=t;save();if(typeof draw==='function')draw()}
 renderTurn();
