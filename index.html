@@ -882,9 +882,9 @@ const ZBASE=ZT.reduce((s,z)=>s+z[1]*z[2],0)/PADRON;
 const TURN_REF=36.2;
 const zDef=(z)=>Math.round(z[2]*TURN_REF/ZBASE);
 st.zt=st.zt&&st.zt.length===ZT.length&&st.ztRef===TURN_REF?st.zt:ZT.map(zDef);st.ztRef=TURN_REF;
-$('zoneSl').innerHTML=ZT.map((z,i)=>`<div class="row"><label for="z${i}">${esc(z[0])}</label><input type="range" id="z${i}" min="0" max="70" step="1"><output id="zo${i}"></output></div>`).join('')+'<div class="presets"><button type="button" id="zR">Como 2022 (33%)</button><button type="button" id="zB">Como Boca 2023 (46%)</button><button type="button" id="zD">Referencia ponderada (36%)</button></div>';
+$('zoneSl').innerHTML=ZT.map((z,i)=>`<div class="row"><label for="z${i}">${esc(z[0])}</label><input type="range" id="z${i}" min="0" max="70" step="1"><output id="zo${i}"></output></div>`).join('')+'<div class="presets"><button type="button" id="zR">Como Independiente 2022 (33%)</button><button type="button" id="zB" title="Promedio de Boca 2023, Racing 2024, San Lorenzo 2026 y River 2025">Promedio de los otros grandes (38,5%)</button><button type="button" id="zD">Referencia ponderada (36%)</button></div>';
 function setZ(f){st.zt=ZT.map((z,i)=>Math.round(f(z,i)));renderTurn()}
-$('zR').onclick=()=>setZ(z=>z[2]*32.8/ZBASE);$('zB').onclick=()=>setZ(z=>z[2]*46/ZBASE);$('zD').onclick=()=>setZ(zDef);
+$('zR').onclick=()=>setZ(z=>z[2]*32.8/ZBASE);$('zB').onclick=()=>setZ(z=>z[2]*38.5/ZBASE);$('zD').onclick=()=>setZ(zDef);
 ZT.forEach((z,i)=>$('z'+i).addEventListener('input',e=>{st.zt[i]=+e.target.value;renderTurn()}));
 function renderTurn(){let t=0;const r=ZT.map((z,i)=>{$('z'+i).value=st.zt[i];$('zo'+i).textContent=st.zt[i]+'%';const v=z[1]*PADRON_DEF/PADRON*st.zt[i]/100;t+=v;return [z[0],v]});
  $('turnTot').textContent=fmt(t);$('turnPct').textContent=`${dec(t/PADRON_DEF*100)}% del padrón · ganar con 40% costaría unos ${fmt(t*.4)} votos`;
