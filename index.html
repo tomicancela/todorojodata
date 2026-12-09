@@ -69,8 +69,13 @@ p{margin:0 0 12px;max-width:72ch}
 .kpi{background:#141414;color:#fff;padding:12px 14px}
 .kpi b{display:block;font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:900;font-size:clamp(28px,4vw,40px);line-height:1}
 .kpi span{font-size:13px}
-.padronBtn{display:inline-block;background:#fff;color:#141414;box-shadow:6px 6px 0 #141414;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:19px;letter-spacing:.02em;padding:10px 16px;text-decoration:none;border:0}
-.padronBtn:hover,.padronBtn:focus{background:#141414;color:#fff}
+.padBand{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;background:#141414;color:#fff;padding:18px 22px;margin:16px 0 10px!important;box-sizing:border-box;width:100%;max-width:none}
+.padBand h3{margin:0;color:#fff;font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:900;font-size:clamp(26px,3.4vw,36px);line-height:1;text-transform:uppercase}
+.padBand p{margin:4px 0 0;font-size:15px;color:rgba(255,255,255,.8)}
+.padBand a{background:#E30613;color:#fff;font-family:'Barlow Condensed',sans-serif;font-weight:900;font-style:italic;font-size:22px;text-transform:uppercase;padding:14px 22px;text-decoration:none;white-space:nowrap}
+.padBand a:hover,.padBand a:focus{background:#fff;color:#E30613}
+.padFloat{display:none}
+@media(max-width:640px){.padBand a{width:100%;text-align:center;box-sizing:border-box}body.padOut .padFloat{display:block;position:fixed;right:12px;bottom:12px;z-index:50;background:#E30613;color:#fff;font-family:'Barlow Condensed',sans-serif;font-weight:900;font-style:italic;font-size:18px;text-transform:uppercase;padding:10px 14px;text-decoration:none;box-shadow:4px 4px 0 #141414;border:2px solid #fff}}
 nav.scroll{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
 nav a{flex:none;color:var(--ink);text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:17px;padding:8px 12px;border:1px solid var(--line)}
 nav a:hover,nav a:focus-visible{border-color:var(--red);outline:none;color:var(--red2)}
@@ -228,7 +233,7 @@ footer{font-size:13px;color:var(--mut)}
   <h1>Cinco listas, una sola vuelta:<br>gana el que tenga un voto más</h1>
   <p class="lead">No hay balotaje: la lista más votada se queda con la presidencia y 60 de los 90 representantes. Con cinco listas en carrera, ganar puede costar menos del 40% de los votos. Lo que define es cuántos socios van a votar y a quién movilizás.</p>
   <p class="kick" style="margin:0">DOMINGO 13/12 · DE 9 A 18 H · MESAS 1 A 30 POR LEVALLE 425 · MESAS 31 A 70 POR AV. MITRE 470</p>
-  <p style="margin:12px 0 4px"><a class="padronBtn" href="https://cai.boleteriavip.com.ar/app/elecciones" target="_blank" rel="noopener">Consultá el padrón: dónde y en qué mesa votás →</a></p>
+  <div class="padBand"><div><h3>¿Votás el domingo?</h3><p>Fijate si estás habilitado, en qué mesa votás y por qué entrada te toca.</p></div><a href="https://cai.boleteriavip.com.ar/app/elecciones" target="_blank" rel="noopener">Consultá el padrón →</a></div>
   <div class="kpis">
    <div class="kpi"><b id="dias">—</b><span>días para la elección</span></div>
    <div class="kpi"><b>62.698</b><span>socios habilitados en el padrón definitivo</span></div>
@@ -594,7 +599,7 @@ footer{font-size:13px;color:var(--mut)}
    UCP y ZONAS: padrón agregado · UPDATES: novedades (la primera es la más reciente) · SRC: fuentes */
 const UPDATES=[
  {d:'9 de diciembre de 2026, 18 h',items:[
-  ['Consultá el padrón','Sumamos arriba de todo un botón al sitio oficial del club para consultar el padrón y la mesa en la que votás.'],
+  ['Consultá el padrón','Sumamos arriba de todo una franja con el link al sitio oficial del club para consultar el padrón y la mesa en la que votás. En el celular, además, queda un botón fijo en la esquina.'],
   ['Gaudio, TyC y lo que dijo Lafit','Gaudio canceló a último momento su visita a Estudio Fútbol y Gastón Recondo se lo reprochó al aire. Además, según los dichos de Nelson Lafit en su canal de YouTube, de los que se hicieron eco varias páginas del mundo Independiente, como Espacio Rojo, Gaudio habría pensado durante la campaña en bajar su candidatura: "Seguramente quiso pegar el portazo en algún momento… por otro lado, sigue siendo candidato a presidente".'],
   ['Cifras del sponsor de Gaudio','Según publicó La Voz del Diablo, sin confirmación de la campaña, el acuerdo con Visit Qatar sería de USD 30 millones en cuatro años, con USD 15 millones al asumir y bonos que podrían llevarlo a 40 millones.'],
   ['Messi Cup','Nakis contó que Agüero inició gestiones con Messi para que las juveniles de Independiente jueguen la Messi Cup si gana la Lista Roja. Es una gestión, no una participación confirmada.'],
@@ -1086,6 +1091,8 @@ if(ENC.url&&$('encuesta')){(()=>{const w=document.createElement('div');w.classNa
  setTimeout(()=>$('encPopGo').focus(),50)})()}
 }
 </script>
+<a class="padFloat" href="https://cai.boleteriavip.com.ar/app/elecciones" target="_blank" rel="noopener" aria-label="Consultá el padrón en el sitio oficial del club">Consultá el padrón</a>
+<script>try{const pb=document.querySelector('.padBand');if(pb&&'IntersectionObserver' in window){new IntersectionObserver(e=>{document.body.classList.toggle('padOut',!e[0].isIntersecting)}).observe(pb)}else{document.body.classList.add('padOut')}}catch(e){}</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "65458b548cd14644922bee255cc8c63e"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
