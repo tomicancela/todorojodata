@@ -75,6 +75,8 @@ p{margin:0 0 12px;max-width:72ch}
 .padBand a{background:#E30613;color:#fff;font-family:'Barlow Condensed',sans-serif;font-weight:900;font-style:italic;font-size:22px;text-transform:uppercase;padding:14px 22px;text-decoration:none;white-space:nowrap}
 .padBand a:hover,.padBand a:focus{background:#fff;color:#E30613}
 .padFloat{display:none}
+@keyframes padFlash{0%,100%{outline:0 solid #fff}30%,70%{outline:4px solid #fff}}
+.padBand.flash{animation:padFlash 1.2s ease 1}
 @media(max-width:640px){.padBand a{width:100%;text-align:center;box-sizing:border-box}
 body.padOut{padding-bottom:54px}
 body.padOut .padFloat,body.padOut .totop{display:flex!important;position:fixed;bottom:0!important;width:50%;height:54px;min-height:54px;box-sizing:border-box;align-items:center;justify-content:center;margin:0;padding:0 8px!important;border:0!important;border-top:2px solid #fff!important;box-shadow:none!important;font-family:'Barlow Condensed',sans-serif;font-weight:900;font-style:italic;font-size:18px;text-transform:uppercase;text-decoration:none;color:#fff;z-index:50;text-align:center;line-height:1}
@@ -237,7 +239,7 @@ footer{font-size:13px;color:var(--mut)}
   <h1>Cinco listas, una sola vuelta:<br>gana el que tenga un voto más</h1>
   <p class="lead">No hay balotaje: la lista más votada se queda con la presidencia y 60 de los 90 representantes. Con cinco listas en carrera, ganar puede costar menos del 40% de los votos. Lo que define es cuántos socios van a votar y a quién movilizás.</p>
   <p class="kick" style="margin:0">DOMINGO 13/12 · DE 9 A 18 H · MESAS 1 A 30 POR LEVALLE 425 · MESAS 31 A 70 POR AV. MITRE 470</p>
-  <div class="padBand"><div><h3>¿Votás el domingo?</h3><p>Fijate si estás habilitado, en qué mesa votás y por qué entrada te toca.</p></div><a href="https://cai.boleteriavip.com.ar/app/elecciones" target="_blank" rel="noopener">Consultá el padrón →</a></div>
+  <div class="padBand" id="padron-consulta"><div><h3>¿Votás el domingo?</h3><p>Fijate si estás habilitado, en qué mesa votás y por qué entrada te toca.</p></div><a href="https://cai.boleteriavip.com.ar/app/elecciones" target="_blank" rel="noopener">Consultá el padrón →</a></div>
   <div class="kpis">
    <div class="kpi"><b id="dias">—</b><span>días para la elección</span></div>
    <div class="kpi"><b>62.698</b><span>socios habilitados en el padrón definitivo</span></div>
@@ -1026,7 +1028,7 @@ $('useTurn').addEventListener('click',()=>{st.part=Math.max(10,Math.min(50,Math.
  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSubs()});
  document.querySelectorAll('[data-tg]').forEach(b=>b.addEventListener('click',()=>{const t=$(b.dataset.tg),on=t.hidden;t.hidden=!on;b.setAttribute('aria-expanded',on);b.textContent=on?b.dataset.on:b.dataset.off;if(!on)b.scrollIntoView({block:'center'})}));
  const reveal=id=>{const t=id&&document.getElementById(id);if(!t)return;const pg=pageOf(t);if(pg&&pg!==cur)showPage(pg);if(id==='masnum'){setMore(true);return}if(body.contains(t))setMore(true);for(let e=t;e&&e!==document.body;e=e.parentElement){if(e.hidden&&e!==body&&!e.classList.contains('hubSub')){const b=document.querySelector(`[data-tg="${e.id}"]`);if(b)b.click()}}};
- document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute('href').slice(1);if(PAGES.includes(id)){e.preventDefault();goPage(id);return}const t=document.getElementById(id);if(!t)return;e.preventDefault();closeSubs();if(id==='secciones'){glide(t);return}if(id==='inicio'){if(cur!=='proyeccion')swap('proyeccion',()=>scrollTo(0,0));else glide(t);return}const pg=pageOf(t),dest=()=>id==='masnum'?body.querySelector('section'):t;if(pg&&pg!==cur&&!RM){swap(pg,()=>{reveal(id);scrollTo(0,yOf(dest()))})}else{reveal(id);glide(dest())}history.replaceState(null,'','#'+id)});
+ document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute('href').slice(1);if(PAGES.includes(id)){e.preventDefault();goPage(id);return}const t=document.getElementById(id);if(!t)return;e.preventDefault();closeSubs();if(id==='secciones'){glide(t);return}if(id==='padron-consulta'){glide(t);t.classList.remove('flash');void t.offsetWidth;t.classList.add('flash');return}if(id==='inicio'){if(cur!=='proyeccion')swap('proyeccion',()=>scrollTo(0,0));else glide(t);return}const pg=pageOf(t),dest=()=>id==='masnum'?body.querySelector('section'):t;if(pg&&pg!==cur&&!RM){swap(pg,()=>{reveal(id);scrollTo(0,yOf(dest()))})}else{reveal(id);glide(dest())}history.replaceState(null,'','#'+id)});
  {const h=location.hash.slice(1);if(PAGES.includes(h))showPage(h);else{const t=h&&document.getElementById(h);showPage(pageOf(t)||'proyeccion');if(t){reveal(h);setTimeout(()=>t.scrollIntoView(),60)}}}
  const tt=$('toTop');addEventListener('scroll',()=>tt.classList.toggle('on',scrollY>900),{passive:true});}
 
@@ -1097,7 +1099,7 @@ if(ENC.url&&$('encuesta')){(()=>{const w=document.createElement('div');w.classNa
  setTimeout(()=>$('encPopGo').focus(),50)})()}
 }
 </script>
-<a class="padFloat" href="https://cai.boleteriavip.com.ar/app/elecciones" target="_blank" rel="noopener" aria-label="Consultá el padrón en el sitio oficial del club">Consultá el padrón</a>
+<a class="padFloat" href="#padron-consulta" aria-label="Ir al recuadro para consultar el padrón">Consultá el padrón</a>
 <script>try{const pb=document.querySelector('.padBand');if(pb&&'IntersectionObserver' in window){new IntersectionObserver(e=>{document.body.classList.toggle('padOut',!e[0].isIntersecting)}).observe(pb)}else{document.body.classList.add('padOut')}}catch(e){}</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "65458b548cd14644922bee255cc8c63e"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
