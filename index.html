@@ -556,7 +556,7 @@ footer{font-size:13px;color:var(--mut)}
   <div class="scroll"><table class="stack">
    <thead><tr><th>Variable</th><th>Qué es</th><th>De dónde sale</th><th>Cómo pesa en el resultado</th></tr></thead>
    <tbody>
-    <tr><td><strong>Padrón</strong></td><td>Socios habilitados para votar</td><td>Padrón definitivo 2026: 62.698 socios habilitados (Olé, 1/12). El análisis por zonas usa el archivo de 61.811 socios, solo en cifras agregadas</td><td>Es la base de todo: participación × padrón = votos emitidos</td></tr>
+    <tr><td><strong>Padrón</strong></td><td>Socios habilitados para votar</td><td>Padrón definitivo 2026: 62.698 socios habilitados según Olé (1/12); La Gaceta y El Intransigente informaron el 11 y 12/12 62.566 (53.589 activos y 8.977 vitalicios). No hay cifra oficial publicada que desempate. El análisis por zonas usa el archivo de 61.811 socios, solo en cifras agregadas</td><td>Es la base de todo: participación × padrón = votos emitidos</td></tr>
     <tr><td><strong>Participación</strong></td><td>Porcentaje del padrón que va a votar, por zona</td><td>Promedio ponderado de elecciones recientes: Independiente 2022 (32,8%, peso 30%), 2017 (12,2%) y 2014 (18,6%), 5% cada una; Boca 2023 (46%), Racing 2024 (45,7%), San Lorenzo 2026 (32,7%) y River 2025 (29,7%), 15% cada uno. Da 34,5%, repartido por zona según el peso de cada zona en 2022</td><td>Define cuántos votos hacen falta para ganar. Cada punto son unos 618 votantes</td></tr>
     <tr><td><strong>Intención de voto</strong></td><td>Porcentaje que se lleva cada lista</td><td>Promedio ponderado de sondeos publicados: más peso a los que agregan varias mediciones, menos a los abiertos en redes y a los partidarios</td><td>Reparte los votos emitidos entre las listas</td></tr>
     <tr><td><strong>Error</strong></td><td>Cuánto se pueden equivocar los sondeos</td><td>Supuesto ajustable, de 4 a 16 puntos. Los sondeos autoseleccionados tienen errores grandes</td><td>Con más error, las probabilidades se acercan al 50% entre los dos primeros</td></tr>
@@ -604,6 +604,10 @@ footer{font-size:13px;color:var(--mut)}
    POLLS: tabla de encuestas · AVG (más abajo): sondeos que entran al promedio, con su peso
    UCP y ZONAS: padrón agregado · UPDATES: novedades (la primera es la más reciente) · SRC: fuentes */
 const UPDATES=[
+ {d:'12 de diciembre de 2026, 18 h',items:[
+  ['Dos cifras para el padrón','Olé informó 62.698 socios habilitados; La Gaceta y El Intransigente, 62.566. Mostramos las dos hasta que haya un dato oficial. La diferencia (132 socios) no cambia la proyección.'],
+  ['Gaudio, en Olé','Definió su candidatura como la de "un hincha que se cansó" y dijo que la campaña fue sucia.'],
+  ['La proyección no cambió','No hubo sondeos nuevos con números verificables en la víspera.']]},
  {d:'11 de diciembre de 2026, 18 h',items:[
   ['Gaudio dio cifras del sponsor','Dijo que el acuerdo con Visit Qatar sería de USD 40 millones en cuatro años, con USD 20 millones adelantados. Reemplaza la versión de La Voz del Diablo (USD 30 millones más bonos), que no tenía confirmación.'],
   ['El sponsor de Nakis, en el verdadero o falso','Pasó a "A medias": Nakis y Agüero anunciaron un preacuerdo de USD 20 millones en cuatro años con el grupo Easygo (Stake, Kick), atado a que gane la Lista Roja; el contrato no es público.'],
@@ -744,14 +748,16 @@ const PROJ_HIST=[
  {d:'10/12 18 h',v:{gaudio:45.1,nakis:40.8,sacco:7.1,gonzalez:5,simon:2},part:34.5,p:{gaudio:63,nakis:37},why:'Sin sondeos nuevos verificables: la proyección se mantiene.'},
  {d:'11/12 9 h',v:{gaudio:45.1,nakis:40.8,sacco:7.1,gonzalez:5,simon:2},part:34.5,p:{gaudio:63,nakis:37},why:'Sin sondeos nuevos verificables: la proyección se mantiene.'},
  {d:'11/12 18 h',v:{gaudio:45.1,nakis:40.8,sacco:7.1,gonzalez:5,simon:2},part:34.5,p:{gaudio:63,nakis:37},why:'Sin sondeos nuevos verificables: la proyección se mantiene.'},
- {d:'12/12 9 h',v:{gaudio:45.1,nakis:40.8,sacco:7.1,gonzalez:5,simon:2},part:34.5,p:{gaudio:63,nakis:37},why:'Sin sondeos nuevos verificables: la proyección se mantiene.'}];
+ {d:'12/12 9 h',v:{gaudio:45.1,nakis:40.8,sacco:7.1,gonzalez:5,simon:2},part:34.5,p:{gaudio:63,nakis:37},why:'Sin sondeos nuevos verificables: la proyección se mantiene.'},
+ {d:'12/12 18 h',v:{gaudio:45.1,nakis:40.8,sacco:7.1,gonzalez:5,simon:2},part:34.5,p:{gaudio:63,nakis:37},why:'Sin sondeos nuevos verificables: la proyección se mantiene.'}];
 const PROJ=PROJ_HIST[PROJ_HIST.length-1];
 /* NEWS: noticias, la más nueva primero. cat: Elección | Propuestas | Alianzas | Fútbol | Sponsors | Dichos | Política y AFA */
 // Encuesta propia (Google Forms). Se actualiza en cada actualización desde la planilla de respuestas.
 // n = respuestas totales; cada bloque: [opción, cantidad]. Se muestran resultados recién desde MIN respuestas.
-const ENC={url:'https://docs.google.com/forms/d/e/1FAIpQLSd1z1D1VuGD28ldxxOiZ2oU_CXLfSAtSFRybfBV-aV5FhEaHQ/viewform',min:10,umbral:300,peso:0.15,upd:'12/12 9:00',n:41,
- vote:[['Gaudio', 16], ['Nakis', 18], ['Sacco', 2], ['González', 0], ['Simón', 0], ['Todavía no lo decidí', 4], ['No voy a votar', 1]],plazos:[['Invertir fuerte ya, aunque haya más riesgo', 16], ['Primero ordenar las cuentas, aunque haya que esperar', 22], ['No sé / depende', 3]],ingresos:[['Que entre plata, aunque haya que aceptar condiciones', 12], ['Mirar a cambio de qué, aunque entre menos', 23], ['No sé / depende', 6]],afa:[['Buena relación con la conducción, aunque haya que acompañar', 26], ['Posición independiente, aunque implique menos peso', 10], ['No sé / depende', 5]],prior:[['Armar un plantel competitivo', 26], ['Ordenar la deuda', 22], ['Transparencia en las cuentas', 11], ['Inferiores', 10], ['Estadio', 3], ['Sede y deportes amateurs', 1]]};
+const ENC={url:'https://docs.google.com/forms/d/e/1FAIpQLSd1z1D1VuGD28ldxxOiZ2oU_CXLfSAtSFRybfBV-aV5FhEaHQ/viewform',min:10,umbral:300,peso:0.15,upd:'12/12 18:00',n:45,
+ vote:[['Gaudio', 19], ['Nakis', 19], ['Sacco', 2], ['González', 0], ['Simón', 0], ['Todavía no lo decidí', 4], ['No voy a votar', 1]],plazos:[['Invertir fuerte ya, aunque haya más riesgo', 17], ['Primero ordenar las cuentas, aunque haya que esperar', 25], ['No sé / depende', 3]],ingresos:[['Que entre plata, aunque haya que aceptar condiciones', 13], ['Mirar a cambio de qué, aunque entre menos', 25], ['No sé / depende', 7]],afa:[['Buena relación con la conducción, aunque haya que acompañar', 28], ['Posición independiente, aunque implique menos peso', 12], ['No sé / depende', 5]],prior:[['Armar un plantel competitivo', 30], ['Ordenar la deuda', 26], ['Transparencia en las cuentas', 11], ['Inferiores', 10], ['Estadio', 3], ['Sede y deportes amateurs', 1]]};
 const NEWS=[
+ {d:'11/12',cat:'Dichos',t:'Gaudio en Olé: "Soy un hincha que se cansó"',x:'En una visita a la redacción de Olé, Gaudio explicó su candidatura como la de un hincha cansado de la situación del club y describió la campaña como dura y sucia.',src:'Bolavip, sobre la entrevista de Olé',u:'https://bolavip.com/ar/futbolargentino/noticias-de-independiente-hoy-las-elecciones-el-regreso-de-jugadores-a-prestamo-y-el-adios-al-hermano-de-bochini'},
  {d:'11/12',cat:'Elección',t:'Nakis anunció su cierre de campaña en el Club Mariano Moreno',x:'La Lista Roja anunció el acto de cierre para el viernes 11/12 a las 19.30 en el Club Mariano Moreno (Int. Luis Raúl Sagol 350, Avellaneda).',src:'Lista Roja y Luciano Nakis (Instagram)',u:'https://www.instagram.com/listarojacai/p/DgxfuP1RNig/'},
  {d:'10/12',cat:'Sponsors',t:'Gaudio puso cifras al sponsor: USD 40 millones en cuatro años',x:'En el stream CEF de AZZ, Gaudio dijo que el contrato con Visit Qatar sería de USD 40 millones en cuatro años, con los dos primeros adelantados (USD 20 millones). El contrato no es público.',src:'El Destape',u:'https://www.eldestapeweb.com/centroatras/futbol/gaudio-redoblo-apuesta-independiente-prometio-contrato-millonario-traves-qatar-no-conto-hay-cambio-20261210161613'},
  {d:'10/12',cat:'Dichos',t:'Sacco cerró su campaña: "Estamos a un paso de la gloria"',x:'En el acto de cierre, Sacco se mostró confiado y dijo que si el domingo gana el "Quicazo", "ganamos todos".',src:'Diario El Observador',u:'https://diarioelobservador.com.ar/enrique-sacco-cierra-su-campana-con-optimismo-estamos-a-un-paso-de-la-gloria/'},
@@ -842,6 +848,10 @@ const POLLS=[
 const UCP=[['Octubre 2026',32230],['Septiembre 2026',11128],['Vitalicios',8977],['Agosto 2026',4226],['Julio 2026',1350],['Enero a junio 2026',3897]];
 const ZONAS=[['CABA',13337],['Avellaneda',12545],['Lanús',4741],['Quilmes',3540],['Lomas de Zamora',2312],['Resto sur GBA',3513],['Resto GBA y La Plata',9722],['Interior y exterior',12101]];
 const SRC=[
+ ['Padrón y candidatos (La Gaceta, 12/12/2026)','https://www.lagaceta.com.ar/nota/1166615/deportes/elecciones-independiente-cuando-se-vota-quienes-son-cinco-candidatos-buscan-presidencia-rojo.html'],
+ ['Gaudio en Olé (Bolavip, 11/12/2026)','https://bolavip.com/ar/futbolargentino/noticias-de-independiente-hoy-las-elecciones-el-regreso-de-jugadores-a-prestamo-y-el-adios-al-hermano-de-bochini'],
+ ['La palabra de los cinco candidatos (Infierno Rojo, 11/12/2026)','https://www.infiernorojo.com/independiente/la-palabra-de-los-cinco-candidatos-a-pocas-horas-de-la-veda-electoral/'],
+ ['Candidatos y horarios (La Nación, 12/12/2026)','https://www.lanacion.com.ar/deportes/futbol/elecciones-en-independiente-de-este-domingo-13-de-diciembre-de-2026-candidatos-y-horarios-para-votar-nid12122026/'],
  ['Elecciones urgentes para cambiar el destino de un club (Perfil, 12/12/2026)','https://www.perfil.com/deportes/elecciones-urgentes-para-cambiar-el-destino-de-un-club-que-esta-a-la-deriva-aBsdW2r7WSjJ'],
  ['Guía para votar (El Intransigente, 11/12/2026)','https://elintransigente.com/2026/12/11/llevar-donde-entrar-hora-guia-completa-votar-independiente/'],
  ['Cierre de campaña de Nakis (Lista Roja, Instagram, 10/12/2026)','https://www.instagram.com/listarojacai/p/DgxfuP1RNig/'],
