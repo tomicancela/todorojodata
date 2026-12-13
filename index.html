@@ -47,6 +47,46 @@ p{margin:0 0 12px;max-width:72ch}
 .band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
 .top{background:var(--red);color:#fff}
+/* Resultados oficiales (se muestran solo con RESULT.ok) */
+.rs{background:#fff;color:#141414;border:4px solid #141414;box-shadow:8px 8px 0 #141414;margin:6px 0 26px}
+.rs .ph{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 20px;border-bottom:4px solid #141414;flex-wrap:wrap}
+.rs .ph h2{margin:0;font-size:clamp(24px,3.4vw,34px);color:#141414}
+.rsSt{font:800 13px 'Barlow Condensed',sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:6px 10px;background:#141414;color:#fff}
+.rsWin{display:grid;grid-template-columns:1.2fr 1fr;background:#141414;color:#fff}
+.rsWin .l{padding:22px 24px;border-right:6px solid #E30613}
+.rsKick{font:800 13px 'Barlow Condensed',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.65)}
+.rsWin h3{margin:8px 0 6px;font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:900;text-transform:uppercase;font-size:clamp(38px,5.4vw,56px);line-height:1;color:#fff}
+.rsWin h3 em{font-style:italic;background:#E30613;padding:0 .12em;display:inline-block;transform:skewX(-10deg)}
+.rsWin p{margin:0;color:rgba(255,255,255,.82)}
+.rsKp{display:grid;grid-template-columns:1fr 1fr}
+.rsKp div{padding:16px 18px;border-bottom:1px solid #333;border-left:1px solid #333}
+.rsKp b{display:block;font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:900;font-size:clamp(28px,3.4vw,40px);line-height:1}
+.rsKp span{font-size:13px;color:rgba(255,255,255,.72)}
+.rsBody{padding:18px 20px 20px}
+.rsBars{display:grid;gap:12px}
+.rsBar{display:grid;grid-template-columns:200px 1fr 120px;align-items:center;gap:14px}
+.rsBar .n{font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:900;text-transform:uppercase;font-size:24px;line-height:1}
+.rsBar .n small{display:block;font:600 13px Barlow,sans-serif;text-transform:none;font-style:normal;color:#555;margin-top:3px}
+.rsTr{height:34px;background:#f2f2f2;position:relative}
+.rsTr i{display:block;height:100%;background:#141414}
+.rsBar.w .rsTr i{background:#E30613}
+.rsTr u{position:absolute;top:-5px;bottom:-5px;width:3px;background:#141414;opacity:.55}
+.rsBar .v{text-align:right}.rsBar .v b{font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:900;font-size:30px;line-height:1}.rsBar .v small{display:block;color:#555;font-size:13px}
+.rsLeg{margin-top:14px;font-size:13px;color:#555;display:flex;gap:18px;flex-wrap:wrap}
+.rsLeg i{display:inline-block;width:3px;height:14px;background:#141414;opacity:.55;vertical-align:-2px;margin-right:6px}
+.rsTwo{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.rsCmp{width:100%;border-collapse:collapse}
+.rsCmp th{font:800 13px 'Barlow Condensed',sans-serif;letter-spacing:.1em;text-transform:uppercase;text-align:left;color:#555;padding:8px 10px;border-bottom:3px solid #141414}
+.rsCmp td{padding:11px 10px;border-bottom:1px solid #d9d9d9;font-size:17px}
+.rsCmp td.c{font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:900;text-transform:uppercase;font-size:21px}
+html body.hasRes .padFloat{display:none!important}
+@media(max-width:640px){html body.hasRes.padOut .totop{left:0;width:100%;border-left:0!important}}
+.rsCmp .sm{display:none}
+@media(max-width:640px){.rsCmp .lg{display:none}.rsCmp .sm{display:inline}}
+.rsUp{color:#0a7d32;font-weight:700}.rsDn{color:#E30613;font-weight:700}
+.rsNote{background:#141414;color:#fff;padding:13px 16px;font-size:15px;margin:16px 0 0}
+.rsSrc{font-size:13px;color:#555;margin:14px 0 0}.rsSrc a{color:#E30613}
+@media(max-width:640px){.rsWin{grid-template-columns:1fr}.rsWin .l{border-right:0;border-bottom:6px solid #E30613}.rsBar{grid-template-columns:1fr 90px;gap:6px 10px}.rsBar .rsTr{grid-column:1/-1;grid-row:2;height:22px}.rsBar .n{font-size:20px}.rsBar .v b{font-size:24px}.rsTwo{grid-template-columns:1fr}.rsCmp td,.rsCmp th{padding:8px 6px}.rsCmp td{font-size:15px}.rsCmp td.c{font-size:18px}}
 .proj{background:#fff;color:#141414;border:4px solid #141414;box-shadow:8px 8px 0 #141414;padding:18px 18px 14px;display:grid;gap:14px}
 .proj .ph{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px}
 .proj .ph h2{margin:0;font-size:clamp(22px,3vw,30px);color:#141414}
@@ -261,6 +301,8 @@ footer{font-size:13px;color:var(--mut)}
   <h1>Cinco listas, una sola vuelta:<br>gana el que tenga un voto más</h1>
   <p class="lead">No hay balotaje: la lista más votada se queda con la presidencia y 60 de los 90 representantes. Con cinco listas en carrera, ganar puede costar menos del 40% de los votos. Lo que define es cuántos socios van a votar y a quién movilizás.</p>
   <p class="kick" style="margin:0">HOY, DOMINGO 13/12 · DE 9 A 18 H · MESAS 1 A 30 POR LEVALLE 425 · MESAS 31 A 70 POR AV. MITRE 470</p>
+  <section id="resultados" class="rs" aria-labelledby="rsT" hidden></section>
+  <section id="resComp" class="rs" aria-labelledby="rsCT" hidden></section>
   <div class="padBand" id="padron-consulta"><div><h3>¿Votás hoy?</h3><p>Fijate si estás habilitado, en qué mesa votás y por qué entrada te toca.</p></div><a href="https://cai.boleteriavip.com.ar/app/elecciones" target="_blank" rel="noopener">Consultá el padrón →</a></div>
   <div class="kpis">
    <div class="kpi"><b id="dias">—</b><span>días para la elección</span></div>
@@ -858,6 +900,9 @@ const PRESETS={
  movil:{n:'Ola Nakis',part:34,red:1000,v:{nakis:41,gaudio:38,sacco:7,gonzalez:9,simon:5}},
  ola:{n:'Ola Gaudio',part:38,red:0,v:{nakis:31,gaudio:53,sacco:6,gonzalez:6,simon:4}}};
 const PADRON=61811; // archivo de socios usado para el análisis por zonas
+/* RESULTADO OFICIAL: completar SOLO con el escrutinio oficial publicado (Junta Electoral o fuente citable) y poner ok:true.
+   votos = votos de cada lista; blancos y nulos aparte. Los porcentajes se calculan sobre votos válidos (las cinco listas). */
+const RESULT={ok:false,d:'',src:'',u:'',votos:{gaudio:0,nakis:0,sacco:0,gonzalez:0,simon:0},blancos:0,nulos:0,padron:62698};
 const PADRON_DEF=62698; // padrón definitivo publicado el 1/12 (Olé)
 const HIST=[{y:2011,v:11661,p:null,g:'Javier Cantero (Independiente Místico)',pc:'59,96'},{y:2014,v:8200,p:44000,g:'Hugo Moyano (Agrupación Independiente)',pc:'69'},{y:2017,v:6485,p:null,g:'Hugo Moyano (Agrupación Independiente)',pc:'89',note:'votó el 12% del padrón'},{y:2022,v:15980,p:48666,g:'Fabián Doman (Unidad Independiente)',pc:'72'}];
 const POLLS=[
@@ -1157,7 +1202,36 @@ $('updOld').innerHTML=UPDATES.slice(1).map(u=>`<p class="note" style="margin-top
 
 
 // ---------- Aviso de la encuesta al entrar ----------
-if(ENC.url&&$('encuesta')){(()=>{const w=document.createElement('div');w.className='encPop';w.setAttribute('role','dialog');w.setAttribute('aria-modal','true');w.setAttribute('aria-labelledby','encPopT');
+
+if(RESULT.ok){(()=>{try{
+ const V=RESULT.votos,keys=Object.keys(V),val=keys.reduce((a,k)=>a+V[k],0);if(!val)return;
+ const emit=val+(RESULT.blancos||0)+(RESULT.nulos||0),part=emit/(RESULT.padron||PADRON_DEF)*100;
+ const ord=[...keys].sort((a,b)=>V[b]-V[a]),w=ord[0],s2=ord[1],L=k=>LISTS.find(l=>l.k===k)||{n:k,full:k,ag:''};
+ const pc=k=>V[k]/val*100,seats=seatsCalc(V);
+ const dif=V[w]-V[s2],pts=pc(w)-pc(s2),rec=emit>15980;
+ const bars=ord.map(k=>`<div class="rsBar${k===w?' w':''}"><div class="n">${esc(L(k).n)}<small>${esc(L(k).ag)}</small></div><div class="rsTr"><i style="width:${pc(k).toFixed(2)}%"></i>${PROJ.v[k]!=null?`<u style="left:${Math.min(99.5,PROJ.v[k])}%" title="Proyección: ${dec(PROJ.v[k])}%"></u>`:''}</div><div class="v"><b>${dec(pc(k))}%</b><small>${fmt(V[k])} votos</small></div></div>`).join('');
+ const bn=(RESULT.blancos||0)+(RESULT.nulos||0);
+ const A=$('resultados');A.innerHTML=`<div class="ph"><h2 id="rsT">Resultado oficial</h2><span class="rsSt">Escrutinio oficial${RESULT.d?' · '+esc(RESULT.d):''}</span></div>
+ <div class="rsWin"><div class="l"><span class="rsKick">Presidente electo de Independiente 2027–2030</span><h3><em>${esc(L(w).full)}</em></h3><p>${esc(L(w).ag)} · ganó con el ${dec(pc(w))}% de los votos válidos y se queda con ${seats[w]} de los 90 representantes.</p></div>
+ <div class="rsKp"><div><b>${fmt(emit)}</b><span>socios votaron</span></div><div><b>${dec(part)}%</b><span>participación${rec?' (récord)':''}</span></div><div><b>+${fmt(dif)}</b><span>votos de diferencia</span></div><div><b>${dec(pts)}</b><span>puntos sobre el segundo</span></div></div></div>
+ <div class="rsBody"><div class="rsBars">${bars}</div><div class="rsLeg"><span><i></i>Marca: dónde lo ubicaba nuestra proyección del ${esc(PROJ.d)}</span>${bn?`<span>Votos en blanco y nulos: ${fmt(bn)} (no cuentan en el porcentaje)</span>`:''}</div>${RESULT.src?`<p class="rsSrc">Fuente: ${RESULT.u?`<a href="${esc(RESULT.u)}" target="_blank" rel="noopener">${esc(RESULT.src)}</a>`:esc(RESULT.src)}</p>`:''}</div>`;
+ A.hidden=false;
+ const top3=ord.slice(0,3),err=keys.reduce((a,k)=>a+Math.abs(pc(k)-(PROJ.v[k]||0)),0)/keys.length,pw=Object.keys(PROJ.p).sort((a,b)=>PROJ.p[b]-PROJ.p[a])[0];
+ const df=x=>`<td class="${x>=0?'rsUp':'rsDn'}">${x>=0?'+':'−'}${dec(Math.abs(x))}</td>`;
+ const rows=top3.map(k=>`<tr><td class="c">${esc(L(k).n)}</td><td>${dec(PROJ.v[k]||0)}%</td><td><b>${dec(pc(k))}%</b></td>${df(pc(k)-(PROJ.v[k]||0))}</tr>`).join('')+`<tr><td class="c">Participación</td><td>${dec(PROJ.part)}%</td><td><b>${dec(part)}%</b></td>${df(part-PROJ.part)}</tr>`;
+ const sOrd=Object.keys(seats).sort((a,b)=>seats[b]-seats[a]),cols=['#E30613','#141414','#555','#8a8a8a','#bdbdbd'],col={};sOrd.forEach((k,i)=>col[k]=cols[i]||'#ccc');
+ const pos=[];const cx=200,cy=205;[95,120,145,170,195].forEach((r,ri)=>{const n=[12,15,18,21,24][ri];for(let j=0;j<n;j++){const a=Math.PI-(j+.5)*Math.PI/n;pos.push({x:cx+r*Math.cos(a),y:cy-r*Math.sin(a),a})}});pos.sort((p,q)=>q.a-p.a);
+ const seq=[];sOrd.forEach(k=>{for(let j=0;j<seats[k];j++)seq.push(k)});
+ const svg=`<svg viewBox="0 0 400 220" width="100%" role="img" aria-label="Reparto de los 90 representantes">${pos.map((p,i)=>`<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="6" fill="${col[seq[i]]||'#eee'}"/>`).join('')}<text x="200" y="200" text-anchor="middle" font-family="Barlow Condensed" font-style="italic" font-weight="900" font-size="34" fill="#141414">90</text></svg>`;
+ const leg=sOrd.filter(k=>seats[k]>0).map(k=>`<span><b style="color:${col[k]}">■</b> ${esc(L(k).n)}: ${seats[k]}</span>`).join('');
+ const C=$('resComp');C.innerHTML=`<div class="ph"><h2 id="rsCT">¿Cómo le fue a la proyección?</h2><span class="rsSt">Proyección del ${esc(PROJ.d)} vs. resultado</span></div>
+ <div class="rsBody rsTwo"><div><table class="rsCmp"><thead><tr><th>Lista</th><th><span class="lg">Proyección</span><span class="sm">Proy.</span></th><th><span class="lg">Resultado</span><span class="sm">Real</span></th><th><span class="lg">Diferencia</span><span class="sm">Dif.</span></th></tr></thead><tbody>${rows}</tbody></table>
+ <p class="rsNote">Error promedio de la proyección: ${dec(err)} puntos por lista. ${pw===w?`Acertó el ganador (le daba ${PROJ.p[w]}% de probabilidad).`:`No acertó el ganador: le daba más chances a ${esc(L(pw).n)} (${PROJ.p[pw]}%).`}</p></div>
+ <div><div class="rsKick" style="color:#555;margin-bottom:6px">Representantes de socios (90)</div>${svg}<div class="rsLeg">${leg}</div><p class="rsSrc" style="margin-top:6px">Calculado con el artículo 71 del estatuto a partir de los votos oficiales.</p></div></div>`;
+ C.hidden=false;
+ const pb=document.querySelector('.padBand');if(pb)pb.style.display='none';document.body.classList.add('hasRes');
+}catch(e){console.error(e)}})()}
+if(!RESULT.ok&&ENC.url&&$('encuesta')){(()=>{const w=document.createElement('div');w.className='encPop';w.setAttribute('role','dialog');w.setAttribute('aria-modal','true');w.setAttribute('aria-labelledby','encPopT');
  w.innerHTML=`<div class="encBox big"><div class="vHead"><span class="trdlogo" style="font-size:18px"><svg class="glyph" viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="16" width="7" height="12"/><rect x="11.5" y="8" width="7" height="20"/><rect x="21" y="2" width="7" height="26"/></svg><span class="trd" style="font-size:1em" aria-label="Todo Rojo Data"><b>TODO ROJO</b><i>DATA</i></span></span><span class="vKick">Domingo 13 de diciembre · Sede de Avellaneda</span><h2 id="encPopT"><em>Hoy</em> son las elecciones</h2></div><div class="vBody"><p class="vLead">Si estás en el padrón, ya podés ir a la sede a votar.</p><div class="vGrid"><div class="vCell"><span>Horario</span><b>9 a 18 h</b></div><div class="vCell"><span>Mesas 1 a 30</span><b>Levalle 425</b></div><div class="vCell"><span>Mesas 31 a 70</span><b>Av. Mitre 470</b></div></div><p class="vNote"><span class="vTag">Resultados</span>Cuando estén los resultados oficiales, los vas a ver publicados en esta página.</p><p class="vEnd"><span class="vTag">Tu voto</span>Para que Independiente vuelva a ser lo que siempre fue, es fundamental ir a votar.</p><div class="encBtns"><button type="button" class="pri" id="encPopOk">De acuerdo</button></div></div></div>`;
  document.body.appendChild(w);document.body.style.overflow='hidden';
  const close=()=>{w.remove();document.body.style.overflow=''};
