@@ -174,13 +174,23 @@ footer{font-size:13px;color:var(--mut)}
 .encBtns{display:flex;flex-wrap:wrap;gap:10px}
 .encBtns a,.encBtns button{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-style:italic;text-transform:uppercase;font-size:18px;padding:11px 16px;border:2px solid var(--red);cursor:pointer;text-decoration:none;flex:1;text-align:center;min-width:150px}
 .encBtns .pri{background:var(--red);color:#fff}
-.encBox.big{max-width:560px;padding:30px 28px 24px}
-.encBox.big h2{font-size:clamp(34px,6vw,46px)}
-.encBox.big p{font-size:17px}
-.vData{list-style:none;margin:0 0 18px;padding:14px 16px;background:#141414;color:#fff}
-.vData li{font-size:16px;line-height:1.45;padding:3px 0}
-.vData b{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-style:italic;text-transform:uppercase;color:#fff;font-size:19px;margin-right:6px}
-.encBox.big .vEnd{font-weight:700}
+.encBox.big{max-width:600px;padding:0;border-top:0;overflow:hidden;max-height:calc(100vh - 36px);overflow-y:auto}
+.vHead{background:#141414;color:#fff;padding:20px 26px 22px;position:relative;border-bottom:8px solid var(--red)}
+.vHead .trd b{color:#fff}.vHead .trd i{background:#E30613}
+.vKick{display:block;margin:14px 0 6px;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+.encBox.big h2{color:#fff;font-size:clamp(40px,8vw,58px);line-height:.92;margin:0}
+.encBox.big h2 em{font-style:italic;background:#E30613;color:#fff;padding:0 .14em;margin-right:.08em;display:inline-block;transform:skewX(-10deg)}
+.vBody{padding:22px 26px 24px}
+.vLead{font-size:18px!important;line-height:1.4!important;margin:0 0 16px!important;font-weight:600}
+.vGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 18px}
+.vCell{background:var(--soft);border-left:5px solid var(--red);padding:10px 12px 11px}
+.vCell span{display:block;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-bottom:3px}
+.vCell b{display:block;font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:900;font-size:24px;line-height:1;text-transform:uppercase;color:var(--ink)}
+.vNote{font-size:15px!important;color:var(--mut);margin:0 0 18px!important;padding-left:12px;border-left:3px solid var(--line)}
+.encBox .vEnd{background:#E30613;color:#fff;margin:0 -26px 20px;padding:16px 26px;font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:900;font-size:clamp(22px,4vw,27px);line-height:1.08;text-transform:uppercase}
+.encBox.big .encBtns button{background:#141414;border-color:#141414;color:#fff;font-size:21px;padding:14px 16px}
+.encBox.big .encBtns button:hover{background:#E30613;border-color:#E30613}
+@media(max-width:560px){.vGrid{grid-template-columns:1fr}.vCell{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.vCell span{margin:0}.vCell b{font-size:22px;text-align:right}.vHead,.vBody{padding-left:20px;padding-right:20px}.encBox .vEnd{margin:0 -20px 18px;padding:14px 20px}}
 .encBtns .sec{background:transparent;color:var(--ink);border-color:var(--ink)}
 .encBtns a:focus-visible,.encBtns button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 .hubMain.flash{animation:encFlash 1.2s ease 2}
@@ -1143,7 +1153,7 @@ $('updOld').innerHTML=UPDATES.slice(1).map(u=>`<p class="note" style="margin-top
 
 // ---------- Aviso de la encuesta al entrar ----------
 if(ENC.url&&$('encuesta')){(()=>{const w=document.createElement('div');w.className='encPop';w.setAttribute('role','dialog');w.setAttribute('aria-modal','true');w.setAttribute('aria-labelledby','encPopT');
- w.innerHTML=`<div class="encBox big"><span class="trdlogo" style="font-size:18px;margin-bottom:10px"><svg class="glyph" viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="16" width="7" height="12"/><rect x="11.5" y="8" width="7" height="20"/><rect x="21" y="2" width="7" height="26"/></svg><span class="trd" style="font-size:1em" aria-label="Todo Rojo Data"><b>TODO ROJO</b><i>DATA</i></span></span><h2 id="encPopT">Hoy son las elecciones</h2><p>Si estás en el padrón, ya podés ir a la sede a votar.</p><ul class="vData"><li><b>Horario</b>de 9 a 18 h</li><li><b>Mesas 1 a 30</b>entrada por Levalle 425</li><li><b>Mesas 31 a 70</b>entrada por Av. Mitre 470</li></ul><p>Cuando estén los resultados oficiales, los vas a ver publicados en esta página.</p><p class="vEnd">Para que Independiente vuelva a ser lo que siempre fue, es fundamental ir a votar.</p><div class="encBtns"><button type="button" class="pri" id="encPopOk">De acuerdo</button></div></div>`;
+ w.innerHTML=`<div class="encBox big"><div class="vHead"><span class="trdlogo" style="font-size:18px"><svg class="glyph" viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="16" width="7" height="12"/><rect x="11.5" y="8" width="7" height="20"/><rect x="21" y="2" width="7" height="26"/></svg><span class="trd" style="font-size:1em" aria-label="Todo Rojo Data"><b>TODO ROJO</b><i>DATA</i></span></span><span class="vKick">Domingo 13 de diciembre · Sede de Avellaneda</span><h2 id="encPopT"><em>Hoy</em> son las elecciones</h2></div><div class="vBody"><p class="vLead">Si estás en el padrón, ya podés ir a la sede a votar.</p><div class="vGrid"><div class="vCell"><span>Horario</span><b>9 a 18 h</b></div><div class="vCell"><span>Mesas 1 a 30</span><b>Levalle 425</b></div><div class="vCell"><span>Mesas 31 a 70</span><b>Av. Mitre 470</b></div></div><p class="vNote">Cuando estén los resultados oficiales, los vas a ver publicados en esta página.</p><p class="vEnd">Para que Independiente vuelva a ser lo que siempre fue, es fundamental ir a votar.</p><div class="encBtns"><button type="button" class="pri" id="encPopOk">De acuerdo</button></div></div></div>`;
  document.body.appendChild(w);document.body.style.overflow='hidden';
  const close=()=>{w.remove();document.body.style.overflow=''};
  $('encPopOk').addEventListener('click',close);$('encPopOk').focus();
