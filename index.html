@@ -174,6 +174,13 @@ footer{font-size:13px;color:var(--mut)}
 .encBtns{display:flex;flex-wrap:wrap;gap:10px}
 .encBtns a,.encBtns button{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-style:italic;text-transform:uppercase;font-size:18px;padding:11px 16px;border:2px solid var(--red);cursor:pointer;text-decoration:none;flex:1;text-align:center;min-width:150px}
 .encBtns .pri{background:var(--red);color:#fff}
+.encBox.big{max-width:560px;padding:30px 28px 24px}
+.encBox.big h2{font-size:clamp(34px,6vw,46px)}
+.encBox.big p{font-size:17px}
+.vData{list-style:none;margin:0 0 18px;padding:14px 16px;background:#141414;color:#fff}
+.vData li{font-size:16px;line-height:1.45;padding:3px 0}
+.vData b{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-style:italic;text-transform:uppercase;color:#fff;font-size:19px;margin-right:6px}
+.encBox.big .vEnd{font-weight:700}
 .encBtns .sec{background:transparent;color:var(--ink);border-color:var(--ink)}
 .encBtns a:focus-visible,.encBtns button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 .hubMain.flash{animation:encFlash 1.2s ease 2}
@@ -238,8 +245,8 @@ footer{font-size:13px;color:var(--mut)}
   <div class="kick">C.A. INDEPENDIENTE · ELECCIONES DEL 13 DE DICIEMBRE DE 2026</div>
   <h1>Cinco listas, una sola vuelta:<br>gana el que tenga un voto más</h1>
   <p class="lead">No hay balotaje: la lista más votada se queda con la presidencia y 60 de los 90 representantes. Con cinco listas en carrera, ganar puede costar menos del 40% de los votos. Lo que define es cuántos socios van a votar y a quién movilizás.</p>
-  <p class="kick" style="margin:0">DOMINGO 13/12 · DE 9 A 18 H · MESAS 1 A 30 POR LEVALLE 425 · MESAS 31 A 70 POR AV. MITRE 470</p>
-  <div class="padBand" id="padron-consulta"><div><h3>¿Votás el domingo?</h3><p>Fijate si estás habilitado, en qué mesa votás y por qué entrada te toca.</p></div><a href="https://cai.boleteriavip.com.ar/app/elecciones" target="_blank" rel="noopener">Consultá el padrón →</a></div>
+  <p class="kick" style="margin:0">HOY, DOMINGO 13/12 · DE 9 A 18 H · MESAS 1 A 30 POR LEVALLE 425 · MESAS 31 A 70 POR AV. MITRE 470</p>
+  <div class="padBand" id="padron-consulta"><div><h3>¿Votás hoy?</h3><p>Fijate si estás habilitado, en qué mesa votás y por qué entrada te toca.</p></div><a href="https://cai.boleteriavip.com.ar/app/elecciones" target="_blank" rel="noopener">Consultá el padrón →</a></div>
   <div class="kpis">
    <div class="kpi"><b id="dias">—</b><span>días para la elección</span></div>
    <div class="kpi"><b>62.698</b><span>socios habilitados en el padrón definitivo</span></div>
@@ -952,7 +959,7 @@ const projState=()=>({part:PROJ.part,red:0,v:Object.fromEntries(LISTS.map(l=>[l.
 if(!st||!st.v||st.proj!==PROJ.d||st.projPart!==PROJ.part){st=projState();st.projPart=PROJ.part}
 const save=()=>{st.proj=PROJ.d;st.projPart=PROJ.part;try{localStorage.setItem('tablero_cai',JSON.stringify(st))}catch(e){}};
 // días
-const d=Math.ceil((new Date('2026-12-13T08:00:00-03:00')-new Date())/864e5);$('dias').textContent=d>0?d:'0';
+{const now=new Date(),ini=new Date('2026-12-13T00:00:00-03:00');if(now>=ini){$('dias').textContent='HOY';const sp=$('dias').nextElementSibling;if(sp)sp.textContent=now>=new Date('2026-12-14T00:00:00-03:00')?'fue la elección (13/12)':'es la elección: de 9 a 18 h';}else{const d=Math.ceil((ini-now)/864e5);$('dias').textContent=d;}}
 // presets
 $('presets').innerHTML=Object.entries(PRESETS).map(([k,p])=>`<button type="button" data-p="${k}">${esc(p.n)}</button>`).join('');
 $('presets').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st=JSON.parse(JSON.stringify(PRESETS[b.dataset.p]));st.preset=b.dataset.p;sync();render()});
@@ -1136,13 +1143,11 @@ $('updOld').innerHTML=UPDATES.slice(1).map(u=>`<p class="note" style="margin-top
 
 // ---------- Aviso de la encuesta al entrar ----------
 if(ENC.url&&$('encuesta')){(()=>{const w=document.createElement('div');w.className='encPop';w.setAttribute('role','dialog');w.setAttribute('aria-modal','true');w.setAttribute('aria-labelledby','encPopT');
- w.innerHTML=`<div class="encBox" id="encPop1"><span class="trdlogo" style="font-size:18px;margin-bottom:10px"><svg class="glyph" viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="16" width="7" height="12"/><rect x="11.5" y="8" width="7" height="20"/><rect x="21" y="2" width="7" height="26"/></svg><span class="trd" style="font-size:1em" aria-label="Todo Rojo Data"><b>TODO ROJO</b><i>DATA</i></span></span><h2 id="encPopT">Podés votar nuestra encuesta</h2><p>Esta página cuenta con una encuesta propia en la que podés participar y solo te va a tomar 2 minutos.</p><div class="encBtns"><a class="pri" id="encPopGo" href="${esc(ENC.url)}" target="_blank" rel="noopener">Completar encuesta ahora</a><button type="button" class="sec" id="encPopLater">Completar más tarde</button></div></div><div class="encBox" id="encPop2" hidden><h2>Bien, la podés completar más tarde</h2><p>La vas a encontrar en la barra de secciones, justo debajo de la portada, en “Encuesta”.</p><div class="encBtns"><button type="button" class="pri" id="encPopOk">Ok</button></div></div>`;
+ w.innerHTML=`<div class="encBox big"><span class="trdlogo" style="font-size:18px;margin-bottom:10px"><svg class="glyph" viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="16" width="7" height="12"/><rect x="11.5" y="8" width="7" height="20"/><rect x="21" y="2" width="7" height="26"/></svg><span class="trd" style="font-size:1em" aria-label="Todo Rojo Data"><b>TODO ROJO</b><i>DATA</i></span></span><h2 id="encPopT">Hoy son las elecciones</h2><p>Si estás en el padrón, ya podés ir a la sede a votar.</p><ul class="vData"><li><b>Horario</b>de 9 a 18 h</li><li><b>Mesas 1 a 30</b>entrada por Levalle 425</li><li><b>Mesas 31 a 70</b>entrada por Av. Mitre 470</li></ul><p>Cuando estén los resultados oficiales, los vas a ver publicados en esta página.</p><p class="vEnd">Para que Independiente vuelva a ser lo que siempre fue, es fundamental ir a votar.</p><div class="encBtns"><button type="button" class="pri" id="encPopOk">De acuerdo</button></div></div>`;
  document.body.appendChild(w);document.body.style.overflow='hidden';
  const close=()=>{w.remove();document.body.style.overflow=''};
- $('encPopGo').addEventListener('click',close);
- $('encPopLater').addEventListener('click',()=>{$('encPop1').hidden=true;$('encPop2').hidden=false;$('encPopOk').focus()});
- $('encPopOk').addEventListener('click',()=>{close();const g=document.querySelector('.hubMain[data-go="encuesta"]');if(g){g.classList.add('flash');setTimeout(()=>g.classList.remove('flash'),2600)}});
- setTimeout(()=>$('encPopGo').focus(),50)})()}
+ $('encPopOk').addEventListener('click',close);$('encPopOk').focus();
+ setTimeout(()=>$('encPopOk').focus(),50)})()}
 }
 </script>
 <a class="padFloat" href="#padron-consulta" aria-label="Ir al recuadro para consultar el padrón">Consultá el padrón</a>
