@@ -668,6 +668,10 @@ footer{font-size:13px;color:var(--mut)}
    POLLS: tabla de encuestas · AVG (más abajo): sondeos que entran al promedio, con su peso
    UCP y ZONAS: padrón agregado · UPDATES: novedades (la primera es la más reciente) · SRC: fuentes */
 const UPDATES=[
+ {d:'13 de diciembre de 2026, noche',items:[
+  ['Ganó Luciano Nakis','Con los resultados finales que difundió el club, la Lista Roja sacó el 49,1% (11.387 votos) contra el 45,8% de Gente de Independiente (10.609). Sacco quedó tercero con el 3,5%.'],
+  ['Participación récord','Votaron 23.182 socios, cerca del 37% del padrón: la cifra más alta de la historia del club.'],
+  ['Cómo le fue a la proyección','La comparación entre nuestra última proyección y el resultado está en la portada.']]},
  {d:'13 de diciembre de 2026, 18 h',items:[
   ['Participación récord','Según los cortes informados por medios, a las 15:30 ya habían votado 16.686 socios, más que en 2022, y hacia las 17 se hablaba de más de 20.000. Son cifras parciales, no oficiales.'],
   ['Se vota hasta las 19','El club extendió una hora la votación por la cantidad de socios que seguían llegando.'],
@@ -826,6 +830,7 @@ const PROJ=PROJ_HIST[PROJ_HIST.length-1];
 const ENC={url:'https://docs.google.com/forms/d/e/1FAIpQLSd1z1D1VuGD28ldxxOiZ2oU_CXLfSAtSFRybfBV-aV5FhEaHQ/viewform',min:10,umbral:300,peso:0.15,upd:'13/12 18:00',n:46,
  vote:[['Gaudio', 19], ['Nakis', 20], ['Sacco', 2], ['González', 0], ['Simón', 0], ['Todavía no lo decidí', 4], ['No voy a votar', 1]],plazos:[['Invertir fuerte ya, aunque haya más riesgo', 18], ['Primero ordenar las cuentas, aunque haya que esperar', 25], ['No sé / depende', 3]],ingresos:[['Que entre plata, aunque haya que aceptar condiciones', 13], ['Mirar a cambio de qué, aunque entre menos', 26], ['No sé / depende', 7]],afa:[['Buena relación con la conducción, aunque haya que acompañar', 29], ['Posición independiente, aunque implique menos peso', 12], ['No sé / depende', 5]],prior:[['Armar un plantel competitivo', 31], ['Ordenar la deuda', 27], ['Transparencia en las cuentas', 11], ['Inferiores', 10], ['Estadio', 3], ['Sede y deportes amateurs', 1]]};
 const NEWS=[
+ {d:'13/12',cat:'Elección',t:'Luciano Nakis es el nuevo presidente de Independiente',x:'Según los resultados finales que difundió el club, la Lista Roja ganó con 11.387 votos (49,1%), seguida por Gente de Independiente con 10.609 (45,8%), el MIA con 818 (3,5%), Auténticos Rojos con 192 y Agrupación Independiente con 135. Votaron 23.182 socios, récord histórico. Nakis gobernará hasta 2030.',src:'La Nación / MDZ',u:'https://www.lanacion.com.ar/deportes/futbol/independiente-elige-presidente-entre-cinco-listas-quienes-son-los-candidatos-nid13122026/'},
  {d:'13/12',cat:'Elección',t:'Récord de participación y una hora más para votar',x:'Según los cortes que difundió InfiernoRojo, a las 15:30 ya habían votado 16.686 socios, por encima del récord de 2022. Ante la cantidad de gente, el club extendió la votación hasta las 19; medios en vivo informaron más de 20.000 votantes hacia las 17.',src:'InfiernoRojo / NewsDigitales / DataChaco',u:'https://www.infiernorojo.com/independiente/eleccion-historica-en-independiente-se-rompio-el-record-de-votantes/'},
  {d:'13/12',cat:'Elección',t:'Cómo fue la votación hasta la tarde: los cortes',x:'Cortes parciales informados por medios: 2.632 votantes a las 10:30, 5.960 a las 11:50, 8.462 a las 12:50 y 13.628 a las 14:30. No son datos oficiales de la Junta Electoral.',src:'InfiernoRojo / C5N',u:'https://www.infiernorojo.com/independiente/5-corte-1430-hs-votaron-13-628-socios/'},
  {d:'13/12',cat:'Dichos',t:'Agüero, al votar: "Lo primero será una auditoría"',x:'Sergio Agüero, que acompaña a Nakis, dijo al votar que la primera medida tendría que ser una auditoría y que hay mucho para trabajar en lo económico.',src:'El Argentino',u:'https://elargentino.com.ar/deportes/13/12/2026/independiente-votaron-los-candidatos-y-aguero-pidio-una-auditoria/'},
@@ -909,8 +914,8 @@ const PRESETS={
  ola:{n:'Ola Gaudio',part:38,red:0,v:{nakis:31,gaudio:53,sacco:6,gonzalez:6,simon:4}}};
 const PADRON=61811; // archivo de socios usado para el análisis por zonas
 /* RESULTADO OFICIAL: completar SOLO con el escrutinio oficial publicado (Junta Electoral o fuente citable) y poner ok:true.
-   votos = votos de cada lista; blancos y nulos aparte. Los porcentajes se calculan sobre votos válidos (las cinco listas). */
-const RESULT={ok:false,d:'',src:'',u:'',votos:{gaudio:0,nakis:0,sacco:0,gonzalez:0,simon:0},blancos:0,nulos:0,padron:62698};
+   votos = votos de cada lista; blancos y nulos aparte. Los porcentajes se calculan sobre el total de votos emitidos, como los informa el club. */
+const RESULT={ok:true,d:'13/12, noche',src:'Resultados finales difundidos por el club (La Nación, MDZ)',u:'https://www.lanacion.com.ar/deportes/futbol/independiente-elige-presidente-entre-cinco-listas-quienes-son-los-candidatos-nid13122026/',votos:{gaudio:10609,nakis:11387,sacco:818,gonzalez:135,simon:192},blancos:0,nulos:41,padron:62698};
 const PADRON_DEF=62698; // padrón definitivo publicado el 1/12 (Olé)
 const HIST=[{y:2011,v:11661,p:null,g:'Javier Cantero (Independiente Místico)',pc:'59,96'},{y:2014,v:8200,p:44000,g:'Hugo Moyano (Agrupación Independiente)',pc:'69'},{y:2017,v:6485,p:null,g:'Hugo Moyano (Agrupación Independiente)',pc:'89',note:'votó el 12% del padrón'},{y:2022,v:15980,p:48666,g:'Fabián Doman (Unidad Independiente)',pc:'72'}];
 const POLLS=[
@@ -923,6 +928,8 @@ const POLLS=[
 const UCP=[['Octubre 2026',32230],['Septiembre 2026',11128],['Vitalicios',8977],['Agosto 2026',4226],['Julio 2026',1350],['Enero a junio 2026',3897]];
 const ZONAS=[['CABA',13337],['Avellaneda',12545],['Lanús',4741],['Quilmes',3540],['Lomas de Zamora',2312],['Resto sur GBA',3513],['Resto GBA y La Plata',9722],['Interior y exterior',12101]];
 const SRC=[
+ ['Resultados finales: Luciano Nakis, nuevo presidente (La Nación, 13/12/2026)','https://www.lanacion.com.ar/deportes/futbol/independiente-elige-presidente-entre-cinco-listas-quienes-son-los-candidatos-nid13122026/'],
+ ['Resultados de las elecciones (MDZ, 13/12/2026)','https://www.mdzol.com/deportes/2026/12/13/en-vivo-independiente-celebra-unas-elecciones-record-para-definir-a-su-nuevo-presidente-2001916.html'],
  ['Récord de votantes y horario extendido (InfiernoRojo, 13/12/2026)','https://www.infiernorojo.com/independiente/eleccion-historica-en-independiente-se-rompio-el-record-de-votantes/'],
  ['Cortes de participación (C5N, 13/12/2026)','https://www.c5n.com/deportes/independiente-elecciones-en-vivo-13-diciembre-2026'],
  ['Más de 20 mil votantes (NewsDigitales, 13/12/2026)','https://www.newsdigitales.com/deportes/352400-en-vivo-elecciones-en-independiente-ya-votaron-mas-de-20-mil-socios/'],
@@ -1219,14 +1226,14 @@ if(RESULT.ok){(()=>{try{
  const V=RESULT.votos,keys=Object.keys(V),val=keys.reduce((a,k)=>a+V[k],0);if(!val)return;
  const emit=val+(RESULT.blancos||0)+(RESULT.nulos||0),part=emit/(RESULT.padron||PADRON_DEF)*100;
  const ord=[...keys].sort((a,b)=>V[b]-V[a]),w=ord[0],s2=ord[1],L=k=>LISTS.find(l=>l.k===k)||{n:k,full:k,ag:''};
- const pc=k=>V[k]/val*100,seats=seatsCalc(V);
+ const pc=k=>V[k]/emit*100,seats=seatsCalc(V);
  const dif=V[w]-V[s2],pts=pc(w)-pc(s2),rec=emit>15980;
  const bars=ord.map(k=>`<div class="rsBar${k===w?' w':''}"><div class="n">${esc(L(k).n)}<small>${esc(L(k).ag)}</small></div><div class="rsTr"><i style="width:${pc(k).toFixed(2)}%"></i>${PROJ.v[k]!=null?`<u style="left:${Math.min(99.5,PROJ.v[k])}%" title="Proyección: ${dec(PROJ.v[k])}%"></u>`:''}</div><div class="v"><b>${dec(pc(k))}%</b><small>${fmt(V[k])} votos</small></div></div>`).join('');
  const bn=(RESULT.blancos||0)+(RESULT.nulos||0);
  const A=$('resultados');A.innerHTML=`<div class="ph"><h2 id="rsT">Resultado oficial</h2><span class="rsSt">Escrutinio oficial${RESULT.d?' · '+esc(RESULT.d):''}</span></div>
- <div class="rsWin"><div class="l"><span class="rsKick">Presidente electo de Independiente 2027–2030</span><h3><em>${esc(L(w).full)}</em></h3><p>${esc(L(w).ag)} · ganó con el ${dec(pc(w))}% de los votos válidos y se queda con ${seats[w]} de los 90 representantes.</p></div>
+ <div class="rsWin"><div class="l"><span class="rsKick">Presidente electo de Independiente 2027–2030</span><h3><em>${esc(L(w).full)}</em></h3><p>${esc(L(w).ag)} · ganó con el ${dec(pc(w))}% de los votos y se queda con ${seats[w]} de los 90 representantes.</p></div>
  <div class="rsKp"><div><b>${fmt(emit)}</b><span>socios votaron</span></div><div><b>${dec(part)}%</b><span>participación${rec?' (récord)':''}</span></div><div><b>+${fmt(dif)}</b><span>votos de diferencia</span></div><div><b>${dec(pts)}</b><span>puntos sobre el segundo</span></div></div></div>
- <div class="rsBody"><div class="rsBars">${bars}</div><div class="rsLeg"><span><i></i>Marca: dónde lo ubicaba nuestra proyección del ${esc(PROJ.d)}</span>${bn?`<span>Votos en blanco y nulos: ${fmt(bn)} (no cuentan en el porcentaje)</span>`:''}</div>${RESULT.src?`<p class="rsSrc">Fuente: ${RESULT.u?`<a href="${esc(RESULT.u)}" target="_blank" rel="noopener">${esc(RESULT.src)}</a>`:esc(RESULT.src)}</p>`:''}</div>`;
+ <div class="rsBody"><div class="rsBars">${bars}</div><div class="rsLeg"><span><i></i>Marca: dónde lo ubicaba nuestra proyección del ${esc(PROJ.d)}</span><span>Porcentajes sobre ${fmt(emit)} votos emitidos, como los informó el club${bn?`; ${fmt(bn)} votos no fueron para ninguna lista (blancos, nulos o impugnados)`:''}.</span></div>${RESULT.src?`<p class="rsSrc">Fuente: ${RESULT.u?`<a href="${esc(RESULT.u)}" target="_blank" rel="noopener">${esc(RESULT.src)}</a>`:esc(RESULT.src)}</p>`:''}</div>`;
  A.hidden=false;
  const top3=ord.slice(0,3),err=keys.reduce((a,k)=>a+Math.abs(pc(k)-(PROJ.v[k]||0)),0)/keys.length,pw=Object.keys(PROJ.p).sort((a,b)=>PROJ.p[b]-PROJ.p[a])[0];
  const df=x=>`<td class="${x>=0?'rsUp':'rsDn'}">${x>=0?'+':'−'}${dec(Math.abs(x))}</td>`;
