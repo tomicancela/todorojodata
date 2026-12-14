@@ -287,6 +287,55 @@ footer{font-size:13px;color:var(--mut)}
 .nosCard b{font-family:"Barlow Condensed",sans-serif;font-style:italic;font-weight:900;font-size:30px;color:#E30613;line-height:1}
 .nosCard h3{margin:4px 0 6px;font-size:22px;font-style:italic;font-weight:900;text-transform:uppercase}
 .nosCard p{margin:0}
+.m-kick2{font:800 13px 'Barlow Condensed',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--red2);margin:0 0 4px}
+.m-big{border:4px solid var(--ink);box-shadow:8px 8px 0 var(--ink);padding:22px;margin:18px 0 34px;background:var(--bg)}
+.m-verdict{background:#141414;color:#fff;padding:14px 18px;margin:0 0 18px;font:900 italic clamp(22px,3vw,30px)/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase} .m-verdict span{color:#ff4a55}
+.m-db{display:grid;grid-template-columns:90px 1fr 150px;gap:12px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}
+.m-dbN{font:900 italic 19px 'Barlow Condensed',sans-serif;text-transform:uppercase}
+.m-dbT{position:relative;height:22px;background:var(--soft)} .m-dbT i{position:absolute;top:50%;transform:translate(-50%,-50%);display:block}
+.m-dbL{height:4px;background:#999;transform:translateY(-50%)!important} .m-dbP{width:16px;height:16px;border:3px solid var(--ink);border-radius:50%;background:var(--bg)} .m-dbR{width:16px;height:16px;border-radius:50%}
+.m-dbV{font-size:14px;text-align:right} .m-dbV em{font-style:normal;font-weight:700;margin-left:8px}
+.m-leg{display:flex;gap:18px;font-size:13px;color:var(--mut);margin:10px 0 0;flex-wrap:wrap} .m-leg i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.m-pts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:18px} .m-pts div{border-top:4px solid var(--ink);padding-top:8px} .m-pts b.n{display:block;font:900 italic 34px/1 'Barlow Condensed',sans-serif}
+table.m-pl td,table.m-pl th{padding:8px 8px;border-bottom:1px solid var(--line);text-align:right} table.m-pl td:nth-child(2),table.m-pl th:nth-child(2){text-align:left} table.m-pl th{font:800 13px 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.06em;border-bottom:3px solid var(--ink)}
+table.m-pl tr.m-own td{background:#fff3c4} table.m-pl tr.m-real td{background:#141414;color:#fff;border:0}
+.m-two{display:grid;grid-template-columns:1fr 1fr;gap:22px} @media(max-width:760px){.m-two{grid-template-columns:1fr}.m-db{grid-template-columns:70px 1fr;}.m-dbV{grid-column:1/-1;text-align:left}table.m-pl{font-size:13px}table.m-pl .m-hm{display:none}}
+.m-vs{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;margin:8px 0} .m-vs .m-bx{height:34px;background:var(--soft);position:relative} .m-vs .m-bx i{position:absolute;left:0;top:0;bottom:0;background:var(--ink)}
+.m-closed{display:inline-block;background:#141414;color:#fff;font:800 13px 'Barlow Condensed',sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;margin-bottom:10px}
+.m-sqs{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:22px 28px;margin-top:20px} .m-sq.wide{grid-column:1/-1}
+.m-sq h4{font:800 17px/1.15 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:0 0 8px;border-top:4px solid var(--ink);padding-top:8px}
+.m-sb{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 70px;gap:8px;align-items:center;font-size:14px;padding:3px 0} .m-sb div{height:14px;background:var(--soft)} .m-sb i{display:block;height:100%;background:#555} .m-sb b{text-align:right} .m-sb em{font-style:normal;color:var(--mut);font-weight:500}
+@media(max-width:560px){.m-sqs{grid-template-columns:1fr}}
+.m-cmp{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px} .m-cmp div{background:var(--soft);padding:12px} .m-cmp b{display:block;font:900 italic 26px/1 'Barlow Condensed',sans-serif}
+@media(max-width:560px){.m-cmp{grid-template-columns:1fr}}
+.m-acards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:10px}
+.m-acards>div{border-top:4px solid var(--red);padding-top:10px} .m-acards h4{font:900 italic 22px/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:4px 0 6px} .m-acards p{font-size:15px;margin:0}
+.m-tag{font:800 12px 'Barlow Condensed',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--red2)}
+.m-pend{background:#ffe14d;padding:0 3px} .m-x{display:inline-block;font:800 11px 'Barlow Condensed',sans-serif;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--mut);color:var(--mut);padding:0 5px;margin-left:4px}
+
+
+.m-ph{display:grid;grid-template-columns:260px 1fr;gap:24px;padding:22px 0;border-top:4px solid var(--ink)}
+.m-phH{display:flex;gap:12px;align-items:flex-start}.m-phH>b{font:900 italic 44px/0.9 'Barlow Condensed',sans-serif;color:var(--red)}
+.m-tl{list-style:none;margin:0;padding:0 0 0 18px;border-left:3px solid var(--line)}
+.m-tl li{position:relative;display:grid;grid-template-columns:62px 1fr;gap:10px;padding:6px 0 12px}
+.m-tl li::before{content:'';position:absolute;left:-26px;top:12px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:3px solid var(--ink)}
+.m-d{font:800 18px 'Barlow Condensed',sans-serif}.m-t{margin:0;font-weight:600}
+.m-last .m-tl li::before{background:var(--red);border-color:var(--red)}
+.m-more{display:inline-block;margin-top:18px;background:#141414;color:#fff;padding:10px 16px;font:800 16px 'Barlow Condensed',sans-serif;text-transform:uppercase;text-decoration:none}
+@media(max-width:760px){.m-ph{grid-template-columns:1fr;gap:10px}}
+
+/* Post elección (14/12) */
+.eHead{background:var(--red);color:#fff}.eHead h2{color:#fff;font-size:clamp(36px,6vw,58px)}.eHead p{color:#fff}
+.eK{font:800 13px 'Barlow Condensed',sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.85;margin:0 0 4px}
+.eChips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.eChips a{border:2px solid #fff;color:#fff;padding:6px 12px;font:800 15px 'Barlow Condensed',sans-serif;text-transform:uppercase;text-decoration:none}.eChips a:hover,.eChips a:focus-visible{background:#fff;color:var(--red);outline:none}
+.qva{padding:18px 20px}.qvaK{font:800 13px 'Barlow Condensed',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#E30613}
+.qva h2{margin:4px 0 12px;font-size:clamp(26px,3.4vw,32px);color:#141414}.qva h3{font-size:18px;color:#141414;margin:0}.qva p{margin:4px 0 0;color:#141414}
+.qvaG{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.qvaG>div{border-top:4px solid #141414;padding-top:8px}.qva mark{background:#ffe14d;color:#141414;padding:0 4px}
+.hbars{display:grid;gap:8px}.hbar{display:grid;grid-template-columns:52px 1fr 80px;gap:10px;align-items:center}.hbar span{font:800 18px 'Barlow Condensed',sans-serif}.hbar div{height:22px;background:var(--soft)}.hbar i{display:block;height:100%;background:#555}.hbar.now i{background:var(--red)}.hbar b{text-align:right}
+table.aT td,table.aT th{padding:8px;border-bottom:1px solid var(--line);text-align:left}table.aT .n{text-align:right}table.aT th{font:800 13px 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.06em;border-bottom:3px solid var(--ink)}table.aT tr.w td{background:#E30613;color:#fff}table.aT tr.w .note{color:#fff;opacity:.85}
+.arch{border-top:4px solid var(--ink);margin-top:14px}.arch summary{cursor:pointer;padding:12px 0;font:900 italic 24px 'Barlow Condensed',sans-serif;text-transform:uppercase;list-style:none}.arch summary::-webkit-details-marker{display:none}.arch summary::after{content:' +';color:var(--red)}.arch[open] summary::after{content:' −'}.archB{padding:0 0 18px}
+table.m-pl tr.m-own td{color:#141414}
+#elecSeats svg{max-width:420px;display:block}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -298,169 +347,116 @@ footer{font-size:13px;color:var(--mut)}
 <header class="band top" id="inicio">
  <div class="wrap">
   <div class="kick">C.A. INDEPENDIENTE · ELECCIONES DEL 13 DE DICIEMBRE DE 2026</div>
-  <h1>Cinco listas, una sola vuelta:<br>gana el que tenga un voto más</h1>
-  <p class="lead">No hay balotaje: la lista más votada se queda con la presidencia y 60 de los 90 representantes. Con cinco listas en carrera, ganar puede costar menos del 40% de los votos. Lo que define es cuántos socios van a votar y a quién movilizás.</p>
-  <p class="kick" style="margin:0">HOY, DOMINGO 13/12 · DE 9 A 19 H (SE EXTENDIÓ UNA HORA) · MESAS 1 A 30 POR LEVALLE 425 · MESAS 31 A 70 POR AV. MITRE 470</p>
+  <h1>Luciano Nakis,<br>presidente electo</h1>
+  <p class="lead">Ganó con el 49,1% de los votos, 778 más que Gastón Gaudio. Votaron 23.182 socios, el 37% del padrón: la elección con más votantes de la historia del club.</p>
   <section id="resultados" class="rs" aria-labelledby="rsT" hidden></section>
-  <section id="resComp" class="rs" aria-labelledby="rsCT" hidden></section>
-  <div class="padBand" id="padron-consulta"><div><h3>¿Votás hoy?</h3><p>Fijate si estás habilitado, en qué mesa votás y por qué entrada te toca.</p></div><a href="https://cai.boleteriavip.com.ar/app/elecciones" target="_blank" rel="noopener">Consultá el padrón →</a></div>
-  <div class="kpis">
-   <div class="kpi"><b id="dias">—</b><span>días para la elección</span></div>
-   <div class="kpi"><b>62.698</b><span>socios habilitados en el padrón definitivo</span></div>
-   <div class="kpi"><b>15.980</b><span>votantes en 2022, el récord</span></div>
-   <div class="kpi"><b>5</b><span>listas: algo que no pasaba desde 1958</span></div>
-  </div>
-  <section id="projStrip" class="proj" aria-labelledby="projT"></section>
+  <section class="rs qva" aria-labelledby="qvaT"><span class="qvaK">Qué viene ahora</span><h2 id="qvaT">De la elección a la gestión</h2>
+   <div class="qvaG"><div><h3>Asunción</h3><p>Fecha <mark>a confirmar</mark>: la cargamos cuando el club la informe.</p></div><div><h3>Primeros anuncios</h3><p>Las primeras medidas y nombramientos del presidente electo, cada uno con su fuente.</p></div><div><h3>Promesas a seguir</h3><p>Lo que se prometió en campaña, para controlar si se cumple. Acá empieza el control de gestión.</p></div></div></section>
  </div>
 </header>
 <nav class="band hubBand" id="secciones" aria-label="Secciones">
  <div class="wrap">
   <div class="hub">
-   <div class="hubG"><div class="hubRow"><button type="button" class="hubMain" data-go="proyeccion">Proyección del tablero</button><button type="button" class="hubArr" aria-expanded="false" aria-controls="sub1" aria-label="Elegir una parte de Proyección del tablero"></button></div>
-    <div class="hubSub" id="sub1" hidden><a href="#simulador">Simulador</a><a href="#resultado">Votos emitidos y asamblea</a><a href="#evolucion">Cómo viene la proyección</a><a href="#novedades">Qué cambió</a><a href="#pronostico">Probabilidad de ganar</a><a href="#reglas">Reglas</a><a href="#encuestas">Encuestas</a><a href="#participacion">Participación</a><a href="#padron">Padrón por zonas</a><a href="#historia">Cuánta gente vota</a><a href="#clubes">Otros clubes</a></div></div>
-   <div class="hubG"><div class="hubRow"><button type="button" class="hubMain" data-go="quienes">Los candidatos</button><button type="button" class="hubArr" aria-expanded="false" aria-controls="sub2" aria-label="Elegir una parte de Los candidatos"></button></div>
-    <div class="hubSub" id="sub2" hidden><a href="#listas">Quién es quién</a><a href="#contexto">Mapa político</a><a href="#medios">Medios y streams</a><a href="#chequeos">Verdadero o falso</a></div></div>
+   <div class="hubG"><div class="hubRow"><button type="button" class="hubMain" data-go="elecciones">Elecciones 2026</button><button type="button" class="hubArr" aria-expanded="false" aria-controls="sub1" aria-label="Elegir una parte de Elecciones 2026"></button></div>
+    <div class="hubSub" id="sub1" hidden><a href="#elecA">Resultado</a><a href="#elecB">Análisis</a><a href="#elecC">Cómo se llegó</a><a href="#elecD">Archivo</a></div></div>
+   <div class="hubG"><div class="hubRow"><button type="button" class="hubMain" data-go="encuesta">Encuesta</button><button type="button" class="hubArr" aria-expanded="false" aria-controls="sub6" aria-label="Elegir una parte de Encuesta"></button></div>
+    <div class="hubSub" id="sub6" hidden><a href="#encComp">Encuesta y urna</a><a href="#encPreg">Las 13 preguntas</a><a href="#encAnal">Qué nos dice</a></div></div>
    <div class="hubG"><div class="hubRow"><button type="button" class="hubMain" data-go="noticias">Noticias</button><button type="button" class="hubArr" aria-expanded="false" aria-controls="sub3" aria-label="Elegir una parte de Noticias"></button></div>
     <div class="hubSub" id="sub3" hidden><a href="#noticias">Noticias de la elección</a></div></div>
-   <div class="hubG"><div class="hubRow"><button type="button" class="hubMain" data-go="encuesta">Encuesta</button><button type="button" class="hubArr" aria-expanded="false" aria-controls="sub6" aria-label="Elegir una parte de Encuesta"></button></div>
-    <div class="hubSub" id="sub6" hidden><a href="#encResp">Responder la encuesta</a><a href="#encVoto">¿A quién votarías?</a><a href="#encRes">Todos los resultados</a></div></div>
    <div class="hubG"><div class="hubRow"><button type="button" class="hubMain" data-go="construccion">Construcción y fuentes</button><button type="button" class="hubArr" aria-expanded="false" aria-controls="sub5" aria-label="Elegir una parte de Construcción y fuentes"></button></div>
     <div class="hubSub" id="sub5" hidden><a href="#metodo">Cómo se calcula cada número</a><a href="#fuentes">Fuentes</a></div></div>
    <div class="hubG"><div class="hubRow"><button type="button" class="hubMain" data-go="nosotros">Quiénes somos</button><button type="button" class="hubArr" aria-expanded="false" aria-controls="sub7" aria-label="Elegir una parte de Quiénes somos"></button></div>
     <div class="hubSub" id="sub7" hidden><a href="#nosotros">Qué es Todo Rojo Data</a><a href="#nosQue">Qué vas a encontrar</a><a href="#nosComo">Cómo trabajamos</a></div></div>
-   
   </div>
  </div>
 </nav>
 
-<section class="band" id="simulador" data-page="proyeccion">
+<div class="band eHead" id="elecciones" data-page="elecciones"><div class="wrap"><p class="eK">C.A. Independiente · 13 de diciembre de 2026</p><h2>Elecciones 2026</h2>
+ <p>Todo lo que dejó la elección: el resultado, el análisis, cómo se llegó y el archivo de la campaña.</p>
+ <nav class="eChips" aria-label="Partes de Elecciones 2026"><a href="#elecA">A · Resultado</a><a href="#elecB">B · Análisis</a><a href="#elecC">C · Cómo se llegó</a><a href="#elecD">D · Archivo</a></nav></div></div>
+<section class="band" id="elecA" data-page="elecciones">
  <div class="wrap">
-  <h2>Simulador de la urna</h2>
-  <p style="max-width:none">Arranca en la <strong>proyección del tablero</strong>: los números que salen de procesar los sondeos y la participación esperada a la fecha de la última actualización (el método está en "Cómo se calcula"). Podés mover cualquier control para armar tu propio escenario; el botón "Volver a la proyección" lo deja como estaba.</p>
-  <div id="simMode" class="cond" style="font-size:19px;font-weight:800;padding:10px 14px;background:var(--ink);color:var(--bg);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between"></div>
-  <div class="grid2">
-   <div class="ctrl">
-    <div class="presets"><button type="button" id="toProj">Volver a la proyección</button></div>
-    <p class="note" style="margin:0">Otros escenarios para comparar:</p>
-    <div class="presets" id="presets"></div>
-    <div class="row"><label for="part">Participación</label><input type="range" id="part" min="10" max="50" step="0.1"><output id="partO"></output></div>
-    <div id="sliders" class="ctrl"></div>
-   </div>
-   <div class="res" id="resultado" aria-live="polite">
-    <div><span class="note">Votos emitidos estimados</span><div class="big" id="emit">—</div></div>
-    <div class="bars" id="bars"></div>
-    <div id="verdict" class="cond" style="font-size:22px;font-weight:800"></div>
-    <div><span class="note">Representantes de socios (90)</span><div class="seats" id="seats" aria-hidden="true"></div><div id="seatTxt" class="note" style="margin-top:6px"></div></div>
-   </div>
+  <p class="m-kick2">A · Resultado</p><h2>El resultado, en números</h2>
+  <p>Escrutinio oficial difundido por el club el 13/12 (La Nación, MDZ). Nakis gobernará hasta diciembre de 2030.</p>
+  <div class="m-two">
+   <div class="m-big" style="margin-top:0"><h3>Votos por lista</h3>
+    <div class="scroll"><table class="aT"><thead><tr><th>Lista</th><th class="n">Votos</th><th class="n">%</th><th class="n">Repres.</th></tr></thead><tbody><tr class="w"><td><b>Nakis</b><br><span class="note">Lista Roja</span></td><td class="n">11.387</td><td class="n"><b>49,1%</b></td><td class="n">60</td></tr><tr><td><b>Gaudio</b><br><span class="note">Gente de Independiente</span></td><td class="n">10.609</td><td class="n"><b>45,8%</b></td><td class="n">27</td></tr><tr><td><b>Sacco</b><br><span class="note">MIA + Puro Sentimiento Rojo</span></td><td class="n">818</td><td class="n"><b>3,5%</b></td><td class="n">2</td></tr><tr><td><b>Simón</b><br><span class="note">Auténticos Rojos</span></td><td class="n">192</td><td class="n"><b>0,8%</b></td><td class="n">1</td></tr><tr><td><b>González</b><br><span class="note">Agrupación Independiente</span></td><td class="n">135</td><td class="n"><b>0,6%</b></td><td class="n">0</td></tr></tbody></table></div>
+    <p class="note" style="margin-top:10px">Porcentajes sobre 23.182 votos emitidos, como los informó el club; 41 votos no fueron para ninguna lista (blancos, nulos o impugnados). Representantes: cálculo del tablero con el artículo 71 del estatuto, no un dato oficial.</p></div>
+   <div class="m-big" style="margin-top:0"><h3>Los 90 representantes de socios</h3><div id="elecSeats"></div>
+    <p class="note" style="margin-top:6px">La lista ganadora se queda con 60; los otros 30 se reparten en proporción a los votos de las demás (art. 71).</p></div>
   </div>
+  <div class="m-big" style="margin-top:0"><h3>Cuánta gente vota en Independiente</h3>
+   <div class="hbars"><div class="hbar"><span>2011</span><div><i style="width:50.3%"></i></div><b>11.661</b></div><div class="hbar"><span>2014</span><div><i style="width:35.4%"></i></div><b>≈8.200</b></div><div class="hbar"><span>2017</span><div><i style="width:28.0%"></i></div><b>6.485</b></div><div class="hbar"><span>2022</span><div><i style="width:68.9%"></i></div><b>15.980</b></div><div class="hbar now"><span>2026</span><div><i style="width:100.0%"></i></div><b>23.182</b></div></div>
+   <p class="note" style="margin-top:10px">Votantes en cada elección. 2026 fue la elección con más votantes de la historia del club: 7.202 más que el récord anterior, de 2022. En 2017 votó apenas el 12% del padrón.</p></div>
  </div>
 </section>
+<section class="band" id="elecB" data-page="elecciones"><div class="wrap">
+<p class="m-kick2">B · Análisis</p><h2>Qué nos dejó el resultado</h2>
+<p>Con los votos oficiales sobre la mesa, este análisis repasa qué anticipó bien la proyección, en qué se desvió y qué dijeron los números de la elección.</p>
 
-<section class="band" id="evolucion" data-page="proyeccion">
+<div class="m-big">
+<div class="m-verdict">La proyección <span>no acertó el ganador</span></div>
+<h3>La proyección se acercó al resultado de Gaudio; el desvío estuvo en la distribución del resto de los votos</h3>
+<p>La última proyección del tablero le daba a Gaudio el 45,1% y sacó el 45,8%: una diferencia de 0,7 puntos. El desvío estuvo en cómo distribuyó el resto de los votos.</p>
+<div class="m-db"><b class="m-dbN">Nakis</b><div class="m-dbT"><i class="m-dbL" style="left:74.18181818181819%;width:15.127285276193925%"></i><i class="m-dbP" style="left:74.18181818181819%"></i><i class="m-dbR" style="left:89.3091034580121%;background:var(--red)"></i></div><span class="m-dbV">40,8 → <b>49,1</b><em style="color:var(--red2)">+8,3</em></span></div><div class="m-db"><b class="m-dbN">Gaudio</b><div class="m-dbT"><i class="m-dbL" style="left:82.0%;width:1.2071905318389557%"></i><i class="m-dbP" style="left:82.0%"></i><i class="m-dbR" style="left:83.20719053183896%;background:var(--ink)"></i></div><span class="m-dbV">45,1 → <b>45,8</b><em style="color:#0a7d33">+0,7</em></span></div><div class="m-db"><b class="m-dbN">Sacco</b><div class="m-dbT"><i class="m-dbL" style="left:6.415635955796425%;width:6.493454953294483%"></i><i class="m-dbP" style="left:12.909090909090908%"></i><i class="m-dbR" style="left:6.415635955796425%;background:var(--ink)"></i></div><span class="m-dbV">7,1 → <b>3,5</b><em style="color:var(--red2)">−3,6</em></span></div><div class="m-db"><b class="m-dbN">González</b><div class="m-dbT"><i class="m-dbL" style="left:1.0588152249786276%;width:8.032093865930463%"></i><i class="m-dbP" style="left:9.090909090909092%"></i><i class="m-dbR" style="left:1.0588152249786276%;background:var(--ink)"></i></div><span class="m-dbV">5,0 → <b>0,6</b><em style="color:var(--red2)">−4,4</em></span></div><div class="m-db"><b class="m-dbN">Simón</b><div class="m-dbT"><i class="m-dbL" style="left:1.5058705421918257%;width:2.1304930941718108%"></i><i class="m-dbP" style="left:3.6363636363636362%"></i><i class="m-dbR" style="left:1.5058705421918257%;background:var(--ink)"></i></div><span class="m-dbV">2,0 → <b>0,8</b><em style="color:var(--red2)">−1,2</em></span></div>
+<div class="m-leg"><span><i style="border:3px solid var(--ink);width:10px;height:10px"></i>Proyección final (13/12, 18 h)</span><span><i style="background:var(--ink)"></i>Resultado oficial</span><span>Porcentajes sobre 23.182 votos emitidos</span></div>
+<div class="m-pts">
+<div><b class="n">0,7 pts</b>fue el error en Gaudio: casi exacto.</div>
+<div><b class="n">+8,3 pts</b>sacó Nakis por encima de lo proyectado.</div>
+<div><b class="n">14,1% → 4,9%</b>las tres listas chicas juntas: sacaron 9,2 puntos menos de lo que les asignaba la proyección.</div>
+</div>
+<p class="note" style="margin-top:14px">Los 9,2 puntos que les sobraban a las listas chicas son casi los mismos que le faltaron a Nakis. No podemos saber si fueron los mismos votantes: es una coincidencia de números, no un dato sobre a quién votó cada socio. La proyección le daba a Gaudio un 63% de probabilidad de ganar; el error promedio por lista fue de 3,6 puntos.</p>
+</div>
+
+<div class="m-big">
+<p class="m-kick2">Encuestas</p><h3>Qué encuestas se acercaron más</h3>
+<p>Comparamos cada sondeo publicado con el resultado. Para que sean comparables, a todos les sacamos los indecisos y los que no iban a votar.</p>
+<div style="overflow-x:auto"><table class="m-pl"><thead><tr><th>#</th><th>Fuente</th><th>Gaudio</th><th>Nakis</th><th>Otros</th><th>Error prom. (pts)</th><th class="m-hm">¿Ganador?</th></tr></thead><tbody><tr class="m-own"><td>1</td><td><b>Encuesta del tablero</b><br><span class="note">46 respuestas, sin indecisos</span></td><td>46,3</td><td>48,8</td><td>4,9</td><td><b>0,3</b></td><td>Sí</td></tr><tr class=""><td>2</td><td><b>Matías Martínez</b><br><span class="note">Promedio de 4 sondeos</span></td><td>51,8</td><td>41,1</td><td>7,1</td><td><b>5,4</b></td><td>No</td></tr><tr class="m-own"><td>3</td><td><b>Proyección del tablero</b><br><span class="note">Proyección final (13/12)</span></td><td>45,1</td><td>40,8</td><td>14,1</td><td><b>6,1</b></td><td>No</td></tr><tr class=""><td>4</td><td><b>Pablo Scoglio</b><br><span class="note">Sondeo en redes</span></td><td>34,3</td><td>58,0</td><td>7,7</td><td><b>7,7</b></td><td>Sí</td></tr><tr class=""><td>5</td><td><b>Rojos de Pasión</b><br><span class="note">Medio partidario</span></td><td>56,0</td><td>36,0</td><td>8,0</td><td><b>8,8</b></td><td>No</td></tr><tr class=""><td>6</td><td><b>OrgulloRojo (2ª)</b><br><span class="note">Votación en redes, 10.434 votos</span></td><td>61,2</td><td>29,3</td><td>9,5</td><td><b>13,3</b></td><td>No</td></tr><tr class=""><td>7</td><td><b>Espacio Rojo</b><br><span class="note">Sondeo, 1.902 participaciones</span></td><td>22,4</td><td>69,6</td><td>8,0</td><td><b>15,6</b></td><td>Sí</td></tr><tr class="m-real"><td></td><td><b>Resultado oficial</b></td><td>45,8</td><td>49,2</td><td>4,9</td><td>—</td><td></td></tr></tbody></table></div>
+<p class="note" style="margin-top:10px">Error promedio: diferencia media, en puntos, entre lo que daba cada sondeo y el resultado (Gaudio, Nakis y el resto de las listas). Resultado sobre los votos a listas. No incluimos el sondeo de Eleven ComPol (septiembre) porque medía imagen, antes de que se conocieran las fórmulas. En amarillo, lo del tablero. Como acá se agrupa en tres (Gaudio, Nakis y el resto), el error de la proyección da 6,1 y no los 3,6 por lista del panel anterior.</p>
+</div>
+
+<div class="m-two">
+<div class="m-big" style="margin-top:0">
+<p class="m-kick2">Participación</p><h3>Votó más gente de la proyectada</h3>
+<div class="m-cmp"><div><b>34,5%</b>proyección<br><span class="note">≈ 21.631 votantes</span></div><div style="background:#141414;color:#fff"><b>37,0%</b>votó<br><span style="opacity:.7;font-size:13px">23.182 votantes</span></div><div><b>+1.551</b>socios más<br><span class="note">de lo proyectado</span></div></div>
+<p style="margin-top:12px">Fue la elección con más votantes de la historia del club: el récord anterior era de 15.980, en 2022.</p>
+</div>
+<div class="m-big" style="margin-top:0">
+<p class="m-kick2">Listas chicas</p><h3>Sumaron más que la diferencia</h3>
+<div class="m-vs"><span>Sacco + Simón + González</span><div class="m-bx"><i style="width:100%"></i></div><b>1.145</b></div>
+<div class="m-vs"><span>Diferencia Nakis–Gaudio</span><div class="m-bx"><i style="width:67.9475982532751%;background:var(--red)"></i></div><b>778</b></div>
+<p style="margin-top:12px">Las tres listas que quedaron detrás de los dos primeros sumaron 1.145 votos, más que los 778 que separaron a Nakis de Gaudio.</p>
+<p class="note">Es un dato de tamaño, no una suposición: no sabemos a quién habrían votado esos socios sin esas listas.</p>
+</div></div>
+<div class="m-acards">
+<div><span class="m-tag">Participación</span><h4>Más de 21 mil, desde el 3/12</h4><p>En las transmisiones de periodistas partidarios, propias y en medios deportivos, se hablaba de entre 15 y 18 mil votantes, y algunos de acercarse a 20 mil. Desde el 3/12, el tablero proyectaba una participación del 34,5%: unos 21.631 votantes. Votaron 23.182.</p></div>
+<div><span class="m-tag">Polarización</span><h4>Cinco listas, dos candidatos</h4><p>Antes de la elección, el tablero planteaba que con cinco listas se podía ganar con menos del 40%. No pasó: Nakis y Gaudio sumaron el 94,9% de los votos y el ganador llegó al 49,1%.</p></div>
+<div><span class="m-tag">Reglas</span><h4>Menos de la mitad de los votos, dos tercios de la asamblea</h4><p>Con el 49,1% de los votos, la Lista Roja se queda con 60 de los 90 representantes de socios (el 67%), porque el estatuto le da 60 a la lista ganadora (art. 71).</p></div>
+<div><span class="m-tag">Récord</span><h4>Casi la mitad más que en 2022</h4><p>Votaron 23.182 socios, 7.202 más que los 15.980 de 2022: un 45% más.</p></div>
+</div>
+</div></section>
+<section class="band" id="elecC" data-page="elecciones"><div class="wrap"><p class="m-kick2">C · Cómo se llegó</p><h2>Cómo se llegó al 13/12</h2>
+<p>Los momentos que marcaron la campaña, del armado de las listas al resultado. Cada hito lleva a la nota original.</p><div class="m-ph"><div class="m-phH"><b>1</b><div><h3>El armado</h3><span class="note">Alianzas y listas · 24 de agosto al 24 de noviembre</span></div></div><ul class="m-tl"><li><span class="m-d">24/08</span><div><span class="m-tag">Alianzas</span><p class="m-t">Agüero confirma que apoyará a Nakis y a la Lista Roja</p><span class="note">El Intransigente / El Economista · <a href="https://elintransigente.com/2026/09/kun-aguero-independiente-lista-roja/" target="_blank" rel="noopener">ver la noticia</a></span></div></li><li><span class="m-d">29/09</span><div><span class="m-tag">Alianzas</span><p class="m-t">Gaudio confirma su candidatura con el apoyo de Bochini</p><span class="note">El Gráfico / 442 · <a href="https://elgrafico.com.ar/articulo/primera-division/103062/acompaniado-de-bochini-y-el-sponsor-mas-grande-de-la-historia-gaston-gaudio-revelo-que-sera-candidato-a-presidente-de-independiente" target="_blank" rel="noopener">ver la noticia</a></span></div></li><li><span class="m-d">16/10</span><div><span class="m-tag">Alianzas</span><p class="m-t">Bertoni baja su candidatura en Auténticos Rojos y se suma a la Lista Roja de Nakis</p><span class="note">MDZ / Loco x el Rojo · <a href="https://locoxelrojo.com/independiente/2026/10/16/bertoni-se-bajo-de-la-candidatura-y-se-acerca-al-espacio-de-nakis/" target="_blank" rel="noopener">ver la noticia</a></span></div></li><li><span class="m-d">01/11</span><div><span class="m-tag">Alianzas</span><p class="m-t">Fabio Fernández se suma a Gaudio</p><span class="note">Rojos de Pasión · <a href="http://www.lacalderadeldiablo.net/2026/11/fabio-fernandez-acompanare-gaston-gaudio.html" target="_blank" rel="noopener">ver la noticia</a></span></div></li><li><span class="m-d">22/11</span><div><span class="m-tag">Política</span><p class="m-t">Macri le pide a Sacco que se baje</p><span class="note">La Política Online · <a href="https://www.lapoliticaonline.com/futbol/independiente-macri-llamo-a-quique-sacco-para-que-se-baje-de-la/" target="_blank" rel="noopener">ver la noticia</a></span></div></li><li><span class="m-d">24/11</span><div><span class="m-tag">Alianzas</span><p class="m-t">Puro Sentimiento Rojo deja a Gaudio y se suma a Sacco</p><span class="note">La Política Online · <a href="https://www.lapoliticaonline.com/futbol/el-espacio-de-gaudio-se-rompio-y-la-agrupacion-de-grinbank-cerro-con-sacco/" target="_blank" rel="noopener">ver la noticia</a></span></div></li><li><span class="m-d">24/11</span><div><span class="m-tag">Elección</span><p class="m-t">Se oficializan cinco listas, un récord para el club</p><span class="note">Infobae · <a href="https://www.infobae.com/deportes/2026/11/24/sorpresa-en-las-elecciones-de-independiente-cinco-candidatos-presentaron-sus-listas-y-marcaran-un-hito-en-la-historia-del-club/" target="_blank" rel="noopener">ver la noticia</a></span></div></li></ul></div><div class="m-ph"><div class="m-phH"><b>2</b><div><h3>La campaña</h3><span class="note">Propuestas y polémicas · 28 de octubre al 5 de diciembre</span></div></div><ul class="m-tl"><li><span class="m-d">28/10</span><div><span class="m-tag">Propuestas</span><p class="m-t">Gaudio presenta la "Ciudad Roja": el predio El Pato, frente al estadio, para la pensión y nuevas canchas</p><span class="note">Infobae / El Economista · <a href="https://www.infobae.com/deportes/2026/10/28/gaston-gaudio-candidato-a-presidente-de-independiente-vamos-a-crear-la-ciudad-roja-tenemos-que-aprovechar-el-estadio/" target="_blank" rel="noopener">ver la noticia</a></span></div></li><li><span class="m-d">18/11</span><div><span class="m-tag">Propuestas</span><p class="m-t">La Lista Roja presenta su proyecto y su estructura de fútbol</p><span class="note">Loco x el Rojo · <a href="https://locoxelrojo.com/independiente/2026/11/18/lista-roja-presento-su-proyecto/" target="_blank" rel="noopener">ver la noticia</a></span></div></li><li><span class="m-d">25/11</span><div><span class="m-tag">Elección</span><p class="m-t">Amenaza de muerte contra Gaudio; Nakis lo denuncia ante la Justicia</p><span class="note">La Nación / Doble Amarilla · <a href="https://www.lanacion.com.ar/deportes/futbol/independiente/amenazaron-de-muerte-a-gaston-gaudio-en-plena-campana-para-la-presidencia-de-independiente-no-vale-nid25112026/" target="_blank" rel="noopener">ver la noticia</a></span></div></li><li><span class="m-d">27/11</span><div><span class="m-tag">Propuestas</span><p class="m-t">Nakis y Agüero presentan la "Ciudad Deportiva" en Villa Domínico</p><span class="note">Doble Amarilla · <a href="https://www.dobleamarilla.com.ar/rosca/el--kun--aguero-conto-detalles-del-proyecto-que-tienen-con-luciano-nakis-de-la-ciudad-deportiva-de-independiente_a6b0a25873a5d2d235dacf3b0" target="_blank" rel="noopener">ver la noticia</a></span></div></li><li><span class="m-d">27/11</span><div><span class="m-tag">Sponsors</span><p class="m-t">Nakis presenta su sponsor: el grupo Easygo (Stake), USD 20 millones en cuatro años</p><span class="note">Doble Amarilla · <a href="https://www.dobleamarilla.com.ar/liga-/el-sponsor-de-mas-de-usd-20-millones-que-luciano-nakis-consiguio-para-independiente-si-gana-las-elecciones_a6b09c55a1ecb6d3937876fc7" target="_blank" rel="noopener">ver la noticia</a></span></div></li><li><span class="m-d">01/12</span><div><span class="m-tag">Elección</span><p class="m-t">Padrón definitivo: 62.698 socios habilitados</p><span class="note">Olé · <a href="https://www.ole.com.ar/independiente/independiente-gastongaudio-lucianonakis-enriquesacco-danielgonzalez-adriansimon_0_pheFGXTZEd.html" target="_blank" rel="noopener">ver la noticia</a></span></div></li><li><span class="m-d">01/12</span><div><span class="m-tag">Elección</span><p class="m-t">Se suspende el debate de la UNDAV: Gaudio fue el único que no aceptó</p><span class="note">Doble Amarilla / Diario Popular / LPO · <a href="https://dobleamarilla.com.ar/rosca/por-la-ausencia-de-gaudio--se-suspendio-el-debate-presidencial-de-independiente-en-la-universidad-de-avellaneda_a6b0efb4c4deac24926eb5461" target="_blank" rel="noopener">ver la noticia</a></span></div></li><li><span class="m-d">03/12</span><div><span class="m-tag">Propuestas</span><p class="m-t">Gaudio anuncia a Visit Qatar como sponsor y a Burdisso como manager</p><span class="note">De La Cuna Al Infierno · <a href="https://www.delacunaalinfierno.com.ar/2026/12/gaston-gaudio-y-fabio-fernandez-pasaron.html" target="_blank" rel="noopener">ver la noticia</a></span></div></li></ul></div><div class="m-ph"><div class="m-phH"><b>3</b><div><h3>La recta final</h3><span class="note">6 al 12 de diciembre</span></div></div><ul class="m-tl"><li><span class="m-d">06/12</span><div><span class="m-tag">Fútbol</span><p class="m-t">River golea 6-1 a Independiente y lo elimina del Clausura</p><span class="note">Noticias Argentinas · <a href="https://noticiasargentinas.com/deportes/river-e-independiente-definen-al-primer-finalista-del-torneo-clausura_a6b13f38c201e707c671312ec" target="_blank" rel="noopener">ver la noticia</a></span></div></li><li><span class="m-d">07/12</span><div><span class="m-tag">Dichos</span><p class="m-t">Gaudio: "Independiente no necesita mendigar favores a la AFA"</p><span class="note">Olé / La Nación · <a href="https://kiosknews.app/article/2dc56cff41c8be96" target="_blank" rel="noopener">ver la noticia</a></span></div></li><li><span class="m-d">09/12</span><div><span class="m-tag">Elección</span><p class="m-t">Gaudio no va a Estudio Fútbol (TyC Sports) a días de la elección y Recondo lo cuestiona al aire</p><span class="note">El Destape / Examedia · <a href="https://www.eldestapeweb.com/centroatras/futbol/elecciones-independiente-gaston-gaudio-no-fue-tyc-sports-gaston-recondo-le-dijo-todo-aire-20261209144324" target="_blank" rel="noopener">ver la noticia</a></span></div></li><li><span class="m-d">10/12</span><div><span class="m-tag">Dichos</span><p class="m-t">Nakis en TyC: "El técnico elegido es Milito"</p><span class="note">Doble Amarilla · <a href="https://www.dobleamarilla.com.ar/rosca/luciano-nakis-confirmo-que--el-tecnico-elegido-es-milito--y-aseguro-que-los-socios-deben-elegir--entre-un-dirigente-de-futbol-o-uno-que-quiere-experimentar-_a6b1ac8b5bad96aa01760c999" target="_blank" rel="noopener">ver la noticia</a></span></div></li><li><span class="m-d">10/12</span><div><span class="m-tag">Sponsors</span><p class="m-t">Gaudio pone cifras al sponsor: USD 40 millones en cuatro años</p><span class="note">El Destape · <a href="https://www.eldestapeweb.com/centroatras/futbol/gaudio-redoblo-apuesta-independiente-prometio-contrato-millonario-traves-qatar-no-conto-hay-cambio-20261210161613" target="_blank" rel="noopener">ver la noticia</a></span></div></li><li><span class="m-d">11/12</span><div><span class="m-tag">Elección</span><p class="m-t">Cierres de campaña: Nakis en el Club Mariano Moreno</p><span class="note">Lista Roja (Instagram) · <a href="https://www.instagram.com/listarojacai/p/DgxfuP1RNig/" target="_blank" rel="noopener">ver la noticia</a></span></div></li></ul></div><div class="m-ph m-last"><div class="m-phH"><b>4</b><div><h3>La elección</h3><span class="note">13 de diciembre</span></div></div><ul class="m-tl"><li><span class="m-d">13/12</span><div><span class="m-tag">Elección</span><p class="m-t">Récord de votantes: el club extiende la votación hasta las 19</p><span class="note">InfiernoRojo / NewsDigitales · <a href="https://www.infiernorojo.com/independiente/eleccion-historica-en-independiente-se-rompio-el-record-de-votantes/" target="_blank" rel="noopener">ver la noticia</a></span></div></li><li><span class="m-d">13/12</span><div><span class="m-tag">Elección</span><p class="m-t">Luciano Nakis gana con el 49,1% y es el nuevo presidente</p><span class="note">La Nación / MDZ · <a href="https://www.lanacion.com.ar/deportes/futbol/independiente-elige-presidente-entre-cinco-listas-quienes-son-los-candidatos-nid13122026/" target="_blank" rel="noopener">ver la noticia</a></span></div></li></ul></div><a class="m-more" href="#noticias">Todas las noticias de la elección (69) →</a></div></section>
+<section class="band" id="elecD" data-page="elecciones">
  <div class="wrap">
-  <h2>Cómo viene la proyección</h2>
-  <p class="note">Cada actualización deja registrada la proyección y por qué cambió.</p>
-  <div class="fig" style="min-height:260px" role="img" aria-label="Evolución de la proyección de Gaudio, Nakis y Sacco"><svg id="evoSvg"></svg></div>
-  <details style="margin-top:14px"><summary class="cond" style="font-weight:700;font-size:18px;cursor:pointer;min-height:44px;display:flex;align-items:center">＋ Ver por qué cambió en cada actualización</summary>
-  <div class="scroll"><table class="stack"><thead><tr><th>Fecha</th><th class="n">Gaudio</th><th class="n">Nakis</th><th class="n">Sacco</th><th class="n">Particip.</th><th>Por qué cambió</th></tr></thead><tbody id="evoT"></tbody></table></div>
-  </details>
- </div>
-</section>
-
-<section class="band" id="novedades" data-page="proyeccion">
- <div class="wrap">
-  <h2>Qué cambió en esta actualización</h2>
-  <p class="note" id="updDate"></p>
-  <div id="updNow"></div>
-  <details style="margin-top:12px"><summary class="cond" style="font-weight:700;font-size:18px;cursor:pointer;min-height:44px;display:flex;align-items:center">＋ Ver actualizaciones anteriores</summary><div id="updOld"></div></details>
- </div>
-</section>
-
-
-
-<section class="band" id="pronostico" data-page="proyeccion">
- <div class="wrap">
-  <h2>Probabilidad de ganar</h2>
-  <p>La elección se simula 10.000 veces sobre la proyección, con un margen de error, para ver cuántas veces gana cada uno. Como casi todos los datos son sondeos en redes, es una medida de la incertidumbre, no una predicción.</p>
-  <div style="max-width:760px">
-   <div class="res" aria-live="polite">
-    <div class="row"><label for="unc">Error de los sondeos</label><input type="range" id="unc" min="4" max="16" step="1"><output id="uncO"></output></div>
-    <p class="note" style="margin:0">Cuánto se puede equivocar cada número, en puntos. En elecciones de clubes, con sondeos autoseleccionados, 8 a 10 puntos es razonable.</p>
-    <div><span class="note">Probabilidad de ganar en 10.000 simulaciones</span><div class="bars" id="probBars"></div></div>
-    <div><span class="note">Diferencia Nakis − Gaudio, en puntos</span><div class="fig" style="min-height:170px" role="img" aria-label="Distribución de la diferencia entre Nakis y Gaudio"><svg id="mSvg"></svg></div></div>
-    <div id="probTxt" class="note"></div>
-   </div>
-  </div>
- </div>
-</section>
-
-
-<section class="band" id="masnum" data-page="proyeccion">
- <div class="wrap moreBar">
-  <button type="button" class="morebtn" id="moreBtn" aria-expanded="false" aria-controls="masNumBody">Ver más números</button>
-  <p class="note" style="margin:0">Reglas, encuestas, participación, padrón por zonas, historia y otros clubes: los datos que explican la proyección.</p>
- </div>
-</section>
-<div id="masNumBody" data-page="proyeccion" hidden>
-<section class="band" id="reglas">
- <div class="wrap">
-  <h2>Las reglas que definen el resultado</h2>
+  <p class="m-kick2">D · Archivo</p><h2>El archivo de la campaña</h2>
+  <p>Lo que el tablero mostraba antes de la elección, para quien quiera consultarlo.</p>
+  <details class="arch"><summary>Quiénes eran los candidatos</summary><div class="archB">
+  
+  <p>Fórmulas oficializadas el 23 de noviembre. Formalmente, el oficialismo de Grindetti no va por la reelección: las cinco listas se presentan como oposición a la comisión directiva actual.</p>
+  <div class="cards" id="lists"></div>
+  <p class="note" style="margin-top:14px">Cantidad de propuestas con fuente por lista según el sitio de hinchas eleccionesrojo.com: Sacco 115 en fútbol y 94 en economía; Nakis 101 y 39; Gaudio 60 y 32; Simón 22 y 19; González 11 y 9. Más propuestas no significa mejor proyecto: depende de cuántas entrevistas dio cada uno.</p>
+ </div></details>
+  <details class="arch"><summary>Las reglas de la elección</summary><div class="archB">
+  
   <div class="cards">
    <div class="card red"><h3>Sin segunda vuelta</h3><p>Gana la lista con más votos. Si hay empate, se vota de nuevo el domingo siguiente (art. 57).</p></div>
    <div class="card"><h3>60 + 30 representantes</h3><p>La lista ganadora se lleva dos tercios de los 90 representantes. El tercio restante se reparte entre las demás en proporción a sus votos. Si la ganadora supera el 70%, suma una banca por cada punto de más (art. 71).</p></div>
    <div class="card"><h3>Quién vota</h3><p>Vitalicios, activos, patrimoniales, del interior y del exterior, con al menos 3 años de antigüedad, cuota al día, credencial y DNI (arts. 40 y 57).</p></div>
   </div>
- </div>
-</section>
-<section class="band alt" id="encuestas">
- <div class="wrap">
-  <h2>Encuestas: dicen cosas distintas</h2>
-  <p>Ninguna informó una metodología representativa. La mayoría son sondeos en redes, donde vota quien quiere, y varias vienen de medios partidarios. Sirven para ver tendencias y el clima en cada comunidad, no para saber quién gana.</p>
-  <div style="margin-top:6px">
-    <h3>Promedio ponderado: de dónde sale la proyección</h3>
-    <div class="scroll"><table class="stack">
-     <thead><tr><th>Fuente</th><th class="n">Peso</th><th class="n">Gaudio</th><th class="n">Nakis</th><th class="n">Sacco</th></tr></thead>
-     <tbody id="avgT"></tbody>
-    </table></div>
-    <p class="note" style="margin-top:8px">Cada sondeo se lleva a 100% entre los tres candidatos medidos y se pondera por calidad: promedio de varios sondeos 0,8; medio partidario 0,2; sondeo abierto en redes 0,15. Los de redes pesan poco porque cualquiera vota, se puede votar más de una vez y cada campaña moviliza a los suyos: los tres juntos pesan algo más que la mitad del promedio de Martínez. Se excluye Eleven ComPol porque es anterior a las fórmulas. González y Simón no aparecen en ningún sondeo: se les asigna el 7% restante (5% y 2%), un supuesto que se corregirá si aparecen mediciones. El promedio de Martínez puede incluir algunos de estos mismos sondeos.</p>
-    <div class="presets" style="margin-top:10px">
-     <button type="button" id="tgRedes" aria-pressed="false">Ignorar sondeos de redes</button>
-     <button type="button" id="useAvg">Llevar al simulador</button>
-    </div>
-   </div>
-  <h3 style="margin-top:22px">Todos los sondeos</h3>
-  <div class="scroll"><table class="stack">
-   <thead><tr><th>Fuente</th><th>Fecha</th><th>Tipo</th><th class="n">Gaudio</th><th class="n">Nakis</th><th class="n">Sacco</th><th>Comentario</th></tr></thead>
-   <tbody id="polls"></tbody>
-  </table></div>
-  <div class="cards" style="margin-top:18px">
-   <div class="card red"><h3>El dato que más importa</h3><p>En el único estudio con datos de imagen (Eleven ComPol, septiembre, 936 socios), Nakis tenía <strong>40,5% de imagen negativa y 23,6% de positiva</strong>. Gaudio, 32,4% positiva y 28% negativa. El 35% sin agrupación definida prefería a Gaudio.</p></div>
-  </div>
- </div>
-</section>
-<section class="band" id="participacion">
- <div class="wrap">
-  <h2>Participación: el número que decide</h2>
-  <p>En 2022 votó el 33% del padrón de Independiente (15.980 de 48.666). En las últimas elecciones de otros grandes votó entre el 30% y el 46%: River 2025, 29,7%; San Lorenzo 2026, 32,7%; Racing 2024, 45,7%; Boca 2023, 46%. Los valores iniciales de cada zona apuntan a una referencia ponderada de 34,5%: las últimas tres elecciones de Independiente pesan 40% (2022, 30%; 2017 y 2014, 5% cada una) y cada uno de los otros cuatro clubes, 15%. Mové la participación esperada en cada zona y mirá cuántos socios irían a votar.</p>
-  <div class="grid2">
-   <div class="ctrl" id="zoneSl"></div>
-   <div class="res">
-    <div><span class="note">Votantes estimados</span><div class="big" id="turnTot">—</div><div class="note" id="turnPct"></div></div>
-    <div class="bars" id="turnBars"></div>
-    <div class="bars" id="bench"></div>
-    <div class="presets"><button type="button" id="useTurn">Llevar al simulador</button></div>
-   </div>
-  </div>
-  <div class="cards" style="margin-top:18px">
-   <div class="card red"><h3>Cuotas atrasadas</h3><p>Unos 9.500 socios tienen su última cuota paga en agosto o antes. Para votar hay que tener paga la del mes en curso o la anterior: si se ponen al día a tiempo, son votos que se recuperan.</p></div>
-   <div class="card"><h3>Interior y exterior</h3><p>12.101 socios, uno de cada cinco, viven lejos de Avellaneda. Históricamente votan poco: cada punto de participación ahí son 121 votos.</p></div>
-   <div class="card"><h3>El techo realista</h3><p>Si Independiente repitiera el 46% de Boca 2023, votarían unos 28.400 socios: casi el doble que en 2022. Con cinco listas, se gana con 10.000 a 12.000 votos.</p></div>
-  </div>
- </div>
-</section>
-<section class="band" id="padron">
- <div class="wrap">
-  <h2>El padrón, por dentro</h2>
+ </div></details>
+  <details class="arch"><summary>El padrón, por dentro</summary><div class="archB">
+  
   <p>Hecho con el archivo de 61.811 socios que tenés. Solo cifras agregadas; no hay datos personales en esta página.</p>
   <div class="grid2">
    <div><h3>Última cuota paga</h3><div class="bars" id="ucp"></div><p class="note" style="margin-top:8px">El 1 de diciembre se publicó el padrón definitivo y para votar hay que tener paga la cuota de noviembre (salvo vitalicios). Unos 5.200 socios tienen su última cuota antes de agosto: si siguen en el padrón definitivo, van a tener que ponerse al día para votar. Es un grupo a contactar.</p></div>
@@ -471,85 +467,9 @@ footer{font-size:13px;color:var(--mut)}
    <div class="card"><h3>28% socios nuevos</h3><p>Unos 17.500 socios tienen número mayor a 60.000: se asociaron en los últimos años. Es probable que muchos sean jóvenes y se informen por redes, donde los sondeos de Instagram favorecen a Gaudio.</p></div>
    <div class="card"><h3>CABA y sur del conurbano</h3><p>Más de la mitad de los socios (55%) vive en CABA, Avellaneda, Lanús o Quilmes, y uno de cada cinco, en el interior o el exterior. El día de la elección, la logística para llegar a la sede del club importa.</p></div>
   </div>
+ </div></details>
  </div>
 </section>
-<section class="band" id="historia">
- <div class="wrap">
-  <h2>Cuánta gente vota en Independiente</h2>
-  <p>La barra punteada de 2026 sigue la estimación de la sección Participación. La participación depende del clima: en 2017, con Moyano solo y recién campeón de la Sudamericana, votó apenas el 12% del padrón; en 2022, con ganas de cambio, se batió el récord. Una elección con cinco listas y mucha campaña en redes empuja hacia arriba.</p>
-  <div class="grid2 g-hist">
-   <div class="fig" id="histFig" role="img" aria-label="Votantes por elección, 2011 a 2022"><svg id="histSvg"></svg></div>
-   <div class="scroll"><table class="stack">
-    <thead><tr><th>Año</th><th class="n">Votantes</th><th class="n">Padrón</th><th>Ganador</th><th class="n">%</th></tr></thead>
-    <tbody id="hist"></tbody>
-   </table></div>
-  </div>
- </div>
-</section>
-<section class="band alt" id="clubes">
- <div class="wrap">
-  <h2>Qué pasó en otros clubes</h2>
-  <p>Las últimas elecciones de los clubes grandes muestran dos tendencias: la participación bate récords y, cuando hay muchas listas, se gana con poco.</p>
-  <div class="scroll"><table class="stack">
-   <thead><tr><th>Club</th><th>Año</th><th class="n">Votantes</th><th class="n">Participación</th><th>Ganador</th><th>Lectura</th></tr></thead>
-   <tbody>
-    <tr><td><strong>Boca</strong></td><td>2023</td><td class="n">43.367</td><td class="n">46%</td><td>Riquelme (oficialismo), más de 60%</td><td>Récord del fútbol argentino en una elección muy polarizada</td></tr>
-    <tr><td><strong>River</strong></td><td>2025</td><td class="n">25.890</td><td class="n">30%</td><td>Di Carlo (oficialismo), 61,77%</td><td>Récord del club: superó los 19.833 votantes de 2021</td></tr>
-    <tr><td><strong>Racing</strong></td><td>2024</td><td class="n">17.090</td><td class="n">45,7%</td><td>Diego Milito (oposición), 60,08%</td><td>Un ídolo con equipo ganó contra el oficialismo</td></tr>
-    <tr><td><strong>San Lorenzo</strong></td><td>2026</td><td class="n">13.782</td><td class="n">32,7%</td><td>Marcelo Culotta, 29,82%</td><td>Con cinco listas, el ganador sacó menos de un tercio de los votos</td></tr>
-    <tr class="hl"><td><strong>Independiente</strong></td><td>2022</td><td class="n">15.980</td><td class="n">33%</td><td>Fabián Doman (oposición), 72%</td><td>Récord del club, con ganas de cambio</td></tr>
-   </tbody>
-  </table></div>
-  <div class="cards" style="margin-top:18px">
-   <div class="card red"><h3>Participación en alza</h3><p>Boca, River e Independiente marcaron sus récords en las últimas elecciones. Todo indica que 2026 superará los 15.980 votantes de 2022.</p></div>
-   <div class="card"><h3>Se gana con poco</h3><p>San Lorenzo 2026 es el antecedente más parecido: muchas listas y un ganador con menos del 30%. En Independiente, con cinco listas, cada punto cuenta.</p></div>
-   <div class="card"><h3>Sin oficialismo</h3><p>En Boca y River ganó la continuidad. En Independiente, formalmente, no hay lista oficialista: las cinco se presentan como oposición a la gestión que se va.</p></div>
-  </div>
- </div>
-</section>
-<section class="band" id="masnumFin">
- <div class="wrap"><button type="button" class="morebtn" id="lessBtn">Ocultar más números</button></div>
-</section>
-</div>
-
-<section class="band" id="listas" data-page="quienes">
- <div class="wrap">
-  <h2>Quién es quién</h2>
-  <p>Fórmulas oficializadas el 23 de noviembre. Formalmente, el oficialismo de Grindetti no va por la reelección: las cinco listas se presentan como oposición a la comisión directiva actual (ver "Verdadero o falso").</p>
-  <div class="cards" id="lists"></div>
-  <p class="note" style="margin-top:14px">Cantidad de propuestas con fuente por lista según el sitio de hinchas eleccionesrojo.com: Sacco 115 en fútbol y 94 en economía; Nakis 101 y 39; Gaudio 60 y 32; Simón 22 y 19; González 11 y 9. Más propuestas no significa mejor proyecto: depende de cuántas entrevistas dio cada uno.</p>
- </div>
-</section>
-
-<section class="band alt" id="contexto" data-page="quienes">
- <div class="wrap">
-  <h2>El mapa político</h2>
-  <p>Quién empuja a quién y qué se dice afuera de los comunicados. Todo lo que figura acá tiene una fuente periodística; cuando es una versión, se aclara.</p>
-  <div class="cards">
-   <div class="card red"><h3>El oficialismo no compite</h3><p>Formalmente, la conducción de Néstor Grindetti no va por la reelección y las cinco listas se presentan como oposición a la comisión directiva actual, que deja el club inhibido y con deuda corta en dólares. Aun así, hay quienes ven continuidades en la lista de Gaudio, por el respaldo de Cristian Ritondo y la presencia de Fabio Fernández como vice 1° (ver "La sombra del Grupo Champagne").</p></div>
-   <div class="card"><h3>El cierre de listas cambió el tablero</h3><p>Puro Sentimiento Rojo (Daniel Grinbank y Fernando Montenegro) se fue del espacio de Gaudio a horas del cierre y se sumó a Sacco. Según La Política Online, Mauricio Macri le había pedido a Sacco que se bajara para no dividir el voto, y Sacco se negó.</p></div>
-   <div class="card"><h3>La AFA y el PRO, de fondo</h3><p>La elección también se lee en clave nacional. Nakis es prosecretario general de la AFA y cercano a Claudio Tapia. Del otro lado, según La Política Online, Mauricio Macri y Cristian Ritondo impulsaron la candidatura de Gaudio, y Letra P la presenta como una pelea entre Tapia y Macri. En la comisión directiva que propone Gaudio no figura nadie con cargo en la gestión de Grindetti.</p></div>
-   <div class="card"><h3>La dispersión</h3><p>Con González (moyanismo) y Simón en carrera, hay votos que no van ni a Gaudio ni a Nakis. La Política Online sostiene que ese reparto favorece a Nakis; el efecto depende de cuánto saquen Sacco y González.</p></div>
-   <div class="card"><h3>La sombra del Grupo Champagne</h3><p>Tras el cierre de listas, hinchas cuestionaron a Gaudio y a Sacco por sumar "gente del pasado", según Doble Amarilla. El caso más citado es el de Fabio Fernández, vice 1° de Gaudio y tesorero en la primera gestión de Moyano. Gastón Edul lo nombró entre los integrantes del Grupo Champagne, junto a Daniel Seoane, actual secretario general. Fernández le dijo a Rojos de Pasión que con la gran mayoría de ese grupo no tiene relación. Gaudio había prometido no sumar a nadie que le hubiera hecho daño al club.</p></div>
-  </div>
-  <div id="medios" hidden>
-  <h3 style="margin-top:18px">Qué se dice en medios y streams</h3>
-  <div class="cards">
-   <div class="card"><h3>Nakis en AZZ</h3><p>En una entrevista con Flavio Azzaro en su canal AZZ, Nakis defendió el torneo de 30 equipos ("el fútbol argentino es federal"). Medios partidarios como InfiernoRojo lo criticaron por ponerse del lado de la AFA antes que del hincha.</p></div>
-   <div class="card"><h3>La polarización anunciada</h3><p>En el mismo canal, el periodista Nelson Lafit anticipó en octubre que la elección iba a polarizarse. A fines de noviembre, los medios coinciden en que la pelea es entre Gaudio y Nakis, con Sacco tercero.</p></div>
-   <div class="card"><h3>¿Le alcanza con la plata?</h3><p>Desde que lanzó su candidatura, varios medios (BAE Negocios, Crónica, La Opinión Austral) pusieron en duda que Gaudio esté preparado para conducir un club en crisis, por su falta de experiencia dirigencial. Su apuesta central es el dinero de Qatar: el 3/12, en De La Cuna Al Infierno Radio, afirmó que el sponsor de la camiseta será Visit Qatar, con un preacuerdo firmado y los dos primeros años por adelantado: unos USD 20 millones para arrancar. El 10/12, en el stream CEF de AZZ, completó las cifras: USD 40 millones en cuatro años, con esos USD 20 millones como adelanto de los dos primeros. La idea de un candidato con buenas intenciones pero sin rodaje en el fútbol se repite en streams y redes, y queda más expuesta por el contraste con Nakis y Sacco, que vienen del mundo del fútbol: Nakis desde la dirigencia y Sacco desde la comunicación.</p></div>
-   <div class="card"><h3>Dos modelos</h3><p>En Perfil, una columna de opinión plantea que el socio elige entre dos modelos: inversión externa y nombres conocidos (Gaudio) o una estructura de trabajo armada desde abajo (Nakis). Desde Gente de Independiente, su presidente, Claudio Rudecindo, pronostica una victoria amplia de Gaudio.</p></div>
-  </div>
-  <div id="chequeos" style="margin-top:36px">
-  <h2 style="margin-top:8px">Verdadero o falso</h2>
-  <p>Lo que circula sobre la elección, chequeado con el estatuto y con fuentes. Si escuchás algo que no está acá, conviene ir a la fuente antes de reenviarlo.</p>
-  <div class="cards" id="vf"></div>
-  </div>
-  </div>
-  <button type="button" class="morebtn sm" data-tg="medios" aria-expanded="false" aria-controls="medios" data-on="Ocultar información" data-off="Ver más información relevante" style="margin-top:28px">Ver más información relevante</button>
- </div>
-</section>
-
 <section class="band alt" id="noticias" data-page="noticias">
  <div class="wrap">
   <h2>Noticias de la elección</h2>
@@ -560,22 +480,24 @@ footer{font-size:13px;color:var(--mut)}
 </section>
 
 
-
-
-
-<section class="band" id="encuesta" data-page="encuesta">
- <div class="wrap">
-  <h2>Encuesta del tablero: la voz de los socios</h2>
-  <p>Trece preguntas sobre lo que se discute en esta elección (plazos, ingresos, la relación con la AFA, las SAD) y, al final, a quién votarías. Es anónima y lleva unos tres minutos.</p>
-  <div class="moreBar" id="encResp" style="margin:14px 0 6px"><a class="morebtn" id="encBtn" href="#" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center">Responder la encuesta</a><p class="note" id="encN" style="margin:0"></p></div>
-  <div class="cards" style="margin-top:14px">
-   <div class="card"><h3>Qué mide y qué no</h3><p>La responde quien quiere y no hay forma de saber si cada persona es socia, así que no es una muestra representativa del padrón: muestra qué piensan quienes la contestan. Los resultados se publican completos, para todos igual.</p></div>
-   <div class="card"><h3>Cuándo entra en la proyección</h3><p>La intención de voto de esta encuesta no se usa en la proyección hasta que haya <strong>al menos 300 respuestas</strong>. A partir de ahí se suma al promedio con peso 0,15, el mismo que un sondeo abierto en redes (un promedio de encuestas pesa 0,8). Así no puede mover la proyección por sí sola.</p></div>
-  </div>
-  <div id="encVoto" class="res" style="margin-top:22px"><h3 style="margin:0">¿A quién votarías? Lo que responden en la encuesta</h3><p class="note" style="margin:0">Esto <strong>no es la proyección del tablero</strong>: es solo lo que contestan quienes completan la encuesta. No se suma a la proyección hasta que haya 300 respuestas, y ahí con un peso menor.</p><div id="encVotoB"></div></div>
-  <div id="encRes" style="margin-top:22px"></div>
- </div>
-</section>
+<section class="band" id="encuesta" data-page="encuesta"><div class="wrap">
+<span class="m-closed">Encuesta cerrada · resultados finales</span>
+<h2>La voz de los socios</h2>
+<p>Recibió 46 respuestas entre el 27/11 y el 13/12. La respondió quien quiso, y no hay forma de saber si cada persona es socia: no es una muestra representativa del padrón, sino lo que piensan quienes la contestaron.</p>
+<div class="m-big" id="encComp" style="margin:14px 0 10px"><h3>Lo que dijo la encuesta y lo que pasó en la urna</h3>
+<div class="m-cmp"><div><b>48,8% · 46,3%</b>Nakis y Gaudio en la encuesta<br><span class="note">sin indecisos ni los que no iban a votar</span></div><div style="background:#141414;color:#fff"><b>49,2% · 45,8%</b>Nakis y Gaudio en la urna<br><span style="opacity:.7;font-size:13px">sobre votos a listas</span></div><div><b>0,3 pts</b>error promedio<br><span class="note">la más cercana de todas</span></div></div>
+<p class="note" style="margin-top:10px">Con tan pocas respuestas, que haya quedado tan cerca tiene mucho de suerte. Nunca entró en la proyección: hacían falta 300 respuestas.</p></div>
+<div class="m-sqs" id="encPreg"><div class="m-sq m-wide"><h4>12. Si las elecciones fueran hoy, ¿a quién votarías?</h4><div class="m-sb"><span>Nakis</span><div><i style="width:43.47826086956522%;background:var(--red)"></i></div><b>20 <em>43%</em></b></div><div class="m-sb"><span>Gaudio</span><div><i style="width:41.30434782608695%;"></i></div><b>19 <em>41%</em></b></div><div class="m-sb"><span>Sacco</span><div><i style="width:4.3478260869565215%;"></i></div><b>2 <em>4%</em></b></div><div class="m-sb"><span>González</span><div><i style="width:0.0%;"></i></div><b>0 <em>0%</em></b></div><div class="m-sb"><span>Simón</span><div><i style="width:0.0%;"></i></div><b>0 <em>0%</em></b></div><div class="m-sb"><span>Todavía no lo decidí</span><div><i style="width:8.695652173913043%;"></i></div><b>4 <em>9%</em></b></div><div class="m-sb"><span>No voy a votar</span><div><i style="width:2.1739130434782608%;"></i></div><b>1 <em>2%</em></b></div><p class="note">46 respuestas</p></div><div class="m-sq"><h4>1. ¿Sos socio o socia de Independiente?</h4><div class="m-sb"><span>Sí, con la cuota al día</span><div><i style="width:71.73913043478261%;background:var(--red)"></i></div><b>33 <em>72%</em></b></div><div class="m-sb"><span>Sí, pero no estoy al día</span><div><i style="width:15.217391304347828%;"></i></div><b>7 <em>15%</em></b></div><div class="m-sb"><span>No</span><div><i style="width:13.043478260869565%;"></i></div><b>6 <em>13%</em></b></div><p class="note">46 respuestas</p></div><div class="m-sq"><h4>2. ¿Votaste en las elecciones del club de 2022?</h4><div class="m-sb"><span>No</span><div><i style="width:67.3913043478261%;background:var(--red)"></i></div><b>31 <em>67%</em></b></div><div class="m-sb"><span>Sí</span><div><i style="width:21.73913043478261%;"></i></div><b>10 <em>22%</em></b></div><div class="m-sb"><span>No era socio o socia en 2022</span><div><i style="width:10.869565217391305%;"></i></div><b>5 <em>11%</em></b></div><p class="note">46 respuestas</p></div><div class="m-sq"><h4>3. ¿Qué edad tenés?</h4><div class="m-sb"><span>De 25 a 39</span><div><i style="width:28.26086956521739%;background:var(--red)"></i></div><b>13 <em>28%</em></b></div><div class="m-sb"><span>De 40 a 59</span><div><i style="width:28.26086956521739%;background:var(--red)"></i></div><b>13 <em>28%</em></b></div><div class="m-sb"><span>Menos de 25</span><div><i style="width:23.91304347826087%;"></i></div><b>11 <em>24%</em></b></div><div class="m-sb"><span>60 o más</span><div><i style="width:19.565217391304348%;"></i></div><b>9 <em>20%</em></b></div><p class="note">46 respuestas</p></div><div class="m-sq"><h4>4. ¿Con qué frecuencia vas a la cancha o a la sede?</h4><div class="m-sb"><span>Casi siempre</span><div><i style="width:43.47826086956522%;background:var(--red)"></i></div><b>20 <em>43%</em></b></div><div class="m-sb"><span>A veces</span><div><i style="width:39.130434782608695%;"></i></div><b>18 <em>39%</em></b></div><div class="m-sb"><span>Casi nunca</span><div><i style="width:17.391304347826086%;"></i></div><b>8 <em>17%</em></b></div><p class="note">46 respuestas</p></div><div class="m-sq"><h4>5. ¿Qué es lo más urgente para la próxima gestión? (hasta dos)</h4><div class="m-sb"><span>Armar un plantel competitivo</span><div><i style="width:67.3913043478261%;background:var(--red)"></i></div><b>31 <em>67%</em></b></div><div class="m-sb"><span>Ordenar la deuda</span><div><i style="width:58.69565217391305%;"></i></div><b>27 <em>59%</em></b></div><div class="m-sb"><span>Transparencia en las cuentas</span><div><i style="width:23.91304347826087%;"></i></div><b>11 <em>24%</em></b></div><div class="m-sb"><span>Inferiores</span><div><i style="width:21.73913043478261%;"></i></div><b>10 <em>22%</em></b></div><div class="m-sb"><span>Estadio</span><div><i style="width:6.521739130434782%;"></i></div><b>3 <em>7%</em></b></div><div class="m-sb"><span>Sede y deportes amateurs</span><div><i style="width:2.1739130434782608%;"></i></div><b>1 <em>2%</em></b></div><p class="note">46 personas; cada una podía elegir hasta dos</p></div><div class="m-sq"><h4>6. Plazos</h4><div class="m-sb"><span>Primero ordenar las cuentas, aunque haya que esperar</span><div><i style="width:54.347826086956516%;background:var(--red)"></i></div><b>25 <em>54%</em></b></div><div class="m-sb"><span>Invertir fuerte ya, aunque haya más riesgo</span><div><i style="width:39.130434782608695%;"></i></div><b>18 <em>39%</em></b></div><div class="m-sb"><span>No sé / depende</span><div><i style="width:6.521739130434782%;"></i></div><b>3 <em>7%</em></b></div><p class="note">46 respuestas</p></div><div class="m-sq"><h4>7. Ingresos</h4><div class="m-sb"><span>Mirar a cambio de qué, aunque entre menos</span><div><i style="width:56.52173913043478%;background:var(--red)"></i></div><b>26 <em>57%</em></b></div><div class="m-sb"><span>Que entre plata, aunque haya que aceptar condiciones</span><div><i style="width:28.26086956521739%;"></i></div><b>13 <em>28%</em></b></div><div class="m-sb"><span>No sé / depende</span><div><i style="width:15.217391304347828%;"></i></div><b>7 <em>15%</em></b></div><p class="note">46 respuestas</p></div><div class="m-sq"><h4>8. ¿Independiente como sociedad anónima deportiva (SAD)?</h4><div class="m-sb"><span>En contra</span><div><i style="width:82.6086956521739%;background:var(--red)"></i></div><b>38 <em>83%</em></b></div><div class="m-sb"><span>A favor</span><div><i style="width:8.695652173913043%;"></i></div><b>4 <em>9%</em></b></div><div class="m-sb"><span>No sé</span><div><i style="width:8.695652173913043%;"></i></div><b>4 <em>9%</em></b></div><p class="note">46 respuestas</p></div><div class="m-sq"><h4>9. Relación con la AFA</h4><div class="m-sb"><span>Buena relación con la conducción, aunque haya que acompañar</span><div><i style="width:63.04347826086957%;background:var(--red)"></i></div><b>29 <em>63%</em></b></div><div class="m-sb"><span>Posición independiente, aunque implique menos peso</span><div><i style="width:26.08695652173913%;"></i></div><b>12 <em>26%</em></b></div><div class="m-sb"><span>No sé / depende</span><div><i style="width:10.869565217391305%;"></i></div><b>5 <em>11%</em></b></div><p class="note">46 respuestas</p></div><div class="m-sq"><h4>10. ¿Cuánto te preocupa la cercanía de los candidatos con la política nacional?</h4><div class="m-sb"><span>Mucho</span><div><i style="width:47.82608695652174%;background:var(--red)"></i></div><b>22 <em>48%</em></b></div><div class="m-sb"><span>Algo</span><div><i style="width:34.78260869565217%;"></i></div><b>16 <em>35%</em></b></div><div class="m-sb"><span>Poco</span><div><i style="width:13.043478260869565%;"></i></div><b>6 <em>13%</em></b></div><div class="m-sb"><span>Nada</span><div><i style="width:4.3478260869565215%;"></i></div><b>2 <em>4%</em></b></div><p class="note">46 respuestas</p></div><div class="m-sq"><h4>11. ¿Qué es lo que más pesa a la hora de elegir candidato?</h4><div class="m-sb"><span>Su proyecto deportivo</span><div><i style="width:34.78260869565217%;background:var(--red)"></i></div><b>16 <em>35%</em></b></div><div class="m-sb"><span>Su plan económico</span><div><i style="width:26.08695652173913%;"></i></div><b>12 <em>26%</em></b></div><div class="m-sb"><span>Que pueda traer recursos al club</span><div><i style="width:15.217391304347828%;"></i></div><b>7 <em>15%</em></b></div><div class="m-sb"><span>Su independencia de otros intereses</span><div><i style="width:15.217391304347828%;"></i></div><b>7 <em>15%</em></b></div><div class="m-sb"><span>Su equipo de trabajo</span><div><i style="width:6.521739130434782%;"></i></div><b>3 <em>7%</em></b></div><div class="m-sb"><span>Su trayectoria</span><div><i style="width:2.1739130434782608%;"></i></div><b>1 <em>2%</em></b></div><p class="note">46 respuestas</p></div><div class="m-sq"><h4>13. Solo si no lo decidiste: ¿qué te falta para decidir?</h4><div class="m-sb"><span>Ver un debate entre los candidatos</span><div><i style="width:37.5%;background:var(--red)"></i></div><b>6 <em>38%</em></b></div><div class="m-sb"><span>Confiar en algún candidato</span><div><i style="width:25.0%;"></i></div><b>4 <em>25%</em></b></div><div class="m-sb"><span>Otra cosa</span><div><i style="width:25.0%;"></i></div><b>4 <em>25%</em></b></div><div class="m-sb"><span>Conocer mejor las propuestas</span><div><i style="width:12.5%;"></i></div><b>2 <em>12%</em></b></div><p class="note">16 respuestas (la contestaron también personas que ya habían decidido)</p></div></div>
+<h3 id="encAnal" style="margin-top:34px">Qué nos dice la encuesta</h3>
+<div class="m-acards">
+<div><span class="m-tag">AFA</span><h4>La cercanía con la AFA pesó más que el voto a Nakis</h4><p>29 personas eligieron tener una buena relación con la conducción de la AFA, más que las 20 que dijeron que votarían a Nakis. De esas 29, 19 votarían a Nakis y 8 a Gaudio. <span class="m-x">Cruce</span></p></div>
+<div><span class="m-tag">Prioridades</span><h4>Querer un plantel no es querer gastar ya</h4><p>Armar un plantel competitivo fue lo más elegido (31 de 46), pero el 54% prefiere primero ordenar las cuentas. De los 31 que pidieron plantel, 13 igual eligen ordenar primero. <span class="m-x">Cruce</span></p></div>
+<div><span class="m-tag">SAD</span><h4>Un rechazo casi unánime</h4><p>38 de 46 (83%) están en contra de que Independiente sea una sociedad anónima deportiva. Fue la pregunta con más acuerdo de toda la encuesta.</p></div>
+<div><span class="m-tag">Votantes nuevos</span><h4>Dos de cada tres no votaron en 2022</h4><p>31 de las 46 personas no votaron en 2022 y otras 5 todavía no eran socias. Va en línea con lo que pasó el 13/12: la elección con más votantes de la historia.</p></div>
+<div><span class="m-tag">Indecisos</span><h4>Pedían un debate que no hubo</h4><p>Entre quienes dijeron qué les faltaba para decidir, la respuesta más elegida fue ver un debate entre los candidatos (6 de 16). El debate de la UNDAV, previsto para el 1/12, se suspendió.</p></div>
+<div><span class="m-tag">Política</span><h4>La política nacional preocupa</h4><p>A casi la mitad (22 de 46) le preocupa mucho la cercanía de los candidatos con la política nacional; a 38 de 46 (83%), al menos algo.</p></div>
+</div>
+</div></section>
 
 <section class="band nosHero" id="nosotros" data-page="nosotros">
  <div class="wrap">
@@ -600,7 +522,7 @@ footer{font-size:13px;color:var(--mut)}
    <div class="nosCard"><b>05</b><h3>Documentos e informes</h3><p>Informes descargables para leer con tiempo, compartir y discutir con otros socios.</p></div>
    <div class="nosCard"><b>06</b><h3>La voz del socio</h3><p>Encuestas propias para saber qué piensan los socios sobre los temas que importan.</p></div>
   </div>
-  <p class="note" style="margin-top:14px">Hoy el foco está puesto en la elección del 13 de diciembre. Después de la elección, la página sigue como espacio de información diaria y control de gestión.</p>
+  <p class="note" style="margin-top:14px">La elección del 13 de diciembre ya pasó: su cobertura completa queda en Elecciones 2026. Desde ahora, la página sigue como espacio de información diaria y control de gestión.</p>
  </div>
 </section>
 <section class="band" id="nosComo" data-page="nosotros">
@@ -616,7 +538,7 @@ footer{font-size:13px;color:var(--mut)}
 <section class="band" id="metodo" data-page="construccion">
  <div class="wrap">
   <h2>Cómo se calcula cada número</h2>
-  <p>El tablero combina cinco piezas. Cada una se puede revisar y cambiar desde su sección; ninguna es un dato oficial del club.</p>
+  <p>La proyección electoral se dejó de actualizar el 13/12, cuando se conoció el resultado oficial. Esta tabla explica cómo se calculaba; ninguna de sus piezas era un dato oficial del club.</p>
   <div class="scroll"><table class="stack">
    <thead><tr><th>Variable</th><th>Qué es</th><th>De dónde sale</th><th>Cómo pesa en el resultado</th></tr></thead>
    <tbody>
@@ -659,7 +581,7 @@ footer{font-size:13px;color:var(--mut)}
  </div>
 </section>
 <a href="#secciones" class="totop" id="toTop">Secciones ↑</a>
-<footer class="band"><div class="wrap"><div class="firma firmaTRD"><span class="trdlogo" style="font-size:clamp(34px,5vw,46px)"><svg class="glyph" viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="16" width="7" height="12"/><rect x="11.5" y="8" width="7" height="20"/><rect x="21" y="2" width="7" height="26"/></svg><span class="trd" style="font-size:1em" aria-label="Todo Rojo Data"><b>TODO ROJO</b><i>DATA</i></span></span><small>Datos e información del Club Atlético Independiente para el socio.</small></div>Documento de trabajo. Las encuestas citadas no son representativas y los escenarios y simulaciones son hipótesis, no pronósticos oficiales.</div></footer>
+<footer class="band"><div class="wrap"><div class="firma firmaTRD"><span class="trdlogo" style="font-size:clamp(34px,5vw,46px)"><svg class="glyph" viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="16" width="7" height="12"/><rect x="11.5" y="8" width="7" height="20"/><rect x="21" y="2" width="7" height="26"/></svg><span class="trd" style="font-size:1em" aria-label="Todo Rojo Data"><b>TODO ROJO</b><i>DATA</i></span></span><small>Datos e información del Club Atlético Independiente para el socio.</small></div>Las encuestas citadas no son representativas y la proyección electoral fue una estimación, no un pronóstico oficial.</div></footer>
 
 <script>
 {
@@ -825,10 +747,6 @@ const PROJ_HIST=[
  {d:'13/12 18 h',v:{gaudio:45.1,nakis:40.8,sacco:7.1,gonzalez:5,simon:2},part:34.5,p:{gaudio:63,nakis:37},why:'Día de la elección: sin sondeos nuevos. La participación real (más de 20.000 según cortes parciales) supera la referencia del 34,5%; se verá con el escrutinio.'}];
 const PROJ=PROJ_HIST[PROJ_HIST.length-1];
 /* NEWS: noticias, la más nueva primero. cat: Elección | Propuestas | Alianzas | Fútbol | Sponsors | Dichos | Política y AFA */
-// Encuesta propia (Google Forms). Se actualiza en cada actualización desde la planilla de respuestas.
-// n = respuestas totales; cada bloque: [opción, cantidad]. Se muestran resultados recién desde MIN respuestas.
-const ENC={url:'https://docs.google.com/forms/d/e/1FAIpQLSd1z1D1VuGD28ldxxOiZ2oU_CXLfSAtSFRybfBV-aV5FhEaHQ/viewform',min:10,umbral:300,peso:0.15,upd:'13/12 18:00',n:46,
- vote:[['Gaudio', 19], ['Nakis', 20], ['Sacco', 2], ['González', 0], ['Simón', 0], ['Todavía no lo decidí', 4], ['No voy a votar', 1]],plazos:[['Invertir fuerte ya, aunque haya más riesgo', 18], ['Primero ordenar las cuentas, aunque haya que esperar', 25], ['No sé / depende', 3]],ingresos:[['Que entre plata, aunque haya que aceptar condiciones', 13], ['Mirar a cambio de qué, aunque entre menos', 26], ['No sé / depende', 7]],afa:[['Buena relación con la conducción, aunque haya que acompañar', 29], ['Posición independiente, aunque implique menos peso', 12], ['No sé / depende', 5]],prior:[['Armar un plantel competitivo', 31], ['Ordenar la deuda', 27], ['Transparencia en las cuentas', 11], ['Inferiores', 10], ['Estadio', 3], ['Sede y deportes amateurs', 1]]};
 const NEWS=[
  {d:'13/12',cat:'Elección',t:'Luciano Nakis es el nuevo presidente de Independiente',x:'Según los resultados finales que difundió el club, la Lista Roja ganó con 11.387 votos (49,1%), seguida por Gente de Independiente con 10.609 (45,8%), el MIA con 818 (3,5%), Auténticos Rojos con 192 y Agrupación Independiente con 135. Votaron 23.182 socios, récord histórico. Nakis gobernará hasta 2030.',src:'La Nación / MDZ',u:'https://www.lanacion.com.ar/deportes/futbol/independiente-elige-presidente-entre-cinco-listas-quienes-son-los-candidatos-nid13122026/'},
  {d:'13/12',cat:'Elección',t:'Récord de participación y una hora más para votar',x:'Según los cortes que difundió InfiernoRojo, a las 15:30 ya habían votado 16.686 socios, por encima del récord de 2022. Ante la cantidad de gente, el club extendió la votación hasta las 19; medios en vivo informaron más de 20.000 votantes hacia las 17.',src:'InfiernoRojo / NewsDigitales / DataChaco',u:'https://www.infiernorojo.com/independiente/eleccion-historica-en-independiente-se-rompio-el-record-de-votantes/'},
@@ -894,19 +812,11 @@ const NEWS=[
  {d:'09/11',cat:'Dichos',t:'Gaudio a la dirigencia actual: "Les queda poco"',x:'Criticó la intención de la dirigencia de renovar un año más con SportsBet y dijo que estaba en Qatar con su equipo para cerrar "el contrato más grande de la historia" del club.',src:'Cadena 3 / NA',u:'https://www.cadena3.com/noticia/deportes/gaston-gaudio-critica-a-la-dirigencia-de-independiente-y-advierte-les-queda-poco_611638'},
  {d:'05/11',cat:'Propuestas',t:'Sacco presentó su equipo de gestión',x:'Carlos Burgueño en economía y Nicolás Quintana en lo comercial, entre otros.',src:'eleccionesrojo.com',u:'https://eleccionesrojo.com/listas/sacco/'},
  {d:'01/11',cat:'Alianzas',t:'Fabio Fernández se suma a Gaudio',x:'En una entrevista con Rojos de Pasión dijo que se decidió al ver que no había nadie de la gestión actual en la lista, y que con la gran mayoría del Grupo Champagne no tiene relación.',src:'Rojos de Pasión (vía La Caldera del Diablo)',u:'http://www.lacalderadeldiablo.net/2026/11/fabio-fernandez-acompanare-gaston-gaudio.html'},
- {d:'01/11',cat:'Dichos',t:'Gaudio: "Levantás una baldosa y hay un negocio"',x:'Responsabilizó al secretario general Daniel Seoane por el presente del club y cuestionó la influencia de los representantes en el fútbol.',src:'Perfil',u:'https://442.perfil.com/noticias/futbol/levantas-una-baldosa-y-hay-un-negocio-gaston-gaudio-disparo-contra-el-oficialismo-de-independiente.phtml'}];
-/* VF: chequeos [afirmación, veredicto (Falso | Verdadero | Sin confirmar), explicación] */
-const VF=[
- ['"Si nadie saca más del 50%, hay segunda vuelta"','Falso','Gana la lista más votada, con cualquier porcentaje. Solo si hay empate en el primer puesto se vuelve a votar el domingo siguiente (art. 57 del estatuto).'],
- ['"Se puede votar con la cuota atrasada"','Falso','Hay que tener paga la cuota del mes en curso o la del anterior, además de credencial y DNI (art. 57).'],
- ['"Votan todos los socios"','Falso','Hacen falta al menos 3 años de antigüedad como socio (art. 40). Los cadetes y los socios recientes no votan.'],
- ['"Puro Sentimiento Rojo va con Gaudio"','Falso','Se fue del espacio de Gaudio a horas del cierre de listas (23/11) y se sumó a Enrique Sacco.'],
- ['"No hay ninguna lista del oficialismo"','Verdadero, con matices','Formalmente es así: el oficialismo de Grindetti no va por la reelección y las cinco listas se presentan como oposición a la comisión directiva actual. Pero rivales y parte de la prensa señalan que la lista de Gaudio da continuidad a actores de la conducción actual: según Letra P, Cristian Ritondo se acercó a esa candidatura, y Doble Amarilla citó a hinchas que cuestionan a Fabio Fernández (vice 1°), al que Gastón Edul nombró entre los integrantes del Grupo Champagne. Fernández lo niega.'],
- ['"El sponsor de Qatar de Gaudio ya está firmado"','Verdadero, con matices','Gaudio confirmó que el sponsor de la camiseta será Visit Qatar y dice tener un preacuerdo firmado por cuatro años, con los dos primeros cobrados por adelantado para afrontar deudas. El 10/12, en el stream CEF de AZZ, Gaudio puso cifras: USD 40 millones en cuatro años, con los dos primeros adelantados, es decir USD 20 millones al asumir (El Destape, De La Cuna Al Infierno, El Economista). Esa versión reemplaza la que había publicado La Voz del Diablo el 8/12 (USD 30 millones más bonos), que no tenía confirmación de la campaña. El contrato no se hizo público y, como en toda propuesta de campaña, se concretaría solo si gana.'],
- ['"Nakis tiene un sponsor principal firmado"','A medias','Nakis y Sergio Agüero anunciaron un preacuerdo de USD 20 millones por cuatro años con Easygo Group Holdings, el grupo que incluye a Stake y Kick, si gana la Lista Roja (Doble Amarilla, 27/11). Si la ley de ludopatía impide el patrocinio de apuestas, iría otra marca del grupo. El contrato no es público.'],
- ['"Si gana Nakis, Milito es el técnico"','A medias','El 10/12, en TyC Sports, la Lista Roja dijo que Gabriel Milito es su técnico elegido, pero Albil reconoció que traerlo "no es fácil" y que buscan que llegue "ahora o en el futuro cercano". Milito no lo confirmó públicamente.'],
- ['"Si tengo derecho de admisión, no puedo votar"','Depende','El derecho de admisión y las prohibiciones de concurrencia de Tribuna Segura limitan el ingreso a los partidos, no los derechos de socio, y la votación es en la sede, no en un partido. Si cumplís los requisitos y estás en el padrón, en principio podés votar. La excepción es que el club te haya suspendido o expulsado como socio. Ante la duda, consultá a la Junta Electoral antes del 13.'],
- ['"El ganador se queda con todos los representantes"','Falso','La lista ganadora tiene 60 de los 90 representantes de socios; los otros 30 se reparten entre las demás según sus votos (art. 71).']];
+ {d:'01/11',cat:'Dichos',t:'Gaudio: "Levantás una baldosa y hay un negocio"',x:'Responsabilizó al secretario general Daniel Seoane por el presente del club y cuestionó la influencia de los representantes en el fútbol.',src:'Perfil',u:'https://442.perfil.com/noticias/futbol/levantas-una-baldosa-y-hay-un-negocio-gaston-gaudio-disparo-contra-el-oficialismo-de-independiente.phtml'},
+ {d:'28/10',cat:'Propuestas',t:'Gaudio presentó la "Ciudad Roja"',x:'Gaudio propuso crear la "Ciudad Roja" alrededor del estadio: incorporar el predio El Pato, frente al estadio, para trasladar la pensión de juveniles, construir dos canchas y sumar un microestadio.',src:'Infobae / El Economista',u:'https://www.infobae.com/deportes/2026/10/28/gaston-gaudio-candidato-a-presidente-de-independiente-vamos-a-crear-la-ciudad-roja-tenemos-que-aprovechar-el-estadio/'},
+ {d:'16/10',cat:'Alianzas',t:'Bertoni bajó su candidatura y se sumó a la Lista Roja',x:'Daniel Bertoni dejó de ser candidato a presidente por Auténticos Rojos para sumarse a la Lista Roja de Luciano Nakis, donde después quedó como vicepresidente segundo. Auténticos Rojos confirmó la salida y siguió en carrera.',src:'Loco x el Rojo / MDZ',u:'https://locoxelrojo.com/independiente/2026/10/16/bertoni-se-bajo-de-la-candidatura-y-se-acerca-al-espacio-de-nakis/'},
+ {d:'29/09',cat:'Alianzas',t:'Gaudio confirmó su candidatura con el apoyo de Bochini',x:'Gastón Gaudio confirmó que será candidato a presidente de Independiente y que Ricardo Bochini acompañará su proyecto.',src:'El Gráfico / 442',u:'https://elgrafico.com.ar/articulo/primera-division/103062/acompaniado-de-bochini-y-el-sponsor-mas-grande-de-la-historia-gaston-gaudio-revelo-que-sera-candidato-a-presidente-de-independiente'},
+ {d:'24/08',cat:'Alianzas',t:'Agüero confirmó que apoyará a Nakis',x:'Sergio Agüero confirmó que respaldará a la Lista Roja de Luciano Nakis. Dijo que no será candidato ni ocupará un cargo directivo, pero que se involucrará en el área del fútbol.',src:'El Intransigente',u:'https://elintransigente.com/2026/09/kun-aguero-independiente-lista-roja/'}];
 const PRESETS={
  martinez:{n:'Solo sondeos de M. Martínez',part:30,red:0,v:{nakis:36,gaudio:44,sacco:7,gonzalez:8,simon:5}},
  empate:{n:'Empate técnico',part:32,red:0,v:{nakis:40,gaudio:40,sacco:7,gonzalez:8,simon:5}},
@@ -928,6 +838,15 @@ const POLLS=[
 const UCP=[['Octubre 2026',32230],['Septiembre 2026',11128],['Vitalicios',8977],['Agosto 2026',4226],['Julio 2026',1350],['Enero a junio 2026',3897]];
 const ZONAS=[['CABA',13337],['Avellaneda',12545],['Lanús',4741],['Quilmes',3540],['Lomas de Zamora',2312],['Resto sur GBA',3513],['Resto GBA y La Plata',9722],['Interior y exterior',12101]];
 const SRC=[
+ ['Gaudio: "Vamos a crear la Ciudad Roja" (Infobae, 28/10/2026)','https://www.infobae.com/deportes/2026/10/28/gaston-gaudio-candidato-a-presidente-de-independiente-vamos-a-crear-la-ciudad-roja-tenemos-que-aprovechar-el-estadio/'],
+ ['Qué propone cada una de las cinco listas (El Economista, 12/2026)','https://eleconomista.com.ar/deportes/que-proponen-cinco-candidatos-presidente-independiente-elecciones-2026-n100397'],
+ ['Bertoni se bajó de la candidatura y se acerca a Nakis (Loco x el Rojo, 16/10/2026)','https://locoxelrojo.com/independiente/2026/10/16/bertoni-se-bajo-de-la-candidatura-y-se-acerca-al-espacio-de-nakis/'],
+ ['Bertoni bajó su candidatura y apoyará a Nakis (MDZ, 16/10/2026)','https://www.mdzol.com/deportes/2026/10/16/bombazo-en-independiente-uno-de-los-candidatos-se-bajo-de-las-elecciones-y-se-sumo-a-otra-lista-1988807.html'],
+ ['Gaudio será candidato, acompañado de Bochini (El Gráfico, 29/09/2026)','https://elgrafico.com.ar/articulo/primera-division/103062/acompaniado-de-bochini-y-el-sponsor-mas-grande-de-la-historia-gaston-gaudio-revelo-que-sera-candidato-a-presidente-de-independiente'],
+ ['Gaudio confirmó su candidatura: "Tengo todo arreglado" (442, 29/09/2026)','https://442.perfil.com/noticias/futbol/gaston-gaudio-confirmo-que-sera-candidato-a-presidente-de-independiente.phtml'],
+ ['Agüero explicó qué rol tendrá con la Lista Roja (El Intransigente, 09/2026)','https://elintransigente.com/2026/09/kun-aguero-independiente-lista-roja/'],
+ ['El Kun Agüero se mete en la política de Independiente (El Economista, 24/09/2026)','https://eleconomista.com.ar/deportes/el-kun-agero-mete-politica-independiente-quien-acompanara-sera-su-rol-n98392'],
+ ['Elecciones: horarios, requisitos y mandato hasta diciembre de 2030 (El Intransigente, 12/12/2026)','https://elintransigente.com/2026/12/12/elecciones-independiente-horarios-requisitos-cinco-listas-completas/'],
  ['Resultados finales: Luciano Nakis, nuevo presidente (La Nación, 13/12/2026)','https://www.lanacion.com.ar/deportes/futbol/independiente-elige-presidente-entre-cinco-listas-quienes-son-los-candidatos-nid13122026/'],
  ['Resultados de las elecciones (MDZ, 13/12/2026)','https://www.mdzol.com/deportes/2026/12/13/en-vivo-independiente-celebra-unas-elecciones-record-para-definir-a-su-nuevo-presidente-2001916.html'],
  ['Récord de votantes y horario extendido (InfiernoRojo, 13/12/2026)','https://www.infiernorojo.com/independiente/eleccion-historica-en-independiente-se-rompio-el-record-de-votantes/'],
@@ -1037,15 +956,6 @@ let st;try{st=JSON.parse(localStorage.getItem('tablero_cai')||'null')}catch(e){s
 const projState=()=>({part:PROJ.part,red:0,v:Object.fromEntries(LISTS.map(l=>[l.k,PROJ.v[l.k]])),preset:'proy',proj:PROJ.d});
 if(!st||!st.v||st.proj!==PROJ.d||st.projPart!==PROJ.part){st=projState();st.projPart=PROJ.part}
 const save=()=>{st.proj=PROJ.d;st.projPart=PROJ.part;try{localStorage.setItem('tablero_cai',JSON.stringify(st))}catch(e){}};
-// días
-{const now=new Date(),ini=new Date('2026-12-13T00:00:00-03:00');if(now>=ini){$('dias').textContent='HOY';const sp=$('dias').nextElementSibling;if(sp)sp.textContent=now>=new Date('2026-12-14T00:00:00-03:00')?'fue la elección (13/12)':'es la elección: hasta las 19 h';}else{const d=Math.ceil((ini-now)/864e5);$('dias').textContent=d;}}
-// presets
-$('presets').innerHTML=Object.entries(PRESETS).map(([k,p])=>`<button type="button" data-p="${k}">${esc(p.n)}</button>`).join('');
-$('presets').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st=JSON.parse(JSON.stringify(PRESETS[b.dataset.p]));st.preset=b.dataset.p;sync();render()});
-$('sliders').innerHTML=LISTS.map(l=>`<div class="row"><label for="s_${l.k}">${esc(l.n)}</label><input type="range" id="s_${l.k}" min="0" max="70" step="0.1"><output id="o_${l.k}"></output></div>`).join('');
-function sync(){$('part').value=st.part;if($('red'))$('red').value=st.red;LISTS.forEach(l=>$('s_'+l.k).value=st.v[l.k]);document.querySelectorAll('#presets button').forEach(b=>b.classList.toggle('on',b.dataset.p===st.preset));const pr=st.preset==='proy';$('toProj').classList.toggle('on',pr);$('simMode').innerHTML=pr?`<span>Estás viendo la proyección del tablero al ${esc(PROJ.d)}</span>`:`<span>Estás viendo un escenario propio${st.preset&&PRESETS[st.preset]?': '+esc(PRESETS[st.preset].n):''}</span><span style="font-weight:600;font-size:15px">No es la proyección</span>`}
-$('toProj').addEventListener('click',()=>{st=projState();sync();render()});
-document.querySelectorAll('.ctrl input[type=range]').forEach(i=>i.addEventListener('input',()=>{st.part=+$('part').value;st.red=$('red')?+$('red').value:0;LISTS.forEach(l=>st.v[l.k]=+$('s_'+l.k).value);st.preset=null;sync();render()}));
 function seatsCalc(votes){
  const order=Object.entries(votes).sort((a,b)=>b[1]-a[1]);const tot=order.reduce((s,x)=>s+x[1],0);
  const [wk,wv]=order[0];const pct=wv/tot*100;const bonus=pct>70?Math.floor(pct-70):0;
@@ -1053,95 +963,18 @@ function seatsCalc(votes){
  if(mv<=0){return res}
  const q=mv/m;let given=0;const rem=[];mins.forEach(([k,v])=>{const s=Math.floor(v/q);res[k]=s;given+=s;rem.push([k,v/q-s])});
  rem.sort((a,b)=>b[1]-a[1]);for(let i=0;i<m-given;i++)res[rem[i%rem.length][0]]++;return res}
-function render(){
- const sum=LISTS.reduce((s,l)=>s+st.v[l.k],0)||1;
- const red=PUB?0:st.red;const base=PADRON_DEF*st.part/100;const emit=base+red;
- const votes={};LISTS.forEach(l=>votes[l.k]=base*st.v[l.k]/sum+(l.k==='nakis'?red:0));
- $('partO').textContent=dec(+st.part)+'%';if($('redO'))$('redO').textContent=fmt(st.red);
- LISTS.forEach(l=>$('o_'+l.k).textContent=dec(st.v[l.k]/sum*100)+'%');
- $('emit').textContent=fmt(emit)+' votos';
- const order=[...LISTS].sort((a,b)=>votes[b.k]-votes[a.k]);const max=votes[order[0].k];
- $('bars').innerHTML=order.map((l,i)=>`<div class="bar${i===0?' win':''}"><span>${esc(l.n)}</span><div class="t"><div class="f" style="width:${(votes[l.k]/max*100).toFixed(1)}%;background:${l.c}"></div></div><span class="v">${fmt(votes[l.k])} · ${dec(votes[l.k]/emit*100)}%</span></div>`).join('');
- const diff=votes[order[0].k]-votes[order[1].k];
- $('verdict').textContent=diff<1?`Empate entre ${order[0].n} y ${order[1].n}`:diff/emit<.02?`Empate técnico: ${order[0].n} adelante por ${fmt(diff)} votos, menos de 2 puntos`:(PUB||order[0].k==='nakis')?`Gana ${order[0].n} por ${fmt(diff)} votos`:(`Gana ${order[0].n}: a Nakis le faltan ${fmt(votes[order[0].k]-votes.nakis)} votos`);
- const s=seatsCalc(votes);
- $('seats').innerHTML=order.flatMap(l=>Array.from({length:s[l.k]||0},()=>`<span class="seat" style="background:${l.c}"></span>`)).join('');
- $('seatTxt').textContent=order.filter(l=>s[l.k]).map(l=>`${l.n} ${s[l.k]}`).join(' · ');
- save()}
-sync();render();
 // tablas
-$('polls').innerHTML=POLLS.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td class="n">${esc(r[3])}</td><td class="n">${esc(r[4])}</td><td class="n">${esc(r[5])}</td><td>${esc(r[6])}</td></tr>`).join('');
-$('hist').innerHTML=HIST.map(h=>`<tr><td>${h.y}</td><td class="n">${h.y===2014?'≈':''}${fmt(h.v)}</td><td class="n">${h.p?fmt(h.p):(h.note?esc(h.note):'s/d')}</td><td>${esc(h.g)}</td><td class="n">${esc(h.pc)}%</td></tr>`).join('')+`<tr><td>2026</td><td class="n">?</td><td class="n">${fmt(PADRON_DEF)}</td><td>13 de diciembre</td><td class="n">—</td></tr>`;
 $('lists').innerHTML=LISTS.map(l=>`<div class="card${l.k==='nakis'?' red':''}"><h3>${esc(l.full)}</h3><p><span class="tag${l.k==='nakis'?' r':''}">${esc(l.ag)}</span></p><p class="note">${esc(l.f)}</p><p>${esc(l.d)}</p></div>`).join('');
 const hb=(arr,id)=>{const t=arr.reduce((s,x)=>s+x[1],0),mx=Math.max(...arr.map(x=>x[1]));$(id).innerHTML=arr.map(([n,v])=>`<div class="bar"><span>${esc(n)}</span><div class="t"><div class="f" style="width:${(v/mx*100).toFixed(1)}%;background:var(--red)"></div></div><span class="v">${fmt(v)} · ${(v/t*100).toFixed(0)}%</span></div>`).join('')};
 hb(UCP,'ucp');hb(ZONAS,'zonas');
 $('src').innerHTML=SRC.map(([t,u])=>u?`<li><a href="${esc(u)}">${esc(t)}</a></li>`:`<li>${esc(t)}</li>`).join('');
-// gráfico historia
-const svg=$('histSvg');
-function draw(){const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;const pad={l:44,r:12,t:18,b:34};const data=HIST.concat([{y:2026,v:st._turn||PADRON_DEF*.3,proj:true}]);const top=Math.max(...data.map(d=>d.v));const step=top>40000?10000:5000;const mx=Math.max(20000,Math.ceil(top*1.08/step)*step);const ticks=[];for(let t=0;t<=mx;t+=step)ticks.push(t);const bw=(W-pad.l-pad.r)/data.length;
- let g='';ticks.forEach(t=>{const y=pad.t+(H-pad.t-pad.b)*(1-t/mx);g+=`<line x1="${pad.l}" x2="${W-pad.r}" y1="${y}" y2="${y}" stroke="currentColor" stroke-opacity=".15"/>`+(W>420?`<text x="${pad.l-6}" y="${y+4}" text-anchor="end" font-size="12" fill="currentColor" opacity=".7">${t/1000}k</text>`:'')});
- data.forEach((h,i)=>{const bh=(H-pad.t-pad.b)*h.v/mx,x=pad.l+i*bw+bw*.18,w=bw*.64,y=H-pad.b-bh;g+=`<rect x="${x}" y="${y}" width="${w}" height="${bh}" fill="${h.proj?'none':'#E30613'}" stroke="#E30613" stroke-width="2" ${h.proj?'stroke-dasharray="5 4"':''}/>`+`<text x="${x+w/2}" y="${y-6}" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">${h.proj?'¿'+fmt(h.v)+'?':fmt(h.v)}</text>`+`<text x="${x+w/2}" y="${H-12}" text-anchor="middle" font-size="13" fill="currentColor">${h.y}</text>`});
- svg.innerHTML=g}
-const ro=new ResizeObserver(draw);ro.observe(svg);
-// ---------- Pronóstico ----------
-const AVG=[['OrgulloRojo (redes)',.15,61.3,29.3,9.5,1],['Matías Martínez (promedio)',.8,43.5,34.5,6,0],['Espacio Rojo (redes)',.15,22.4,69.6,8,1],['Pablo Scoglio (redes)',.15,32.6,55.1,7.3,1],['Rojos de Pasión (partidario)',.2,56,36,8,0]];
-let noRedes=!!st.noRedes, unc=st.unc||9;
-function avgCalc(){let w=0,g=0,n=0,sc=0;AVG.forEach(([,wt,a,b,c,red])=>{if(noRedes&&red)return;const t=a+b+c;w+=wt;g+=wt*a/t;n+=wt*b/t;sc+=wt*c/t});const k=93;return{gaudio:g/w*k,nakis:n/w*k,sacco:sc/w*k,gonzalez:5,simon:2}}
-function gauss(){let u=0,v=0;while(!u)u=Math.random();while(!v)v=Math.random();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v)}
-function renderProb(){
- $('avgT').innerHTML=AVG.map(([n,wt,a,b,c,red])=>{const t=a+b+c,off=noRedes&&red;return `<tr${off?' style="opacity:.4"':''}><td>${esc(n)}</td><td class="n">${off?'0':String(wt).replace('.',',')}</td><td class="n">${dec(a/t*100)}</td><td class="n">${dec(b/t*100)}</td><td class="n">${dec(c/t*100)}</td></tr>`}).join('');
- const base=avgCalc();
- $('avgT').innerHTML+=`<tr style="font-weight:700"><td>Promedio (sobre 93%)</td><td></td><td class="n">${dec(base.gaudio)}</td><td class="n">${dec(base.nakis)}</td><td class="n">${dec(base.sacco)}</td></tr>`;
- $('tgRedes').classList.toggle('on',noRedes);$('tgRedes').setAttribute('aria-pressed',noRedes);
- $('unc').value=unc;$('uncO').textContent='±'+unc;
- const N=10000,wins={},bins={};let nSeats=0;LISTS.forEach(l=>wins[l.k]=0);
- for(let i=0;i<N;i++){const v={};let t=0;LISTS.forEach(l=>{const x=Math.max(.5,base[l.k]+gauss()*unc*Math.sqrt(base[l.k]/40));v[l.k]=x;t+=x});
-  let best=null;LISTS.forEach(l=>{v[l.k]=v[l.k]/t*100;if(!best||v[l.k]>v[best])best=l.k});wins[best]++;
-  const m=Math.round((v.nakis-v.gaudio)/2)*2;bins[m]=(bins[m]||0)+1;nSeats+=seatsCalc(v).nakis||0}
- const ord=[...LISTS].sort((a,b)=>wins[b.k]-wins[a.k]);
- $('probBars').innerHTML=ord.map(l=>{const p=wins[l.k]/N*100;return `<div class="bar"><span>${esc(l.n)}</span><div class="t"><div class="f" style="width:${p.toFixed(1)}%;background:${l.c}"></div></div><span class="v">${p<1&&p>0?'<1':Math.round(p)}%</span></div>`}).join('');
- $('probTxt').innerHTML=PUB?`Con estos supuestos, ${esc(ord[0].n)} gana en <strong>${Math.round(wins[ord[0].k]/N*100)} de cada 100</strong> simulaciones y ${esc(ord[1].n)} en <strong>${Math.round(wins[ord[1].k]/N*100)}</strong>. Cuando la diferencia es tan chica, la participación pesa más que las encuestas.`:`Con estos supuestos, Nakis gana en <strong>${Math.round(wins.nakis/N*100)} de cada 100</strong> simulaciones y obtiene en promedio <strong>${Math.round(nSeats/N)} representantes</strong>. Una elección que se define por pocos puntos depende más de la movilización que de las encuestas.`;
- drawM(bins,N);st.noRedes=noRedes;st.unc=unc;save()}
-function drawM(bins,N){const svg=$('mSvg'),W=svg.clientWidth,H=svg.clientHeight;if(!W)return;const ks=Object.keys(bins).map(Number);const lo=Math.max(-40,Math.min(...ks)),hi=Math.min(40,Math.max(...ks));const mx=Math.max(...Object.values(bins));const pad={l:8,r:8,t:10,b:26};const n=(hi-lo)/2+1,bw=(W-pad.l-pad.r)/n;let g='';
- for(let k=lo;k<=hi;k+=2){const v=bins[k]||0,h=(H-pad.t-pad.b)*v/mx,x=pad.l+(k-lo)/2*bw;g+=`<rect x="${x+1}" y="${H-pad.b-h}" width="${Math.max(1,bw-2)}" height="${h}" fill="${k>0?'#E30613':k<0?'#3a3a3a':'#8c8c8c'}"><title>${k>0?'+':''}${k} puntos: ${dec(v/N*100)}%</title></rect>`}
- const x0=pad.l+(0-lo)/2*bw+bw/2;g+=`<line x1="${x0}" x2="${x0}" y1="${pad.t}" y2="${H-pad.b}" stroke="currentColor" stroke-dasharray="3 3"/>`;
- g+=`<text x="${pad.l}" y="${H-8}" font-size="12" fill="currentColor">Gana Gaudio</text><text x="${W-pad.r}" y="${H-8}" font-size="12" text-anchor="end" fill="currentColor">Gana Nakis</text>`;svg.innerHTML=g}
-new ResizeObserver(()=>renderProb()).observe($('mSvg'));
-$('tgRedes').addEventListener('click',()=>{noRedes=!noRedes;renderProb()});
-$('unc').addEventListener('change',()=>{unc=+$('unc').value;renderProb()});
-$('unc').addEventListener('input',()=>{$('uncO').textContent='±'+$('unc').value});
-$('useAvg').addEventListener('click',()=>{const b=avgCalc();LISTS.forEach(l=>st.v[l.k]=Math.round(b[l.k]*10)/10);st.preset=null;sync();render();location.hash='simulador'});
-
-// ---------- Participación ----------
-const ZT=[['CABA',13337,37],['Avellaneda',12545,52],['Lanús',4741,44],['Quilmes',3540,39],['Lomas de Zamora',2312,37],['Resto sur GBA',3513,34],['Resto GBA y La Plata',9722,27],['Interior y exterior',12101,7]];
-const ZBASE=ZT.reduce((s,z)=>s+z[1]*z[2],0)/PADRON;
-// Referencia ponderada (3/12): Independiente 2022 x0,3 + 2017 y 2014 x0,05 c/u + Boca 2023, River 2025, Racing 2024 y San Lorenzo 2026 x0,15 c/u
-const TURN_REF=34.5;
-const zDef=(z)=>Math.round(z[2]*TURN_REF/ZBASE);
-st.zt=st.zt&&st.zt.length===ZT.length&&st.ztRef===TURN_REF?st.zt:ZT.map(zDef);st.ztRef=TURN_REF;
-$('zoneSl').innerHTML=ZT.map((z,i)=>`<div class="row"><label for="z${i}">${esc(z[0])}</label><input type="range" id="z${i}" min="0" max="70" step="1"><output id="zo${i}"></output></div>`).join('')+'<div class="presets"><button type="button" id="zR">Como Independiente 2022 (33%)</button><button type="button" id="zB" title="Promedio de Boca 2023, Racing 2024, San Lorenzo 2026 y River 2025">Promedio de los otros grandes (38,5%)</button><button type="button" id="zD">Referencia ponderada (34,5%)</button></div>';
-function setZ(f){st.zt=ZT.map((z,i)=>Math.round(f(z,i)));renderTurn()}
-$('zR').onclick=()=>setZ(z=>z[2]*32.8/ZBASE);$('zB').onclick=()=>setZ(z=>z[2]*38.5/ZBASE);$('zD').onclick=()=>setZ(zDef);
-ZT.forEach((z,i)=>$('z'+i).addEventListener('input',e=>{st.zt[i]=+e.target.value;renderTurn()}));
-function renderTurn(){let t=0;const r=ZT.map((z,i)=>{$('z'+i).value=st.zt[i];$('zo'+i).textContent=st.zt[i]+'%';const v=z[1]*PADRON_DEF/PADRON*st.zt[i]/100;t+=v;return [z[0],v]});
- $('turnTot').textContent=fmt(t);$('turnPct').textContent=`${dec(t/PADRON_DEF*100)}% del padrón · ganar con 40% costaría unos ${fmt(t*.4)} votos`;
- const mx=Math.max(...r.map(x=>x[1]));$('turnBars').innerHTML=r.map(([n,v])=>`<div class="bar"><span>${esc(n)}</span><div class="t"><div class="f" style="width:${(v/mx*100).toFixed(1)}%;background:var(--red)"></div></div><span class="v">${fmt(v)}</span></div>`).join('');
- const B=[['Esta estimación',t/PADRON_DEF*100],['Referencia ponderada',34.5],['Independiente 2022',32.8],['Boca 2023',46],['Racing 2024',45.7],['San Lorenzo 2026',32.7],['River 2025',29.7],['Independiente 2014',18.6],['Independiente 2017',12.2]];
- $('bench').innerHTML='<span class="note">Participación comparada</span>'+B.map(([n,p],i)=>`<div class="bar${i===0?' win':''}"><span>${esc(n)}</span><div class="t"><div class="f" style="width:${Math.min(100,p*2)}%;background:${i===0?'var(--red)':'#8c8c8c'}"></div></div><span class="v">${dec(p)}%</span></div>`).join('');
- st._turn=t;save();if(typeof draw==='function')draw()}
-renderTurn();
-$('useTurn').addEventListener('click',()=>{st.part=Math.max(10,Math.min(50,Math.round(st._turn/PADRON_DEF*1000)/10));st.preset=null;sync();render();location.hash='simulador'});
-
-
-// ---------- Noche electoral ----------
 
 // ---------- Páginas, más números, medios y navegación ----------
-{const PAGES=['proyeccion','quienes','noticias','encuesta','construccion','nosotros','comando'];let cur='proyeccion';
- const body=$('masNumBody'),btn=$('moreBtn');
+{const PAGES=['elecciones','encuesta','noticias','construccion','nosotros','comando'];let cur='elecciones';
  const closeSubs=except=>document.querySelectorAll('.hubArr').forEach(b=>{if(b===except)return;b.setAttribute('aria-expanded','false');$(b.getAttribute('aria-controls')).hidden=true});
  const altBg=()=>[...document.querySelectorAll('section.band')].filter(x=>!x.closest('.pgoff')).forEach((x,i)=>x.classList.toggle('alt',i%2===1));
  const pageOf=el=>{const c=el&&el.closest('[data-page]');return c?c.dataset.page:null};
- const showPage=p=>{if(!PAGES.includes(p)||(PUB&&p==='comando'))p='proyeccion';cur=p;document.querySelectorAll('[data-page]').forEach(el=>el.classList.toggle('pgoff',el.dataset.page!==p));document.querySelectorAll('.hubMain').forEach(b=>{const on=b.dataset.go===p;b.classList.toggle('cur',on);if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});altBg();closeSubs()};
+ const showPage=p=>{if(!PAGES.includes(p)||(PUB&&p==='comando'))p='elecciones';cur=p;document.querySelectorAll('[data-page]').forEach(el=>el.classList.toggle('pgoff',el.dataset.page!==p));document.querySelectorAll('.hubMain').forEach(b=>{const on=b.dataset.go===p;b.classList.toggle('cur',on);if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});altBg();closeSubs()};
  const ANIM_PUB=true; // transiciones aprobadas por el usuario el 30/11
  const RM=matchMedia('(prefers-reduced-motion: reduce)').matches||(PUB&&!ANIM_PUB);
  const yOf=el=>Math.max(0,el.getBoundingClientRect().top+scrollY-(parseFloat(getComputedStyle(el).scrollMarginTop)||0));
@@ -1151,36 +984,16 @@ $('useTurn').addEventListener('click',()=>{st.part=Math.max(10,Math.min(50,Math.
  let swapT=0;
  const swap=(p,after)=>{clearTimeout(swapT);cancelAnimationFrame(rafS);if(RM){showPage(p);after();return}const old=pageEls(cur);old.forEach(e=>e.classList.add('pgOut'));swapT=setTimeout(()=>{old.forEach(e=>e.classList.remove('pgOut'));showPage(p);after();pageEls(cur).forEach((e,i)=>{e.classList.remove('pgIn');void e.offsetWidth;e.style.animationDelay=Math.min(i,4)*70+'ms';e.classList.add('pgIn');e.addEventListener('animationend',()=>{e.classList.remove('pgIn');e.style.animationDelay=''},{once:true})})},170)};
  const goPage=p=>{const first=()=>document.querySelector(`[data-page="${cur}"]`);if(p===cur){glide(first())}else swap(p,()=>scrollTo(0,yOf(first())));history.replaceState(null,'','#'+(PAGES.includes(p)?p:cur))};
- const setMore=on=>{body.hidden=!on;btn.setAttribute('aria-expanded',on);btn.textContent=on?'Ocultar más números':'Ver más números'};
- btn.addEventListener('click',()=>setMore(body.hidden));
- $('lessBtn').addEventListener('click',()=>{setMore(false);$('masnum').scrollIntoView()});
  document.querySelectorAll('.hubMain').forEach(b=>b.addEventListener('click',()=>goPage(b.dataset.go)));
  document.querySelectorAll('.hubArr').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();const t=$(b.getAttribute('aria-controls')),on=t.hidden;closeSubs(b);t.hidden=!on;b.setAttribute('aria-expanded',on)}));
  document.addEventListener('click',e=>{if(!e.target.closest('.hubG'))closeSubs()});
  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSubs()});
  document.querySelectorAll('[data-tg]').forEach(b=>b.addEventListener('click',()=>{const t=$(b.dataset.tg),on=t.hidden;t.hidden=!on;b.setAttribute('aria-expanded',on);b.textContent=on?b.dataset.on:b.dataset.off;if(!on)b.scrollIntoView({block:'center'})}));
- const reveal=id=>{const t=id&&document.getElementById(id);if(!t)return;const pg=pageOf(t);if(pg&&pg!==cur)showPage(pg);if(id==='masnum'){setMore(true);return}if(body.contains(t))setMore(true);for(let e=t;e&&e!==document.body;e=e.parentElement){if(e.hidden&&e!==body&&!e.classList.contains('hubSub')){const b=document.querySelector(`[data-tg="${e.id}"]`);if(b)b.click()}}};
- document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute('href').slice(1);if(PAGES.includes(id)){e.preventDefault();goPage(id);return}const t=document.getElementById(id);if(!t)return;e.preventDefault();closeSubs();if(id==='secciones'){glide(t);return}if(id==='padron-consulta'){const r=t.getBoundingClientRect();scrollTo({top:Math.max(0,scrollY+r.top-(innerHeight-r.height)/2),behavior:RM?'auto':'smooth'});t.classList.remove('flash');void t.offsetWidth;t.classList.add('flash');return}if(id==='inicio'){if(cur!=='proyeccion')swap('proyeccion',()=>scrollTo(0,0));else glide(t);return}const pg=pageOf(t),dest=()=>id==='masnum'?body.querySelector('section'):t;if(pg&&pg!==cur&&!RM){swap(pg,()=>{reveal(id);scrollTo(0,yOf(dest()))})}else{reveal(id);glide(dest())}history.replaceState(null,'','#'+id)});
- {const h=location.hash.slice(1);if(PAGES.includes(h))showPage(h);else{const t=h&&document.getElementById(h);showPage(pageOf(t)||'proyeccion');if(t){reveal(h);setTimeout(()=>t.scrollIntoView(),60)}}}
+ const reveal=id=>{const t=id&&document.getElementById(id);if(!t)return;const pg=pageOf(t);if(pg&&pg!==cur)showPage(pg);for(let e=t;e&&e!==document.body;e=e.parentElement){if(e.hidden&&e!==body&&!e.classList.contains('hubSub')){const b=document.querySelector(`[data-tg="${e.id}"]`);if(b)b.click()}}};
+ document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute('href').slice(1);if(PAGES.includes(id)){e.preventDefault();goPage(id);return}const t=document.getElementById(id);if(!t)return;e.preventDefault();closeSubs();if(id==='secciones'){glide(t);return}if(id==='inicio'){glide(t);return}const pg=pageOf(t),dest=()=>t;if(pg&&pg!==cur&&!RM){swap(pg,()=>{reveal(id);scrollTo(0,yOf(dest()))})}else{reveal(id);glide(dest())}history.replaceState(null,'','#'+id)});
+ {const h=location.hash.slice(1);if(PAGES.includes(h))showPage(h);else{const t=h&&document.getElementById(h);showPage(pageOf(t)||'elecciones');if(t){reveal(h);setTimeout(()=>t.scrollIntoView(),60)}}}
  const tt=$('toTop');addEventListener('scroll',()=>tt.classList.toggle('on',scrollY>900),{passive:true});}
 
-// ---------- Encuesta ----------
-if(PUB&&!ENC.url){const g=document.querySelector('.hubMain[data-go="encuesta"]');if(g)g.closest('.hubG').remove();$('encuesta').remove()}else
-{const b=$('encBtn');if(ENC.url){b.href=ENC.url}else{b.removeAttribute('href');b.setAttribute('aria-disabled','true');b.textContent='La encuesta se habilita en breve';b.style.opacity=.6}
- $('encN').textContent=ENC.n?`${ENC.n.toLocaleString('es-AR')} respuestas${ENC.upd?' · actualizado al '+ENC.upd:''}`:'Todavía no hay respuestas.';
- const pct=(v,t)=>t?Math.round(v/t*1000)/10:0;
- const rows=(arr,tot,colf)=>`<div class="bars">${arr.map(([l,v],i)=>{const q=pct(v,tot);return `<div class="bar"><span>${esc(l)}</span><span class="t"><span class="f" style="width:${q}%;background:${colf?colf(l,i):'#8c8c8c'}"></span></span><span class="v">${q.toLocaleString('es-AR')}% · ${v}</span></div>`}).join('')}</div>`;
- const col=l=>{const L=LISTS.find(x=>l.startsWith(x.n)||l.includes(x.full||'~'));return L?L.c:'#d0d0d0'};
- const sum=a=>a.reduce((s,[,v])=>s+v,0);
- const stack=(t,arr)=>{const tot=sum(arr);const cs=['#2b2b2b','#8c8c8c','#d6d6d6'];return `<div style="margin-bottom:14px"><p style="margin:0 0 6px;font-weight:600">${esc(t)}</p><div style="display:flex;height:30px">${arr.map(([l,v],i)=>`<span title="${esc(l)}" style="width:${pct(v,tot)}%;background:${cs[i%3]}"></span>`).join('')}</div><div class="note" style="display:grid;gap:2px;margin-top:6px">${arr.map(([l,v],i)=>`<span><span style="display:inline-block;width:10px;height:10px;background:${cs[i%3]};margin-right:6px"></span>${pct(v,tot).toLocaleString('es-AR')}% · ${esc(l)}</span>`).join('')}</div></div>`};
- let h='';
- if(ENC.n<ENC.min){$('encVotoB').innerHTML=`<p class="note">Los resultados aparecen cuando haya al menos ${ENC.min} respuestas.</p>`;h=`<p class="note">Los resultados se muestran cuando haya al menos ${ENC.min} respuestas, para que no se lean como tendencia unos pocos casos.</p>`}
- else{
-  $('encVotoB').innerHTML=rows(ENC.vote,sum(ENC.vote),col)+`<p class="note" style="margin-top:8px">${ENC.n>=ENC.umbral?'Ya superó las '+ENC.umbral+' respuestas: entra en la proyección con peso '+String(ENC.peso).replace('.',',')+'.':'Faltan '+(ENC.umbral-ENC.n)+' respuestas para que se tome como fuente de la proyección.'}</p>`;
-  h+=`<h3>Lo más urgente para la próxima gestión</h3><p class="note" style="margin:0 0 8px">Cada persona podía elegir hasta dos opciones; el porcentaje es sobre el total de respuestas.</p>${rows(ENC.prior,ENC.n)}`;
-  h+=`<h3 style="margin-top:26px">Las tres discusiones de la campaña</h3>${stack('Plazos: invertir ya o primero ordenar las cuentas',ENC.plazos)}${stack('Ingresos: que entre plata o mirar a cambio de qué',ENC.ingresos)}${stack('AFA: buena relación con la conducción o posición independiente',ENC.afa)}`;
- }
-  $('encRes').innerHTML=h;}
 
 // ---------- Noticias ----------
 {const cats=['Todas',...new Set(NEWS.map(n=>n.cat))];let cur='Todas',mode='short',page=1;const PER=10,SHORT=3;
@@ -1196,28 +1009,10 @@ if(PUB&&!ENC.url){const g=document.querySelector('.hubMain[data-go="encuesta"]')
  $('newsL').addEventListener('click',e=>{const b=e.target.closest('#newsNav button');if(!b)return;if(b.dataset.a==='more'){mode='long';page=1}else if(b.dataset.a==='less'){mode='short';$('noticias').scrollIntoView()}else{page=+b.dataset.p;$('noticias').scrollIntoView()}draw()});
  draw();}
 
-// ---------- Verdadero o falso ----------
-$('vf').innerHTML=VF.map(([q,v,x])=>`<div class="card${v==='Falso'?' red':''}"><p class="cond" style="font-size:19px;font-weight:800;margin-bottom:6px">${esc(q)}</p><p><span class="tag${v==='Falso'?' r':''}">${esc(v)}</span></p><p>${esc(x)}</p></div>`).join('');
 
-// ---------- Proyección: franja y evolución ----------
-{const o=[...LISTS].sort((a,b)=>PROJ.v[b.k]-PROJ.v[a.k]);const vot=PADRON_DEF*PROJ.part/100;
- const ag={nakis:'Lista Roja',gaudio:'Gente de Independiente',sacco:'MIA + Puro Sentimiento Rojo',gonzalez:'Agrupación Independiente',simon:'Auténticos Rojos'};
- $('projStrip').innerHTML=`<div class="ph"><h2 id="projT">Proyección del tablero</h2><span class="d">ACTUALIZADA AL ${esc(PROJ.d)}</span></div>`+
-  `<div class="cands">${o.slice(0,3).map((l,i)=>`<div class="cand"><span class="nm" style="background:${l.k==='sacco'?'#6b6b6b':l.c}">${esc(l.n)}<span class="rk">${i+1}°</span></span><span class="ag">${esc(LISTS.find(z=>z.k===l.k).ag)}</span><span class="pc">${dec(PROJ.v[l.k])}%</span><span class="pw">${PROJ.p&&PROJ.p[l.k]!=null?`Probabilidad de ganar: <b>${PROJ.p[l.k]}%</b>`:'Probabilidad de ganar: <b>menos de 1%</b>'}</span></div>`).join('')}</div>`+
-  `<div class="foot"><span>Participación estimada: <b>${dec(PROJ.part)}%</b>, unos <b>${fmt(vot)}</b> votantes. Con sondeos no representativos: es una estimación, no un resultado.</span><a href="#simulador">Ver y modificar en el simulador →</a></div>`;
- $('evoT').innerHTML=PROJ_HIST.slice().reverse().map(h=>`<tr><td>${esc(h.d)}</td><td class="n">${dec(h.v.gaudio)}</td><td class="n">${dec(h.v.nakis)}</td><td class="n">${dec(h.v.sacco)}</td><td class="n">${dec(h.part)}%</td><td>${esc(h.why)}</td></tr>`).join('');
- const svg=$('evoSvg');const drawE=()=>{const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;const pad={l:40,r:104,t:14,b:28};const n=PROJ_HIST.length;const x=i=>pad.l+(n<2?(W-pad.l-pad.r)/2:i*(W-pad.l-pad.r)/(n-1));const y=v=>pad.t+(H-pad.t-pad.b)*(1-v/60);let g='';
-  [0,20,40,60].forEach(t=>{g+=`<line x1="${pad.l}" x2="${W-pad.r}" y1="${y(t)}" y2="${y(t)}" stroke="currentColor" stroke-opacity=".15"/><text x="${pad.l-6}" y="${y(t)+4}" text-anchor="end" font-size="12" fill="currentColor" opacity=".7">${t}%</text>`});
-  {const step=Math.max(1,Math.ceil(n/Math.max(2,Math.floor((W-pad.l-pad.r)/90))));PROJ_HIST.forEach((h,i)=>{const last=i===n-1;if(!last&&(i%step||n-1-i<step*0.6))return;g+=`<text x="${x(i)}" y="${H-8}" text-anchor="middle" font-size="12" fill="currentColor">${esc(h.d)}</text>`})}
-  const ks=['gaudio','nakis','sacco'];const ly={};ks.slice().sort((a,b)=>PROJ_HIST[n-1].v[b]-PROJ_HIST[n-1].v[a]).forEach((k,i,arr)=>{let yy=y(PROJ_HIST[n-1].v[k])+4;if(i>0)yy=Math.max(yy,ly[arr[i-1]]+15);ly[k]=yy});
-  ks.forEach(k=>{const l=LISTS.find(z=>z.k===k);const pts=PROJ_HIST.map((h,i)=>`${x(i)},${y(h.v[k])}`).join(' ');g+=`<polyline points="${pts}" fill="none" stroke="${l.c}" stroke-width="3"/>`;g+=`<text x="${x(n-1)+10}" y="${ly[k]}" font-size="13" font-weight="700" fill="currentColor">${esc(l.n)} ${dec(PROJ_HIST[n-1].v[k])}</text>`});
-  svg.innerHTML=g};new ResizeObserver(drawE).observe(svg);}
+
 
 // ---------- Novedades y modo público ----------
-const updHtml=u=>u.items.map(([t,x])=>`<div class="upd"><h3>${esc(t)}</h3><p>${esc(x)}</p></div>`).join('');
-$('updDate').textContent='Actualizado el '+UPDATES[0].d;
-$('updNow').innerHTML=updHtml(UPDATES[0]);
-$('updOld').innerHTML=UPDATES.slice(1).map(u=>`<p class="note" style="margin-top:12px">${esc(u.d)}</p>`+updHtml(u)).join('')||'<p class="note">No hay actualizaciones anteriores.</p>';
 
 
 // ---------- Aviso de la encuesta al entrar ----------
@@ -1231,9 +1026,9 @@ if(RESULT.ok){(()=>{try{
  const bars=ord.map(k=>`<div class="rsBar${k===w?' w':''}"><div class="n">${esc(L(k).n)}<small>${esc(L(k).ag)}</small></div><div class="rsTr"><i style="width:${pc(k).toFixed(2)}%"></i>${PROJ.v[k]!=null?`<u style="left:${Math.min(99.5,PROJ.v[k])}%" title="Proyección: ${dec(PROJ.v[k])}%"></u>`:''}</div><div class="v"><b>${dec(pc(k))}%</b><small>${fmt(V[k])} votos</small></div></div>`).join('');
  const bn=(RESULT.blancos||0)+(RESULT.nulos||0);
  const A=$('resultados');A.innerHTML=`<div class="ph"><h2 id="rsT">Resultado oficial</h2><span class="rsSt">Escrutinio oficial${RESULT.d?' · '+esc(RESULT.d):''}</span></div>
- <div class="rsWin"><div class="l"><span class="rsKick">Presidente electo de Independiente 2027–2030</span><h3><em>${esc(L(w).full)}</em></h3><p>${esc(L(w).ag)} · ganó con el ${dec(pc(w))}% de los votos y se queda con ${seats[w]} de los 90 representantes.</p></div>
+ <div class="rsWin"><div class="l"><span class="rsKick">Presidente electo de Independiente · hasta 2030</span><h3><em>${esc(L(w).full)}</em></h3><p>${esc(L(w).ag)} · ganó con el ${dec(pc(w))}% de los votos y se queda con ${seats[w]} de los 90 representantes.</p></div>
  <div class="rsKp"><div><b>${fmt(emit)}</b><span>socios votaron</span></div><div><b>${dec(part)}%</b><span>participación${rec?' (récord)':''}</span></div><div><b>+${fmt(dif)}</b><span>votos de diferencia</span></div><div><b>${dec(pts)}</b><span>puntos sobre el segundo</span></div></div></div>
- <div class="rsBody"><div class="rsBars">${bars}</div><div class="rsLeg"><span><i></i>Marca: dónde lo ubicaba nuestra proyección del ${esc(PROJ.d)}</span><span>Porcentajes sobre ${fmt(emit)} votos emitidos, como los informó el club${bn?`; ${fmt(bn)} votos no fueron para ninguna lista (blancos, nulos o impugnados)`:''}.</span></div>${RESULT.src?`<p class="rsSrc">Fuente: ${RESULT.u?`<a href="${esc(RESULT.u)}" target="_blank" rel="noopener">${esc(RESULT.src)}</a>`:esc(RESULT.src)}</p>`:''}</div>`;
+ <div class="rsBody"><div class="rsBars">${bars}</div><div class="rsLeg"><span><i></i>Marca: dónde lo ubicaba la proyección del ${esc(PROJ.d)}</span><span>Porcentajes sobre ${fmt(emit)} votos emitidos, como los informó el club${bn?`; ${fmt(bn)} votos no fueron para ninguna lista (blancos, nulos o impugnados)`:''}.</span></div>${RESULT.src?`<p class="rsSrc">Fuente: ${RESULT.u?`<a href="${esc(RESULT.u)}" target="_blank" rel="noopener">${esc(RESULT.src)}</a>`:esc(RESULT.src)}</p>`:''}</div>`;
  A.hidden=false;
  const top3=ord.slice(0,3),err=keys.reduce((a,k)=>a+Math.abs(pc(k)-(PROJ.v[k]||0)),0)/keys.length,pw=Object.keys(PROJ.p).sort((a,b)=>PROJ.p[b]-PROJ.p[a])[0];
  const df=x=>`<td class="${x>=0?'rsUp':'rsDn'}">${x>=0?'+':'−'}${dec(Math.abs(x))}</td>`;
@@ -1243,23 +1038,10 @@ if(RESULT.ok){(()=>{try{
  const seq=[];sOrd.forEach(k=>{for(let j=0;j<seats[k];j++)seq.push(k)});
  const svg=`<svg viewBox="0 0 400 220" width="100%" role="img" aria-label="Reparto de los 90 representantes">${pos.map((p,i)=>`<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="6" fill="${col[seq[i]]||'#eee'}"/>`).join('')}<text x="200" y="200" text-anchor="middle" font-family="Barlow Condensed" font-style="italic" font-weight="900" font-size="34" fill="#141414">90</text></svg>`;
  const leg=sOrd.filter(k=>seats[k]>0).map(k=>`<span><b style="color:${col[k]}">■</b> ${esc(L(k).n)}: ${seats[k]}</span>`).join('');
- const C=$('resComp');C.innerHTML=`<div class="ph"><h2 id="rsCT">¿Cómo le fue a la proyección?</h2><span class="rsSt">Proyección del ${esc(PROJ.d)} vs. resultado</span></div>
- <div class="rsBody rsTwo"><div><table class="rsCmp"><thead><tr><th>Lista</th><th><span class="lg">Proyección</span><span class="sm">Proy.</span></th><th><span class="lg">Resultado</span><span class="sm">Real</span></th><th><span class="lg">Diferencia</span><span class="sm">Dif.</span></th></tr></thead><tbody>${rows}</tbody></table>
- <p class="rsNote">Error promedio de la proyección: ${dec(err)} puntos por lista. ${pw===w?`Acertó el ganador (le daba ${PROJ.p[w]}% de probabilidad).`:`No acertó el ganador: le daba más chances a ${esc(L(pw).n)} (${PROJ.p[pw]}%).`}</p></div>
- <div><div class="rsKick" style="color:#555;margin-bottom:6px">Representantes de socios (90)</div>${svg}<div class="rsLeg">${leg}</div><p class="rsSrc" style="margin-top:6px">Calculado con el artículo 71 del estatuto a partir de los votos oficiales.</p></div></div>`;
- C.hidden=false;
- const pb=document.querySelector('.padBand');if(pb)pb.style.display='none';document.body.classList.add('hasRes');const h1=document.querySelector('#inicio h1');if(h1)h1.innerHTML='Ya están los<br>resultados oficiales';const ld=document.querySelector('#inicio p.lead');if(ld)ld.textContent=`Votaron ${fmt(emit)} socios, el ${dec(part)}% del padrón. Acá abajo está el escrutinio oficial: quién ganó, cuántos votos sacó cada lista, cómo se reparten los 90 representantes y qué tan cerca estuvo nuestra proyección.`;const kk=[...document.querySelectorAll('#inicio p.kick')].find(x=>x.textContent.includes('MESAS'));if(kk)kk.textContent='DOMINGO 13/12 · YA HAY RESULTADO OFICIAL';const dk=$('dias');if(dk){dk.textContent='13/12';if(dk.nextElementSibling)dk.nextElementSibling.textContent='fue la elección';}
+ const C=$('elecSeats');if(C)C.innerHTML=svg+`<div class="rsLeg">${leg}</div>`;
 }catch(e){console.error(e)}})()}
-if(!RESULT.ok&&ENC.url&&$('encuesta')){(()=>{const w=document.createElement('div');w.className='encPop';w.setAttribute('role','dialog');w.setAttribute('aria-modal','true');w.setAttribute('aria-labelledby','encPopT');
- w.innerHTML=`<div class="encBox big"><div class="vHead"><span class="trdlogo" style="font-size:18px"><svg class="glyph" viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="16" width="7" height="12"/><rect x="11.5" y="8" width="7" height="20"/><rect x="21" y="2" width="7" height="26"/></svg><span class="trd" style="font-size:1em" aria-label="Todo Rojo Data"><b>TODO ROJO</b><i>DATA</i></span></span><span class="vKick">Domingo 13 de diciembre · Sede de Avellaneda</span><h2 id="encPopT"><em>Hoy</em> son las elecciones</h2></div><div class="vBody"><p class="vLead">Si estás en el padrón, ya podés ir a la sede a votar.</p><div class="vGrid"><div class="vCell"><span>Horario</span><b>Hasta las 19 h</b></div><div class="vCell"><span>Mesas 1 a 30</span><b>Levalle 425</b></div><div class="vCell"><span>Mesas 31 a 70</span><b>Av. Mitre 470</b></div></div><p class="vNote"><span class="vTag">Resultados</span>Cuando estén los resultados oficiales, los vas a ver publicados en esta página.</p><p class="vEnd"><span class="vTag">Tu voto</span>Para que Independiente vuelva a ser lo que siempre fue, es fundamental ir a votar.</p><div class="encBtns"><button type="button" class="pri" id="encPopOk">De acuerdo</button></div></div></div>`;
- document.body.appendChild(w);document.body.style.overflow='hidden';
- const close=()=>{w.remove();document.body.style.overflow=''};
- $('encPopOk').addEventListener('click',close);$('encPopOk').focus();
- setTimeout(()=>$('encPopOk').focus(),50)})()}
 }
 </script>
-<a class="padFloat" href="#padron-consulta" aria-label="Ir al recuadro para consultar el padrón">Consultá el padrón</a>
-<script>try{const pb=document.querySelector('.padBand');if(pb&&'IntersectionObserver' in window){new IntersectionObserver(e=>{document.body.classList.toggle('padOut',!e[0].isIntersecting)}).observe(pb)}else{document.body.classList.add('padOut')}}catch(e){}</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "65458b548cd14644922bee255cc8c63e"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
