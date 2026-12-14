@@ -335,7 +335,7 @@ table.m-pl tr.m-own td{background:#fff3c4} table.m-pl tr.m-real td{background:#1
 table.aT td,table.aT th{padding:8px;border-bottom:1px solid var(--line);text-align:left}table.aT .n{text-align:right}table.aT th{font:800 13px 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.06em;border-bottom:3px solid var(--ink)}table.aT tr.w td{background:#E30613;color:#fff}table.aT tr.w .note{color:#fff;opacity:.85}
 .arch{border-top:4px solid var(--ink);margin-top:14px}.arch summary{cursor:pointer;padding:12px 0;font:900 italic 24px 'Barlow Condensed',sans-serif;text-transform:uppercase;list-style:none}.arch summary::-webkit-details-marker{display:none}.arch summary::after{content:' +';color:var(--red)}.arch[open] summary::after{content:' −'}.archB{padding:0 0 18px}
 table.m-pl tr.m-own td{color:#141414}
-#elecSeats svg{max-width:420px;display:block}
+.m-big.seatsBox{display:flex;flex-direction:column}#elecSeats{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center}#elecSeats svg{max-width:440px;display:block;margin:0 auto}#elecSeats .rsLeg{justify-content:center;text-align:center}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -382,7 +382,7 @@ table.m-pl tr.m-own td{color:#141414}
    <div class="m-big" style="margin-top:0"><h3>Votos por lista</h3>
     <div class="scroll"><table class="aT"><thead><tr><th>Lista</th><th class="n">Votos</th><th class="n">%</th><th class="n">Repres.</th></tr></thead><tbody><tr class="w"><td><b>Nakis</b><br><span class="note">Lista Roja</span></td><td class="n">11.387</td><td class="n"><b>49,1%</b></td><td class="n">60</td></tr><tr><td><b>Gaudio</b><br><span class="note">Gente de Independiente</span></td><td class="n">10.609</td><td class="n"><b>45,8%</b></td><td class="n">27</td></tr><tr><td><b>Sacco</b><br><span class="note">MIA + Puro Sentimiento Rojo</span></td><td class="n">818</td><td class="n"><b>3,5%</b></td><td class="n">2</td></tr><tr><td><b>Simón</b><br><span class="note">Auténticos Rojos</span></td><td class="n">192</td><td class="n"><b>0,8%</b></td><td class="n">1</td></tr><tr><td><b>González</b><br><span class="note">Agrupación Independiente</span></td><td class="n">135</td><td class="n"><b>0,6%</b></td><td class="n">0</td></tr></tbody></table></div>
     <p class="note" style="margin-top:10px">Porcentajes sobre 23.182 votos emitidos, como los informó el club; 41 votos no fueron para ninguna lista (blancos, nulos o impugnados). Representantes: cálculo del tablero con el artículo 71 del estatuto, no un dato oficial.</p></div>
-   <div class="m-big" style="margin-top:0"><h3>Los 90 representantes de socios</h3><div id="elecSeats"></div>
+   <div class="m-big seatsBox" style="margin-top:0"><h3>Los 90 representantes de socios</h3><div id="elecSeats"></div>
     <p class="note" style="margin-top:6px">La lista ganadora se queda con 60; los otros 30 se reparten en proporción a los votos de las demás (art. 71).</p></div>
   </div>
   <div class="m-big" style="margin-top:0"><h3>Cuánta gente vota en Independiente</h3>
@@ -1036,7 +1036,7 @@ if(RESULT.ok){(()=>{try{
  const sOrd=Object.keys(seats).sort((a,b)=>seats[b]-seats[a]),cols=['#E30613','#141414','#555','#8a8a8a','#bdbdbd'],col={};sOrd.forEach((k,i)=>col[k]=cols[i]||'#ccc');
  const pos=[];const cx=200,cy=205;[95,120,145,170,195].forEach((r,ri)=>{const n=[12,15,18,21,24][ri];for(let j=0;j<n;j++){const a=Math.PI-(j+.5)*Math.PI/n;pos.push({x:cx+r*Math.cos(a),y:cy-r*Math.sin(a),a})}});pos.sort((p,q)=>q.a-p.a);
  const seq=[];sOrd.forEach(k=>{for(let j=0;j<seats[k];j++)seq.push(k)});
- const svg=`<svg viewBox="0 0 400 220" width="100%" role="img" aria-label="Reparto de los 90 representantes">${pos.map((p,i)=>`<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="6" fill="${col[seq[i]]||'#eee'}"/>`).join('')}<text x="200" y="200" text-anchor="middle" font-family="Barlow Condensed" font-style="italic" font-weight="900" font-size="34" fill="#141414">90</text></svg>`;
+ const svg=`<svg viewBox="-12 -12 424 236" width="100%" role="img" aria-label="Reparto de los 90 representantes">${pos.map((p,i)=>`<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="6" fill="${col[seq[i]]||'#eee'}"/>`).join('')}<text x="200" y="200" text-anchor="middle" font-family="Barlow Condensed" font-style="italic" font-weight="900" font-size="34" fill="#141414">90</text></svg>`;
  const leg=sOrd.filter(k=>seats[k]>0).map(k=>`<span><b style="color:${col[k]}">■</b> ${esc(L(k).n)}: ${seats[k]}</span>`).join('');
  const C=$('elecSeats');if(C)C.innerHTML=svg+`<div class="rsLeg">${leg}</div>`;
 }catch(e){console.error(e)}})()}
