@@ -351,6 +351,37 @@ table.m-pl tr.m-own td{color:#141414}
 .nnF{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.nnF button{border:2px solid var(--ink);background:transparent;color:var(--ink);padding:5px 11px;font:800 14px 'Barlow Condensed',sans-serif;text-transform:uppercase;cursor:pointer}.nnF button.on{background:#E30613;border-color:#E30613;color:#fff}
 .nnG{border-top:4px solid #E30613;padding-top:10px;margin-top:18px;color:#E30613}.nnL{display:grid;gap:12px}
 .nnI{padding:10px 14px 10px 16px;border-left:5px solid #E30613;background:var(--soft)}.alt .nnI{background:var(--bg)}.nnI h4{margin:6px 0 4px;font-size:18px}.nnI p{margin:0 0 6px}
+
+/* Informes (18/12) */
+.infH p{max-width:720px}
+.inf{display:grid;grid-template-columns:260px 1fr;gap:28px;border-left:5px solid #E30613;background:var(--bg);padding:22px 24px;margin-top:18px}
+.infC{display:block;align-self:start;border:0;padding:0;background:none;cursor:zoom-in}
+.infC img{width:100%;display:block;border:1px solid var(--line);box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.infK{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#E30613;font-weight:800}
+.inf h3{font-size:30px;line-height:1.05;margin:8px 0 10px;text-transform:uppercase}
+.inf .sum{margin:0 0 14px;max-width:640px}
+.infN{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 16px;max-width:640px}
+.infN div{background:#141414;color:#fff;padding:10px 12px}
+.infN b{display:block;font-size:22px;color:#fff}
+.infN span{display:block;font-size:12px;line-height:1.3;color:#ccc}
+.infB{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.btnR{background:#E30613;color:#fff;padding:11px 18px;font-weight:800;text-decoration:none;display:inline-flex;gap:8px;align-items:center}
+.btnR:hover{background:#B0000F}
+.btnO{border:2px solid var(--ink);background:none;color:var(--ink);padding:9px 16px;font-weight:800;font:inherit;font-weight:800;cursor:pointer}
+.infP h4{margin:0 0 8px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.infS{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px}
+.infS button{flex:0 0 120px;border:0;padding:0;background:none;text-align:left;cursor:zoom-in;color:var(--mut);font:inherit}
+.infS img{width:120px;display:block;border:1px solid var(--line)}
+.infS span{display:block;font-size:11px;margin-top:4px}
+.infNote{font-size:12px;color:var(--mut);margin-top:12px}
+.infNext{margin-top:18px;border:1px dashed var(--line);padding:16px 18px;color:var(--mut)}
+.lbx{position:fixed;inset:0;z-index:9999;background:rgba(10,10,10,.96);display:flex;align-items:center;justify-content:center;padding:48px 56px}
+.lbx[hidden]{display:none}
+.lbx img{max-width:100%;max-height:100%;box-shadow:0 8px 30px rgba(0,0,0,.6);background:#fff}
+.lbx button{position:absolute;background:#E30613;color:#fff;border:0;font-size:22px;font-weight:800;width:44px;height:44px;cursor:pointer}
+.lbxX{top:10px;right:10px}.lbxP{left:8px;top:50%;transform:translateY(-50%)}.lbxN{right:8px;top:50%;transform:translateY(-50%)}
+.lbxC{position:absolute;bottom:12px;left:0;right:0;text-align:center;color:#ddd;font-size:13px}
+@media (max-width:700px){.inf{grid-template-columns:1fr;padding:16px}.infC{max-width:200px}.inf h3{font-size:24px}.infN b{font-size:17px}.lbx{padding:56px 6px}.lbxP,.lbxN{top:auto;bottom:6px;transform:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -379,6 +410,8 @@ table.m-pl tr.m-own td{color:#141414}
     <div class="hubSub" id="sub6" hidden><a href="#encComp">Encuesta y urna</a><a href="#encPreg">Las 13 preguntas</a><a href="#encAnal">Qué nos dice</a></div></div>
    <div class="hubG"><div class="hubRow"><button type="button" class="hubMain" data-go="noticias">Noticias</button><button type="button" class="hubArr" aria-expanded="false" aria-controls="sub3" aria-label="Elegir una parte de Noticias"></button></div>
     <div class="hubSub" id="sub3" hidden><a href="#noticias">Noticias de la gestión</a><a href="#newsElec">Noticias de la elección</a></div></div>
+   <div class="hubG"><div class="hubRow"><button type="button" class="hubMain" data-go="informes">Informes</button><button type="button" class="hubArr" aria-expanded="false" aria-controls="sub8" aria-label="Elegir un informe"></button></div>
+    <div class="hubSub" id="sub8" hidden><a href="#infBal">Análisis de balances 2022/23 – 2025/26</a></div></div>
    <div class="hubG"><div class="hubRow"><button type="button" class="hubMain" data-go="construccion">Construcción y fuentes</button><button type="button" class="hubArr" aria-expanded="false" aria-controls="sub5" aria-label="Elegir una parte de Construcción y fuentes"></button></div>
     <div class="hubSub" id="sub5" hidden><a href="#metodo">Cómo se calcula cada número</a><a href="#fuentes">Fuentes</a></div></div>
    <div class="hubG"><div class="hubRow"><button type="button" class="hubMain" data-go="nosotros">Quiénes somos</button><button type="button" class="hubArr" aria-expanded="false" aria-controls="sub7" aria-label="Elegir una parte de Quiénes somos"></button></div>
@@ -501,6 +534,24 @@ table.m-pl tr.m-own td{color:#141414}
 </section>
 
 
+<section class="band" id="informes" data-page="informes"><div class="wrap">
+ <div class="infH"><h2>Informes</h2>
+ <p>Análisis de Todo Rojo Data hechos con datos públicos del club, para descargar en PDF. Podés mirar algunas páginas antes de bajarlo.</p></div>
+ <article class="inf" id="infBal">
+  <button type="button" class="infC" data-lb="1" aria-label="Ver la tapa del informe"><img src="informes/bal-tapa-01.jpg" alt="Tapa del informe Análisis de balances 2022/23 – 2025/26" width="260" height="368"></button>
+  <div>
+   <div class="infK">Economía · Noviembre 2026 · 14 páginas</div>
+   <h3>Análisis de balances<br>2022/23 – 2025/26</h3>
+   <p class="sum">Estructura patrimonial, resultados, plantel profesional y ratios de cuatro ejercicios, en moneda constante de junio 2026. Incluye una guía para aprender a leer un balance.</p>
+   <div class="infN"><div><b>+18%</b><span>patrimonio neto real desde 2022/23</span></div><div><b>0,38</b><span>liquidez corriente en 2025/26</span></div><div><b>10,7%</b><span>peso del plantel en el activo</span></div></div>
+   <div class="infB"><a class="btnR" href="informes/balances-independiente-2022-2026.pdf" download>⬇ Descargar PDF · 7,6 MB</a><button type="button" class="btnO" data-lb="1">Ver todas las páginas</button></div>
+   <div class="infP"><h4>Vista previa</h4><div class="infS"><button type="button" data-lb="2"><img src="informes/bal-c-02.jpg" alt="Página 2: Resumen" loading="lazy" width="120" height="170"><span>Resumen</span></button><button type="button" data-lb="8"><img src="informes/bal-c-08.jpg" alt="Página 8: Recursos" loading="lazy" width="120" height="170"><span>Recursos</span></button><button type="button" data-lb="9"><img src="informes/bal-c-09.jpg" alt="Página 9: Resultados" loading="lazy" width="120" height="170"><span>Resultados</span></button><button type="button" data-lb="10"><img src="informes/bal-c-10.jpg" alt="Página 10: Plantel" loading="lazy" width="120" height="170"><span>Plantel</span></button><button type="button" data-lb="11"><img src="informes/bal-c-11.jpg" alt="Página 11: Ratios" loading="lazy" width="120" height="170"><span>Ratios</span></button></div></div>
+   <p class="infNote">Versión con los montos expresados en pesos constantes de junio 2026. Hecho con los estados contables que publica el club. No es una publicación oficial del Club Atlético Independiente.</p>
+  </div>
+ </article>
+ <div class="infNext">Próximos informes: se suman acá a medida que se publican.</div>
+</div></section>
+<div class="lbx" id="lbx" hidden role="dialog" aria-modal="true" aria-label="Páginas del informe"><button type="button" class="lbxX" aria-label="Cerrar">×</button><button type="button" class="lbxP" aria-label="Página anterior">‹</button><img alt=""><button type="button" class="lbxN" aria-label="Página siguiente">›</button><div class="lbxC"></div></div>
 <section class="band" id="encuesta" data-page="encuesta"><div class="wrap">
 <span class="m-closed">Encuesta cerrada · resultados finales</span>
 <h2>La voz de los socios</h2>
@@ -1046,7 +1097,7 @@ hb(UCP,'ucp');hb(ZONAS,'zonas');
 $('src').innerHTML=SRC.map(([t,u])=>u?`<li><a href="${esc(u)}">${esc(t)}</a></li>`:`<li>${esc(t)}</li>`).join('');
 
 // ---------- Páginas, más números, medios y navegación ----------
-{const PAGES=['elecciones','encuesta','noticias','construccion','nosotros','comando'];let cur='elecciones';
+{const PAGES=['elecciones','encuesta','noticias','informes','construccion','nosotros','comando'];let cur='elecciones';
  const closeSubs=except=>document.querySelectorAll('.hubArr').forEach(b=>{if(b===except)return;b.setAttribute('aria-expanded','false');$(b.getAttribute('aria-controls')).hidden=true});
  const altBg=()=>[...document.querySelectorAll('section.band')].filter(x=>!x.closest('.pgoff')).forEach((x,i)=>x.classList.toggle('alt',i%2===1));
  const pageOf=el=>{const c=el&&el.closest('[data-page]');return c?c.dataset.page:null};
@@ -1132,6 +1183,18 @@ if(RESULT.ok){(()=>{try{
  const C=$('elecSeats');if(C)C.innerHTML=svg+`<div class="rsLeg">${leg}</div>`;
 }catch(e){console.error(e)}})()}
 }
+</script>
+
+<script>
+{const L=document.getElementById('lbx');if(L){const im=L.querySelector('img'),cap=L.querySelector('.lbxC'),N=14;let k=1,last=null;
+const show=n=>{k=(n+N-1)%N+1;im.src='informes/bal-g-'+String(k).padStart(2,'0')+'.jpg';im.alt='Página '+k+' de '+N;cap.textContent='Página '+k+' de '+N};
+const open=n=>{last=document.activeElement;show(n);L.hidden=false;document.body.style.overflow='hidden';L.querySelector('.lbxX').focus()};
+const close=()=>{L.hidden=true;document.body.style.overflow='';last&&last.focus()};
+document.querySelectorAll('[data-lb]').forEach(b=>b.addEventListener('click',()=>open(+b.dataset.lb)));
+L.querySelector('.lbxX').onclick=close;L.querySelector('.lbxP').onclick=()=>show(k-1);L.querySelector('.lbxN').onclick=()=>show(k+1);
+L.addEventListener('click',e=>{if(e.target===L)close()});
+addEventListener('keydown',e=>{if(L.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(k-1);if(e.key==='ArrowRight')show(k+1)});
+let x0=null;L.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});L.addEventListener('touchend',e=>{if(x0===null)return;const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)show(k+(d<0?1:-1));x0=null})}}
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "65458b548cd14644922bee255cc8c63e"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
