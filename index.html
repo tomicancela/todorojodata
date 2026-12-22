@@ -362,6 +362,25 @@ table.m-pl tr.m-own td{color:#141414}
 .infAv i{font-style:normal;background:#E30613;color:#fff;font-family:'Barlow Condensed',sans-serif;font-weight:900;text-transform:uppercase;font-size:22px;padding:10px 26px;letter-spacing:.04em}
 .infAv:hover i{background:#fff;color:#E30613}
 @media (max-width:700px){.infAv{grid-template-columns:72px 1fr;gap:14px;padding:16px;outline:0}.infAv img{width:72px}.infAv i{grid-column:1/-1;text-align:center}}
+
+/* Portada de gestión (22/12) */
+.mp{padding:0 0 18px}.mpHd{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;background:#141414;padding:16px 20px;border-bottom:6px solid #E30613}
+.mp h2{margin:4px 0 0;font:900 italic clamp(30px,4.4vw,46px)/1 'Barlow Condensed',sans-serif;text-transform:uppercase;color:#fff}
+.mpDT{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin:16px 20px 4px;padding:12px 16px;background:#f3f3f3;border-left:6px solid #E30613}
+.mpDT b{font:900 italic 26px/1 'Barlow Condensed',sans-serif;text-transform:uppercase}.mpDT span{font-size:15px}.mpDT em{font-style:normal;font:800 13px 'Barlow Condensed',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#E30613}
+.mpG{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:14px 20px 0}
+.mpC h3{margin:0 0 8px;font:900 italic 22px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;border-bottom:4px solid #141414;padding-bottom:6px;display:flex;justify-content:space-between;align-items:baseline}.mpC h3 small{font:800 13px 'Barlow Condensed',sans-serif;font-style:normal;color:#555}
+.mpI{border-bottom:1px solid #ddd;padding:8px 0}.mpI:last-child{border-bottom:0}
+.mpI h4{margin:4px 0 2px;font:800 18px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase}.mpI p{margin:0;font-size:14px;color:#333}.mpI .ncS{margin-top:3px}
+.mpN{margin:14px 20px 0;font-size:13px;color:#555}
+.elAv{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:0 0 26px;padding:14px 20px;background:#fff;color:#141414;text-decoration:none;border:4px solid #141414;box-shadow:6px 6px 0 #000}
+.elAv span{font:900 italic 24px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;color:#E30613}.elAv b{flex:1;min-width:220px;font-weight:600;font-size:15px}.elAv i{font-style:normal;background:#141414;color:#fff;font:900 18px 'Barlow Condensed',sans-serif;text-transform:uppercase;padding:8px 18px}
+.elAv:hover i{background:#E30613}
+.qW{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin:18px 0}
+.qG{background:#fff;border:3px solid #141414;padding:14px 16px}.qG h4{margin:0 0 8px;font:900 italic 22px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;color:#E30613}
+.qL{list-style:none;margin:0;padding:0}.qL li{display:flex;flex-direction:column;padding:7px 0;border-bottom:1px solid #e3e3e3}.qL li:last-child{border-bottom:0}
+.qL span{font:700 12px 'Barlow Condensed',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#666}.qL b{font-size:17px;color:#141414}
+@media(max-width:640px){.mpG,.mpDT,.mpN{margin-left:14px;margin-right:14px}.mpHd{padding:14px}}
 /* Informes (18/12) */
 .infH p{max-width:720px}
 .inf{display:grid;grid-template-columns:260px 1fr;gap:28px;border-left:5px solid #E30613;background:var(--bg);padding:22px 24px;margin-top:18px}
@@ -398,22 +417,30 @@ table.m-pl tr.m-own td{color:#141414}
 <body>
 <div class="brandbar" role="banner"><div class="wrap">
  <a class="brand" href="#inicio" aria-label="Todo Rojo Data, ir al inicio"><svg class="glyph" viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="16" width="7" height="12"/><rect x="11.5" y="8" width="7" height="20"/><rect x="21" y="2" width="7" height="26"/></svg><span class="trd"><b>TODO ROJO</b><i>DATA</i></span></a>
- <div class="brandtag"><span>Datos del Rojo para el socio</span><strong>Tablero electoral 2026</strong></div>
+ <div class="brandtag"><span>Datos del Rojo para el socio</span><strong>Gestión 2026–2030</strong></div>
 </div></div>
 <header class="band top" id="inicio">
  <div class="wrap">
-  <div class="kick">C.A. INDEPENDIENTE · ELECCIONES DEL 13 DE DICIEMBRE DE 2026</div>
-  <h1>Luciano Nakis,<br>presidente electo</h1>
-  <p class="lead">Ganó con el 49,1% de los votos, 778 más que Gastón Gaudio. Votaron 23.182 socios, el 37% del padrón: la elección con más votantes de la historia del club.</p>
-  <section id="resultados" class="rs" aria-labelledby="rsT" hidden></section>
+  <div class="kick">C.A. INDEPENDIENTE · GESTIÓN 2026–2030</div>
+  <h1>Empezó la nueva gestión:<br>las primeras decisiones</h1>
+  <p class="lead">La comisión directiva de Luciano Nakis asumió el 17 de diciembre. Acá seguimos lo que va decidiendo: el técnico, el plantel, el mercado de pases y la economía del club, cada dato con su fuente.</p>
   <section class="rs nc" id="novC" aria-labelledby="ncT"></section>
-  <a class="infAv" href="#infBal"><img src="informes/bal-c-01.jpg" alt="" width="96" height="136"><div><b>Nuevo informe</b><em>Economía</em><strong>Análisis de balances 2022/23 – 2025/26</strong><span>Estructura patrimonial, deuda, plantel y ratios de cuatro ejercicios, en pesos constantes.</span></div><i>Ver →</i></a>
+  <section class="rs mp" id="mpT" aria-labelledby="mpH">
+   <div class="mpHd"><div><span class="ncK">Mercado de pases 2027</span><h2 id="mpH">Quién llega, quién se va</h2></div><span class="ncU" id="mpU"></span></div>
+   <div class="mpDT" id="mpDT"></div>
+   <div class="mpG" id="mpG"></div>
+   <p class="mpN">Estados: <b>Confirmado</b> = anunciado por el club o cerrado según varias fuentes · <b>En negociación</b> = hay conversaciones publicadas · <b>En evaluación</b> = oferta o interés sin avances · <b>Rumor</b> = versión sin confirmar.</p>
+  </section>
+    <a class="infAv" href="#infBal"><img src="informes/bal-c-01.jpg" alt="" width="96" height="136"><div><b>Nuevo informe</b><em>Economía</em><strong>Análisis de balances 2022/23 – 2025/26</strong><span>Estructura patrimonial, deuda, plantel y ratios de cuatro ejercicios, en pesos constantes.</span></div><i>Ver →</i></a>
+  <a class="elAv" href="#elecciones"><span>Elecciones 2026</span><b>El resultado del 13/12, la asamblea de representantes y el análisis siguen disponibles</b><i>Ver →</i></a>
   
  </div>
 </header>
 <nav class="band hubBand" id="secciones" aria-label="Secciones">
  <div class="wrap">
   <div class="hub">
+   <div class="hubG"><div class="hubRow"><button type="button" class="hubMain" data-go="gestion">Gestión</button><button type="button" class="hubArr" aria-expanded="false" aria-controls="sub9" aria-label="Elegir una parte de Gestión"></button></div>
+    <div class="hubSub" id="sub9" hidden><a href="#gesCD">Comisión directiva</a><a href="#gesFut">Área de fútbol</a></div></div>
    <div class="hubG"><div class="hubRow"><button type="button" class="hubMain" data-go="elecciones">Elecciones 2026</button><button type="button" class="hubArr" aria-expanded="false" aria-controls="sub1" aria-label="Elegir una parte de Elecciones 2026"></button></div>
     <div class="hubSub" id="sub1" hidden><a href="#elecA">Resultado</a><a href="#elecB">Análisis</a><a href="#elecC">Cómo se llegó</a><a href="#elecD">Archivo</a></div></div>
    <div class="hubG"><div class="hubRow"><button type="button" class="hubMain" data-go="encuesta">Encuesta</button><button type="button" class="hubArr" aria-expanded="false" aria-controls="sub6" aria-label="Elegir una parte de Encuesta"></button></div>
@@ -430,6 +457,20 @@ table.m-pl tr.m-own td{color:#141414}
  </div>
 </nav>
 
+<div class="band eHead" id="gestion" data-page="gestion"><div class="wrap"><p class="eK">C.A. Independiente · mandato 2026–2030</p><h2>Gestión</h2>
+ <p>Quién es quién en la conducción del club y en el área de fútbol.</p>
+ <nav class="eChips" aria-label="Partes de Gestión"><a href="#gesCD">Comisión directiva</a><a href="#gesFut">Área de fútbol</a></nav></div></div>
+<section class="band" id="gesCD" data-page="gestion"><div class="wrap"><p class="m-kick2">Quién es quién</p><h2>Comisión directiva</h2>
+ <p class="note">Asumió el 17 de diciembre de 2026. Cargos y nombres según la lista publicada por el club en el acto de asunción.</p>
+ <div class="qW"><div class="qG"><h4>Mesa directiva</h4><ul class="qL"><li><span>Presidente</span><b>Luciano Miguel Nakis</b></li><li><span>Vicepresidente 1º</span><b>Federico Aldo Di Pace</b></li><li><span>Vicepresidente 2º</span><b>Ricardo Daniel Bertoni</b></li><li><span>Secretario general</span><b>Matías Emilio Fuentes</b></li><li><span>Tesorero</span><b>Kevin Reami</b></li><li><span>Protesorero</span><b>Alejandro Di Costanzo</b></li></ul></div><div class="qG"><h4>Secretarías</h4><ul class="qL"><li><span>Secretario administrativo</span><b>Juan Ignacio Canoura Rosenfeld</b></li><li><span>Secretario deportivo</span><b>Nicolás Pablo Pignataro</b></li><li><span>Comunicación y medios</span><b>Marcelo Alejandro Gouman</b></li><li><span>Relaciones públicas e institucionales</span><b>Guido Stochyk</b></li><li><span>Educación y cultura</span><b>María L. De Vincenti</b></li><li><span>Promoción y comercialización de imagen institucional</span><b>Juan Cruz Filgueira</b></li><li><span>Convivencia y seguridad</span><b>Juan José Morelli</b></li></ul></div><div class="qG"><h4>Vocales titulares</h4><ul class="qL"><li><span>Vocal 1</span><b>Marcelo Adrián Kabakian</b></li><li><span>Vocal 2</span><b>Germán Adolfo Gómez</b></li><li><span>Vocal 3</span><b>Ademar Gerardo Pérez</b></li><li><span>Vocal 4</span><b>Francisco Viqueira</b></li><li><span>Vocal 5</span><b>Leonardo Hugo Rego</b></li><li><span>Vocal 6</span><b>Enrique Raúl González</b></li><li><span>Vocal 7</span><b>Diego A. Tessandori</b></li></ul></div><div class="qG"><h4>Vocales suplentes</h4><ul class="qL"><li><span>Suplente 1</span><b>María Alejandra Petropulos</b></li><li><span>Suplente 2</span><b>Martín Mallo</b></li><li><span>Suplente 3</span><b>Germán Eulogio Raña</b></li><li><span>Suplente 4</span><b>María Celeste Gracca</b></li><li><span>Suplente 5</span><b>Cristian Damián De la Cruz</b></li><li><span>Suplente 6</span><b>Fernando Yoffe</b></li><li><span>Suplente 7</span><b>Pablo Alberto Romano</b></li></ul></div></div>
+ <p class="ncS">Fuente: <a href="https://clubaindependiente.com.ar/institucion/noticias/1797526601_asuncion-de-las-nuevas-autoridades" target="_blank" rel="noopener">Independiente, «Asunción de las nuevas autoridades» (17/12/2026)</a></p>
+</div></section>
+<section class="band" id="gesFut" data-page="gestion"><div class="wrap"><p class="m-kick2">Quién es quién</p><h2>Área de fútbol</h2>
+ <p class="note">El club confirmó al director técnico. El resto de la estructura es la que anunció Nakis y publicó la prensa; el club todavía no difundió un organigrama oficial del área.</p>
+ <div class="qW"><div class="qG"><h4>Cuerpo técnico</h4><ul class="qL"><li><span>Director técnico</span><b>Gustavo Álvarez</b></li><li><span>Ayudante de campo</span><b>Óscar Limia*</b></li><li><span>Preparador físico</span><b>Marcelo Figueroa*</b></li></ul></div><div class="qG"><h4>Conducción deportiva</h4><ul class="qL"><li><span>Director deportivo</span><b>Damián Albil</b></li><li><span>Secretario técnico</span><b>Jorge Fleitas</b></li><li><span>Coordinación de divisiones juveniles</span><b>Hermes Desio y Toti Ríos</b></li><li><span>Asesores futbolísticos</span><b>Enzo Trossero y Daniel Bertoni</b></li><li><span>Relaciones internacionales y comerciales</span><b>Sergio Agüero</b></li></ul></div></div>
+ <p class="ncS">* Según la prensa; el club todavía no los anunció. Fuentes: <a href="https://www.instagram.com/p/DhMPpLPR_BM/" target="_blank" rel="noopener">Independiente (Instagram, 20/12)</a> · <a href="https://www.dobleamarilla.com.ar/liga-/acuerdo-total--gustavo-alvarez-es-el-nuevo-director-tecnico-de-independiente_a6b2670837f092d49510e28ce" target="_blank" rel="noopener">Doble Amarilla</a> · <a href="https://442.perfil.com/noticias/futbol/luciano-nakis-rearma-el-futbol-de-independiente-candidatos-a-dt-y-asesores.phtml" target="_blank" rel="noopener">442 Perfil</a> · <a href="https://www.cronica.com.ar/depo/actualidad/los-entrenadores-que-luciano-nakis-tiene-en-carpeta-para-independiente/" target="_blank" rel="noopener">Crónica</a></p>
+</div></section>
+
 <div class="band eHead" id="elecciones" data-page="elecciones"><div class="wrap"><p class="eK">C.A. Independiente · 13 de diciembre de 2026</p><h2>Elecciones 2026</h2>
  <p>Todo lo que dejó la elección: el resultado, el análisis, cómo se llegó y el archivo de la campaña.</p>
  <nav class="eChips" aria-label="Partes de Elecciones 2026"><a href="#elecA">A · Resultado</a><a href="#elecB">B · Análisis</a><a href="#elecC">C · Cómo se llegó</a><a href="#elecD">D · Archivo</a></nav></div></div>
@@ -437,6 +478,7 @@ table.m-pl tr.m-own td{color:#141414}
  <div class="wrap">
   <p class="m-kick2">A · Resultado</p><h2>El resultado, en números</h2>
   <p>Escrutinio oficial difundido por el club el 13/12 (La Nación, MDZ). Nakis gobernará hasta diciembre de 2030.</p>
+  <section id="resultados" class="rs" aria-labelledby="rsT" hidden></section>
   <div class="m-two">
    <div class="m-big" style="margin-top:0"><h3>Votos por lista</h3>
     <div class="scroll"><table class="aT"><thead><tr><th>Lista</th><th class="n">Votos</th><th class="n">%</th><th class="n">Repres.</th></tr></thead><tbody><tr class="w"><td><b>Nakis</b><br><span class="note">Lista Roja</span></td><td class="n">11.387</td><td class="n"><b>49,1%</b></td><td class="n">60</td></tr><tr><td><b>Gaudio</b><br><span class="note">Gente de Independiente</span></td><td class="n">10.609</td><td class="n"><b>45,8%</b></td><td class="n">27</td></tr><tr><td><b>Sacco</b><br><span class="note">MIA + Puro Sentimiento Rojo</span></td><td class="n">818</td><td class="n"><b>3,5%</b></td><td class="n">2</td></tr><tr><td><b>Simón</b><br><span class="note">Auténticos Rojos</span></td><td class="n">192</td><td class="n"><b>0,8%</b></td><td class="n">1</td></tr><tr><td><b>González</b><br><span class="note">Agrupación Independiente</span></td><td class="n">135</td><td class="n"><b>0,6%</b></td><td class="n">0</td></tr></tbody></table></div>
@@ -830,8 +872,27 @@ const PROJ_HIST=[
 const PROJ=PROJ_HIST[PROJ_HIST.length-1];
 /* NEWS: noticias, la más nueva primero. cat: Elección | Propuestas | Alianzas | Fútbol | Sponsors | Dichos | Política y AFA */
 // Noticias de la gestión (desde el 14/12). st: Confirmado / En evaluación / En negociación / Rumor. c: orden en "Novedades centrales" (vacío = solo en Noticias)
-const NOV_UPD='22/12, 12 h';
+const NOV_UPD='22/12, 17 h';
+const MP_UPD='22/12, 17 h';
+const MP_DT={n:'Gustavo Álvarez',x:'Contrato hasta diciembre de 2027. Pidió cinco refuerzos: dos centrales, un volante central, un extremo y un centrodelantero.',src:'Independiente (Instagram) / El Intransigente',u:'https://www.instagram.com/p/DhMPpLPR_BM/'};
+const MP_PED=5;
+const MP=[
+{col:'in',ref:0,st:'Confirmado',n:'Gustavo Álvarez (DT)',x:'Llega desde Liga de Quito. El club lo anunció el 20/12; la firma estaba pendiente.',src:'Independiente (Instagram)',u:'https://www.instagram.com/p/DhMPpLPR_BM/'},
+{col:'in',ref:0,st:'Confirmado',n:'Vuelven de préstamo',x:'Enzo Taborda (Barracas Central), Santiago Salle (Sarmiento), Ignacio Maestro Puch (Puebla), Federico Vera (Huracán) y Franco Paredes (Argentinos). El cuerpo técnico define quiénes se quedan.',src:'DeporTV / El Intransigente',u:'https://deportv.gob.ar/futbol/mercado-pases-2027-club-club-movimientos-liga-profesional-nid:19754'},
+{col:'out',st:'Confirmado',n:'Santiago López → Tigre',x:'Tigre le compró el pase.',src:'DeporTV',u:'https://deportv.gob.ar/futbol/mercado-pases-2027-club-club-movimientos-liga-profesional-nid:19754'},
+{col:'out',st:'En negociación',n:'Diego Tarzia → Vitória',x:'Según medios de Brasil, Vitória compra el 50% del pase por US$ 1,5 millones (1,2 millones netos de lo ya pagado). Sin anuncio oficial.',src:'Arena Rubro-Negra / BNews',u:'https://arenarubronegra.com/vitoria-acerta-compra-definitiva-de-diego-tarzia/'},
+{col:'out',st:'En negociación',n:'Mateo Pérez Curci',x:'Oferta de Necaxa (México).',src:'De la Cuna al Infierno',u:'https://www.instagram.com/p/DhErxApBIXw/'},
+{col:'out',st:'En evaluación',n:'Matías Abaldo',x:'Oferta del Aris Salónica (Grecia).',src:'Matías Martínez',u:'https://www.instagram.com/p/DhB1e5ptHgu/'},
+{col:'out',st:'Rumor',n:'Leonardo Godoy',x:'Interés de Talleres y Central Córdoba.',src:'Todo Rojo Web',u:'https://www.instagram.com/p/DhF77OPtmiu/'},
+{col:'neg',st:'En negociación',n:'Iván Marcone (renovación)',x:'Su contrato vence el 31/12. El director deportivo negocia con su representante una extensión.',src:'El Destape / El Intransigente',u:'https://www.eldestapeweb.com/centroatras/futbol/mercado-pases-2027-independiente-sumo-primer-refuerzo-elecciones-20261218090048'},
+{col:'neg',st:'En evaluación',n:'Nicolás Tagliafico',x:'Nakis dijo que buscan convencerlo para que llegue ya.',src:'La Nueva / ESPN',u:'https://www.lanueva.com/nota/2026-12-15-16-18-0-luciano-nakis-revelo-que-buscan-convencer-a-tagliafico-para-que-sea-refuerzo-de-independiente-en-el-proximo-mercado-de-pases'},
+{col:'neg',st:'Rumor',n:'Mauro Icardi',x:'Su representación lo ofreció al club; está libre desde que dejó Galatasaray. El club no confirmó contactos.',src:'ESPN / Infobae',u:'https://www.infobae.com/deportes/2026/12/22/impacto-en-el-mercado-de-pases-mauro-icardi-fue-ofrecido-a-un-grande-del-futbol-argentino/'},
+{col:'neg',st:'Rumor',n:'Rafael Borré',x:'Ofrecido al club.',src:'Muy CAI',u:'https://www.instagram.com/p/DhA6SbvpzJa/'},
+{col:'neg',st:'Rumor',n:'Cristian Tarragona',x:'Ofrecido al club.',src:'Todo Rojo Web / Matías Martínez',u:'https://www.instagram.com/p/DhD1KDZNQa_/'},
+{col:'neg',st:'Rumor',n:'Sergio Barreto',x:'Sondeos por su vuelta.',src:'De la Cuna al Infierno',u:'https://www.delacunaalinfierno.com.ar/2026/12/un-viejo-conocido-en-la-mira.html'}
+];
 const NEWS_G=[
+{d:'22/12',cat:'Mercado de pases',st:'Rumor',t:'Mauro Icardi, ofrecido a Independiente',x:'Según Damián Iribarren (ESPN), la representación del delantero, libre desde que dejó Galatasaray, lo ofreció al club. Desde Independiente no confirmaron ningún contacto y la operación aparece difícil por lo económico.',src:'ESPN / Infobae / La Capital',u:'https://www.infobae.com/deportes/2026/12/22/impacto-en-el-mercado-de-pases-mauro-icardi-fue-ofrecido-a-un-grande-del-futbol-argentino/'},
 {d:'21/12',cat:'Técnico y plantel',st:'Confirmado',c:1,t:'Oficial: Gustavo Álvarez es el nuevo DT y ya trabaja en Villa Domínico',x:'El club lo anunció el domingo 20/12 y el lunes publicó la recorrida por el predio y una reunión de planificación con el nuevo DT en Villa Domínico. Llega tras renunciar a Liga de Quito, con contrato hasta diciembre de 2027, y reemplaza a Jadson Viera. Según la prensa, todavía no hubo firma ni conferencia de presentación; sus colaboradores serían Óscar Limia (ayudante) y Marcelo Figueroa (preparador físico). El plantel vuelve a entrenar el 26/12.',src:'Independiente (cuenta oficial) / El Argentino / Doble Amarilla / Loco x el Rojo',u:'https://www.instagram.com/p/DhN-bPuRYXj/'},
 {d:'22/12',cat:'Mercado de pases',st:'En negociación',c:2,t:'Tarzia: Vitória acordó comprar el 50% del pase por US$ 1,5 millones',x:'Según medios de Brasil, el club de Bahía cerró el lunes 21/12 a la noche la compra del 50% de los derechos de Diego Tarzia por 1,5 millones de dólares. Como Vitória ya había pagado 300 mil por el préstamo y el 5% inicial, el pago final sería de 1,2 millones. Reemplaza la oferta de 1,3 millones por el 60% de la semana pasada. Todavía no hay anuncio oficial de ninguno de los dos clubes.',src:'Arena Rubro-Negra / Meu Vitória / BNews (Brasil)',u:'https://arenarubronegra.com/vitoria-acerta-compra-definitiva-de-diego-tarzia/'},
 {d:'22/12',cat:'Economía',st:'En negociación',c:3,t:'SportsBet: primera reunión con la nueva dirigencia',x:'Hubo una reunión entre la dirigencia de Nakis y SportsBet por el contrato extendido hasta 2028. No se informaron definiciones. La empresa ya había dicho que no podrá seguir como sponsor por la ley contra la ludopatía, que entra en vigencia el 22/12 y que el Poder Ejecutivo tiene 120 días para reglamentar, y negó haber adelantado dinero de 2027 y 2028.',src:'La Caldera del Diablo / Yogonet',u:'http://www.lacalderadeldiablo.net/2026/12/se-promulgo-la-ley-contra-la-ludopatia.html'},
@@ -1112,11 +1173,11 @@ hb(UCP,'ucp');hb(ZONAS,'zonas');
 $('src').innerHTML=SRC.map(([t,u])=>u?`<li><a href="${esc(u)}">${esc(t)}</a></li>`:`<li>${esc(t)}</li>`).join('');
 
 // ---------- Páginas, más números, medios y navegación ----------
-{const PAGES=['elecciones','encuesta','noticias','informes','construccion','nosotros','comando'];let cur='elecciones';
+{const PAGES=['gestion','elecciones','encuesta','noticias','informes','construccion','nosotros','comando'];let cur='gestion';
  const closeSubs=except=>document.querySelectorAll('.hubArr').forEach(b=>{if(b===except)return;b.setAttribute('aria-expanded','false');$(b.getAttribute('aria-controls')).hidden=true});
  const altBg=()=>[...document.querySelectorAll('section.band')].filter(x=>!x.closest('.pgoff')).forEach((x,i)=>x.classList.toggle('alt',i%2===1));
  const pageOf=el=>{const c=el&&el.closest('[data-page]');return c?c.dataset.page:null};
- const showPage=p=>{if(!PAGES.includes(p)||(PUB&&p==='comando'))p='elecciones';cur=p;document.querySelectorAll('[data-page]').forEach(el=>el.classList.toggle('pgoff',el.dataset.page!==p));document.querySelectorAll('.hubMain').forEach(b=>{const on=b.dataset.go===p;b.classList.toggle('cur',on);if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});altBg();closeSubs()};
+ const showPage=p=>{if(!PAGES.includes(p)||(PUB&&p==='comando'))p='gestion';cur=p;document.querySelectorAll('[data-page]').forEach(el=>el.classList.toggle('pgoff',el.dataset.page!==p));document.querySelectorAll('.hubMain').forEach(b=>{const on=b.dataset.go===p;b.classList.toggle('cur',on);if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});altBg();closeSubs()};
  const ANIM_PUB=true; // transiciones aprobadas por el usuario el 30/11
  const RM=matchMedia('(prefers-reduced-motion: reduce)').matches||(PUB&&!ANIM_PUB);
  const yOf=el=>Math.max(0,el.getBoundingClientRect().top+scrollY-(parseFloat(getComputedStyle(el).scrollMarginTop)||0));
@@ -1133,7 +1194,7 @@ $('src').innerHTML=SRC.map(([t,u])=>u?`<li><a href="${esc(u)}">${esc(t)}</a></li
  document.querySelectorAll('[data-tg]').forEach(b=>b.addEventListener('click',()=>{const t=$(b.dataset.tg),on=t.hidden;t.hidden=!on;b.setAttribute('aria-expanded',on);b.textContent=on?b.dataset.on:b.dataset.off;if(!on)b.scrollIntoView({block:'center'})}));
  const reveal=id=>{const t=id&&document.getElementById(id);if(!t)return;const pg=pageOf(t);if(pg&&pg!==cur)showPage(pg);for(let e=t;e&&e!==document.body;e=e.parentElement){if(e.hidden&&e!==body&&!e.classList.contains('hubSub')){const b=document.querySelector(`[data-tg="${e.id}"]`);if(b)b.click()}}};
  document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute('href').slice(1);if(PAGES.includes(id)){e.preventDefault();goPage(id);return}const t=document.getElementById(id);if(!t)return;e.preventDefault();closeSubs();if(id==='secciones'){glide(t);return}if(id==='inicio'){glide(t);return}const pg=pageOf(t),dest=()=>t;if(pg&&pg!==cur&&!RM){swap(pg,()=>{reveal(id);scrollTo(0,yOf(dest()))})}else{reveal(id);glide(dest())}history.replaceState(null,'','#'+id)});
- {const h=location.hash.slice(1);if(PAGES.includes(h))showPage(h);else{const t=h&&document.getElementById(h);showPage(pageOf(t)||'elecciones');if(t){reveal(h);setTimeout(()=>t.scrollIntoView(),60)}}}
+ {const h=location.hash.slice(1);if(PAGES.includes(h))showPage(h);else{const t=h&&document.getElementById(h);showPage(pageOf(t)||'gestion');if(t){reveal(h);setTimeout(()=>t.scrollIntoView(),60)}}}
  const tt=$('toTop');addEventListener('scroll',()=>tt.classList.toggle('on',scrollY>900),{passive:true});}
 
 
@@ -1145,6 +1206,12 @@ $('src').innerHTML=SRC.map(([t,u])=>u?`<li><a href="${esc(u)}">${esc(t)}</a></li
   <div class="ncL">${C.map(n=>`<article class="ncI">${meta(n)}<h3>${esc(n.t)}</h3><p>${esc(n.x)}</p><p class="ncS">${esc(n.src)} · <a href="${esc(n.u)}" target="_blank" rel="noopener">ver la noticia ↗</a></p></article>`).join('')}</div>
   <a class="ncAll" href="#noticias">Todas las noticias →</a>`;
  else if($('novC'))$('novC').hidden=true;
+
+ if($('mpT')){const COLS=[['in','Llegan'],['out','Se van'],['neg','En negociación y rumores']];
+  const refC=MP.filter(m=>m.col==='in'&&m.ref&&m.st==='Confirmado').length;
+  $('mpU').textContent='Actualizado el '+MP_UPD;
+  $('mpDT').innerHTML=`<em>Director técnico</em><b>${esc(MP_DT.n)}</b><span>${esc(MP_DT.x)} <span class="ncS">${esc(MP_DT.src)} · <a href="${esc(MP_DT.u)}" target="_blank" rel="noopener">ver ↗</a></span></span><em>Refuerzos confirmados: ${refC} de ${MP_PED} pedidos</em>`;
+  $('mpG').innerHTML=COLS.map(([k,h])=>{const L=MP.filter(m=>m.col===k);return `<div class="mpC"><h3>${h}<small>${L.length}</small></h3>${L.map(m=>`<div class="mpI"><span class="ncM"><span class="ncSt ncSt-${stc(m.st)}">${esc(m.st)}</span></span><h4>${esc(m.n)}</h4><p>${esc(m.x)}</p><p class="ncS">${esc(m.src)} · <a href="${esc(m.u)}" target="_blank" rel="noopener">ver ↗</a></p></div>`).join('')}</div>`}).join('')}
  const cats=['Todas','Institucional','Técnico y plantel','Mercado de pases','Economía','Promesas'];let cur='Todas',all=false;
  const draw=()=>{const L=NEWS_G.filter(n=>cur==='Todas'||n.cat===cur),sh=all?L:L.slice(0,8);
   $('ngF').innerHTML=cats.map(c=>`<button type="button" data-c="${esc(c)}" class="${c===cur?'on':''}" aria-pressed="${c===cur}">${esc(c)}</button>`).join('');
